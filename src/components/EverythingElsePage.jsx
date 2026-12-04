@@ -11,9 +11,9 @@ export default function EverythingElsePage({ onOpenModal }) {
         {/* Background Team Image */}
         <div className="absolute inset-0 z-0 overflow-hidden">
           <img
-            src="/images/everything-else-hero-team.jpg"
+            src="/images/everything-else-hero-pin.png"
             alt="Alphasure - We bring the right specialists around your business"
-            className="w-full h-full object-cover object-[center_28%] filter brightness-[0.98] contrast-[1.02]"
+            className="w-full h-full object-cover object-[center_42%] filter brightness-[0.98] contrast-[1.02]"
           />
 
           {/* Top subtle gradient for Navbar legibility */}
