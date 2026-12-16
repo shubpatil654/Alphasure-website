@@ -184,26 +184,15 @@ export default function ServicesSection({ onOpenModal, onNavigate }) {
                       )}
                     </span>
 
-                    <div className="flex items-start gap-2.5 sm:gap-3">
-                      <span
-                        className={`text-xs sm:text-[13px] font-bold tracking-tight mt-1 transition-colors duration-300 ${
-                          isActive
-                            ? 'text-[#FA5A16]'
-                            : 'text-slate-400 group-hover:text-slate-500'
-                        }`}
-                      >
-                        ({service.number})
-                      </span>
-                      <span
-                        className={`text-xl sm:text-2xl lg:text-[26px] xl:text-[30px] font-extrabold tracking-tight leading-[1.18] transition-all duration-300 ${
-                          isActive
-                            ? 'text-[#0B192C] translate-x-1'
-                            : 'text-slate-400/90 group-hover:text-slate-600'
-                        }`}
-                      >
-                        {service.heading}
-                      </span>
-                    </div>
+                    <span
+                      className={`block text-xl sm:text-2xl lg:text-[26px] xl:text-[30px] font-extrabold tracking-tight leading-[1.18] transition-all duration-300 ${
+                        isActive
+                          ? 'text-[#0B192C] translate-x-1'
+                          : 'text-slate-400/90 group-hover:text-slate-600'
+                      }`}
+                    >
+                      {service.heading}
+                    </span>
                   </button>
                 );
               })}

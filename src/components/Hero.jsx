@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useLayoutEffect, useRef } from 'react';
+import React, { useState, useEffect } from 'react';
 import TrustBar from './TrustBar';
 
 const ROTATING_WORDS = ['Compliance', 'Accounting', 'Incorporation'];
@@ -8,8 +8,6 @@ export default function Hero({ onOpenModal }) {
     active: 0,
     prev: -1
   });
-  const wordRefs = useRef([]);
-  const [slotWidth, setSlotWidth] = useState(null);
 
   // Smooth continuous USP word rotation
   useEffect(() => {
@@ -18,24 +16,10 @@ export default function Hero({ onOpenModal }) {
         prev: state.active,
         active: (state.active + 1) % ROTATING_WORDS.length
       }));
-    }, 3000);
+    }, 3200);
 
     return () => clearInterval(wordInterval);
   }, []);
-
-  // Measure active word width so "Simplified" glides smoothly to hug each word naturally
-  useLayoutEffect(() => {
-    const measure = () => {
-      const el = wordRefs.current[wordIndex];
-      if (el) {
-        setSlotWidth(Math.ceil(el.getBoundingClientRect().width));
-      }
-    };
-    measure();
-    document.fonts?.ready?.then(measure);
-    window.addEventListener('resize', measure);
-    return () => window.removeEventListener('resize', measure);
-  }, [wordIndex]);
 
   return (
     <section className="relative min-h-screen min-h-[100dvh] w-full flex flex-col justify-between items-center overflow-hidden pt-32 sm:pt-36 md:pt-36 pb-6 sm:pb-8 select-none">
@@ -62,16 +46,24 @@ export default function Hero({ onOpenModal }) {
         
         <div className="w-full max-w-5xl mx-auto text-center">
           
-          {/* Main Highlighted USP Headline: Compliance / Accounting / Incorporation Simplified (Single Line) */}
+          {/* Main Highlighted USP Headline: "Simplified" stays 100% locked in place while words roll smoothly */}
           <h1 className="alpha-display font-black tracking-tight flex flex-col sm:flex-row items-center sm:items-baseline justify-center gap-y-0.5 sm:gap-x-3.5 md:gap-x-4 text-center">
-            {/* Dynamic-width word slot that glides smoothly to match each word's natural width */}
+            {/* Fixed-width sizer locked to widest word ("Incorporation"); right-aligned on desktop so gap before "Simplified" never changes */}
             <span
-              className="relative inline-block overflow-hidden py-2 -my-2 align-baseline transition-[width] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]"
-              style={slotWidth ? { width: `${slotWidth}px` } : undefined}
+              className="relative inline-grid overflow-hidden py-3 -my-3 px-1 -mx-1 align-baseline"
+              style={{
+                maskImage:
+                  'linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%)',
+                WebkitMaskImage:
+                  'linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%)'
+              }}
             >
-              {/* Keeps exact baseline and line-height */}
-              <span className="invisible select-none pointer-events-none whitespace-nowrap font-black" aria-hidden="true">
-                {ROTATING_WORDS[wordIndex]}
+              {/* Invisible width/height sizer locking slot geometry permanently */}
+              <span
+                className="col-start-1 row-start-1 invisible select-none pointer-events-none whitespace-nowrap font-black"
+                aria-hidden="true"
+              >
+                Incorporation
               </span>
 
               {ROTATING_WORDS.map((word, idx) => {
@@ -81,20 +73,17 @@ export default function Hero({ onOpenModal }) {
                 return (
                   <span
                     key={word}
-                    ref={(el) => {
-                      wordRefs.current[idx] = el;
-                    }}
                     aria-hidden={!isActive}
-                    className={`absolute left-0 top-2 text-center sm:text-left text-[#FA5A16] font-black whitespace-nowrap will-change-transform ${
+                    className={`col-start-1 row-start-1 text-center sm:text-right text-[#FA5A16] font-black whitespace-nowrap will-change-transform ${
                       isActive || isExiting
-                        ? 'transition-[transform,opacity,filter] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)]'
+                        ? 'transition-[transform,opacity] duration-[900ms] ease-[cubic-bezier(0.16,1,0.3,1)]'
                         : 'transition-none'
                     } ${
                       isActive
-                        ? 'translate-y-0 opacity-100 blur-0'
+                        ? 'translate-y-0 opacity-100'
                         : isExiting
-                          ? '-translate-y-[115%] opacity-0 blur-[2px]'
-                          : 'translate-y-[115%] opacity-0 blur-[2px]'
+                          ? '-translate-y-[115%] opacity-0'
+                          : 'translate-y-[115%] opacity-0'
                     }`}
                   >
                     {word}
