@@ -39,25 +39,3 @@
   min-height: unset !important;
   background: transparent;
 }
-
-/* Smooth fade-slide entrance whenever scroll advances to a new service */
-@keyframes servicesPanelReveal {
-  from {
-    opacity: 0;
-    transform: translateY(14px) scale(0.99);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-.services-content-panel {
-  animation: servicesPanelReveal 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .services-content-panel {
-    animation: none;
-  }
-}

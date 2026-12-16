@@ -3,6 +3,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import GlobalReachIndustriesSection from './components/GlobalReachIndustriesSection';
 import ServicesSection from './components/ServicesSection';
+import ServicesBentoHubSection from './components/ServicesBentoHubSection';
 import PuzzleSection from './components/PuzzleSection';
 import LeaderSection from './components/LeaderSection';
 import WhatSetsUsApartSection from './components/WhatSetsUsApartSection';
@@ -120,6 +121,7 @@ export default function App() {
           <>
             <Hero onOpenModal={() => setModalOpen(true)} onNavigate={handleNavigate} />
             <ServicesSection onOpenModal={() => setModalOpen(true)} onNavigate={handleNavigate} />
+            <ServicesBentoHubSection onOpenModal={() => setModalOpen(true)} onNavigate={handleNavigate} />
             <PuzzleSection />
             <SoftwareNetworkSection />
             <GettingStartedSection onOpenModal={() => setModalOpen(true)} />

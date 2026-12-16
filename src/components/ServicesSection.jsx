@@ -133,8 +133,6 @@ export default function ServicesSection({ onOpenModal, onNavigate }) {
     }
   };
 
-  const activeService = SERVICES_DATA[activeIndex];
-
   return (
     <section
       id="services"
@@ -211,22 +209,30 @@ export default function ServicesSection({ onOpenModal, onNavigate }) {
               })}
             </div>
 
-            {/* RIGHT COLUMN: Full-Bleed Editorial Background Image + Clean Bullet-Point Content Over It */}
+            {/* RIGHT COLUMN: Pre-mounted Full-Bleed Images + Smooth Crossfading Bullet Lists (Zero Flicker) */}
             <div className="lg:col-span-7 w-full">
-              <div
-                key={activeService.id}
-                className="services-content-panel relative rounded-[24px] overflow-hidden bg-[#0B192C] border border-slate-200/80 shadow-[0_20px_50px_-20px_rgba(11,25,44,0.16)] min-h-[340px] sm:min-h-[380px] lg:min-h-[420px] flex items-center p-7 sm:p-10 lg:p-12"
-              >
-                {/* Full-Bleed Background Image Related to the Active Heading */}
-                <img
-                  src={activeService.image}
-                  alt={activeService.heading}
-                  className="absolute inset-0 w-full h-full object-cover object-right pointer-events-none select-none"
-                />
+              <div className="relative rounded-[24px] overflow-hidden bg-[#0B192C] border border-slate-200/80 shadow-[0_20px_50px_-20px_rgba(11,25,44,0.16)] min-h-[360px] sm:min-h-[400px] lg:min-h-[420px] flex items-center p-7 sm:p-10 lg:p-12">
+                {/* All 4 Full-Bleed Background Images Pre-mounted for Zero-Flicker GPU Crossfade */}
+                {SERVICES_DATA.map((service, idx) => {
+                  const isActive = idx === activeIndex;
+                  return (
+                    <img
+                      key={service.id}
+                      src={service.image}
+                      alt={service.heading}
+                      loading="eager"
+                      decoding="async"
+                      aria-hidden={!isActive}
+                      className={`absolute inset-0 w-full h-full object-cover object-right pointer-events-none select-none will-change-[opacity,transform] transition-[opacity,transform] duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+                        isActive ? 'opacity-100 scale-100' : 'opacity-0 scale-105'
+                      }`}
+                    />
+                  );
+                })}
 
                 {/* Soft Left-to-Right Dark Gradient Scrim for Crisp White Bullet Legibility */}
                 <div
-                  className="absolute inset-0 pointer-events-none"
+                  className="absolute inset-0 pointer-events-none z-[1]"
                   style={{
                     background:
                       'linear-gradient(90deg, rgba(11, 25, 44, 0.78) 0%, rgba(11, 25, 44, 0.44) 52%, rgba(11, 25, 44, 0.12) 100%)'
@@ -234,25 +240,44 @@ export default function ServicesSection({ onOpenModal, onNavigate }) {
                   aria-hidden="true"
                 />
 
-                {/* Bullet-Point Sub-Services Layered Over the Background Image */}
-                <ul className="relative z-10 space-y-4 sm:space-y-5 max-w-lg">
-                  {activeService.subservices.map((sub, idx) => (
-                    <li key={idx} className="flex items-start gap-3.5 sm:gap-4">
-                      <span
-                        className="w-2.5 h-2.5 rounded-full bg-[#FA5A16] mt-2.5 sm:mt-3 shrink-0"
-                        aria-hidden="true"
-                      />
-                      <button
-                        type="button"
-                        onClick={() => handleNavigateTarget(sub.id)}
-                        style={{ minHeight: 'unset' }}
-                        className="text-left text-xl sm:text-2xl lg:text-[25px] font-bold text-white hover:text-[#FA5A16] drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)] tracking-tight leading-snug transition-colors duration-200 cursor-pointer"
+                {/* All 4 Bullet Lists Layered in One Grid Cell for Seamless Directional Glide */}
+                <div className="relative z-10 grid w-full max-w-lg">
+                  {SERVICES_DATA.map((service, idx) => {
+                    const isActive = idx === activeIndex;
+                    const isAbove = idx < activeIndex;
+                    return (
+                      <ul
+                        key={service.id}
+                        aria-hidden={!isActive}
+                        className={`col-start-1 row-start-1 self-center space-y-4 sm:space-y-5 will-change-[opacity,transform] transition-[opacity,transform] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+                          isActive
+                            ? 'opacity-100 translate-y-0 pointer-events-auto z-10'
+                            : isAbove
+                              ? 'opacity-0 -translate-y-4 pointer-events-none z-0'
+                              : 'opacity-0 translate-y-4 pointer-events-none z-0'
+                        }`}
                       >
-                        {sub.name}
-                      </button>
-                    </li>
-                  ))}
-                </ul>
+                        {service.subservices.map((sub, subIdx) => (
+                          <li key={subIdx} className="flex items-start gap-3.5 sm:gap-4">
+                            <span
+                              className="w-2.5 h-2.5 rounded-full bg-[#FA5A16] mt-2.5 sm:mt-3 shrink-0"
+                              aria-hidden="true"
+                            />
+                            <button
+                              type="button"
+                              tabIndex={isActive ? 0 : -1}
+                              onClick={() => handleNavigateTarget(sub.id)}
+                              style={{ minHeight: 'unset' }}
+                              className="text-left text-xl sm:text-2xl lg:text-[25px] font-bold text-white hover:text-[#FA5A16] drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)] tracking-tight leading-snug transition-colors duration-200 cursor-pointer"
+                            >
+                              {sub.name}
+                            </button>
+                          </li>
+                        ))}
+                      </ul>
+                    );
+                  })}
+                </div>
               </div>
             </div>
           </div>
