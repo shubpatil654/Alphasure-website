@@ -38,7 +38,7 @@ export default function Hero({ onOpenModal }) {
   }, [wordIndex]);
 
   return (
-    <section className="relative min-h-[600px] sm:min-h-[640px] lg:min-h-[80vh] w-full flex flex-col justify-between items-center overflow-hidden pt-32 sm:pt-36 md:pt-40 pb-8 sm:pb-10 lg:pb-12 select-none">
+    <section className="relative min-h-screen min-h-[100dvh] w-full flex flex-col justify-between items-center overflow-hidden pt-32 sm:pt-36 md:pt-36 pb-6 sm:pb-8 select-none">
       
       {/* ================= BACKGROUND: LIVE MOUNTAIN VIDEO ================= */}
       <div className="absolute inset-0 w-full h-full overflow-hidden pointer-events-none select-none z-0">
