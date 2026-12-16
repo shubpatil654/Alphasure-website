@@ -20,7 +20,7 @@ export default function PeriodicPricingSection({ onOpenModal }) {
         
         {/* ================= Header Area ================= */}
         <div className="text-center max-w-4xl mx-auto mb-10 sm:mb-12 lg:mb-14">
-          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[44px] xl:text-[48px] font-black text-slate-900 tracking-tight leading-tight whitespace-normal sm:whitespace-nowrap">
+          <h2 className="alpha-h2 font-black text-slate-900 tracking-tight whitespace-normal sm:whitespace-nowrap">
             Small Business,{' '}
             <span className="bg-gradient-to-r from-[#7C3AED] via-[#9333EA] to-[#C026D3] bg-clip-text text-transparent">
               Smart Pricing

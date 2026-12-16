@@ -97,24 +97,10 @@ export default function PeriodicIncludedSection({ onOpenModal }) {
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col items-center justify-center">
         {/* Section Heading Area */}
         <div className="text-center max-w-4xl mx-auto mb-4 sm:mb-5 lg:mb-6 px-2">
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[52px] font-black text-slate-900 tracking-tight leading-tight mb-2.5 sm:mb-3 whitespace-nowrap">
+          <h2 className="alpha-h2 font-black text-slate-900 tracking-tight mb-2.5 sm:mb-3 whitespace-nowrap">
             What’s{' '}
             <span className="relative inline-block text-[#FA5A16]">
               included
-              <svg
-                className="absolute left-0 -bottom-2 sm:-bottom-3 w-full h-3.5 sm:h-4.5 overflow-visible pointer-events-none"
-                viewBox="0 0 200 20"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M 4 16 Q 100 3, 196 16"
-                  stroke="#FA5A16"
-                  strokeWidth="4.5"
-                  strokeLinecap="round"
-                  className="animate-draw-curved-underline"
-                />
-              </svg>
             </span>
           </h2>
           <p className="text-slate-700 font-semibold text-base sm:text-lg md:text-xl lg:text-[21px] max-w-2xl mx-auto leading-relaxed mt-2.5 sm:mt-3">

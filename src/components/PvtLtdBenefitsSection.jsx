@@ -58,24 +58,10 @@ export default function PvtLtdBenefitsSection() {
         
         {/* Tagline / Headline matching requested design */}
         <div className="text-center max-w-[850px] mx-auto mb-10 sm:mb-12 lg:mb-14">
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-slate-900 tracking-tight leading-tight">
+          <h2 className="alpha-h2 font-black text-slate-900 tracking-tight">
             Benefits of{' '}
             <span className="relative inline-block text-[#FA5A16]">
               Pvt Ltd Company:
-              <svg 
-                className="absolute left-0 -bottom-2 sm:-bottom-3.5 w-full h-3.5 sm:h-5 overflow-visible pointer-events-none" 
-                viewBox="0 0 200 20" 
-                fill="none" 
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path 
-                  d="M 4 16 Q 100 3, 196 16" 
-                  stroke="#FA5A16" 
-                  strokeWidth="4" 
-                  strokeLinecap="round" 
-                  className="animate-draw-curved-underline"
-                />
-              </svg>
             </span>
           </h2>
         </div>

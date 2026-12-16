@@ -52,7 +52,7 @@ export default function ThreeIPhilosophySection() {
             </div>
 
             {/* Main Title: The 3 I Philosophy */}
-            <h2 className="alpha-h2 sm:alpha-h1 font-bold tracking-tight leading-[1.08] mb-6">
+            <h2 className="alpha-h2 font-bold tracking-tight mb-6">
               <span className="text-[#0E1B38] block">The 3 I</span>
               <span className="text-[#9E6732] block mt-1">Philosophy</span>
             </h2>

@@ -114,25 +114,11 @@ export default function ReviewsSection() {
           </div>
 
           {/* Section Heading matching global typography and styling */}
-          <h2 className="text-center font-sans font-bold text-[#1B2A4A] alpha-h2 tracking-tight whitespace-normal sm:whitespace-nowrap">
+          <h2 className="text-center font-sans font-extrabold text-[#1B2A4A] alpha-h2 tracking-tight">
             Don’t just take{' '}
             <span className="relative inline-block font-bold text-[#FA5A16]">
               our
               {/* Signature Animated Curved Underline SVG */}
-              <svg 
-                className="absolute left-0 -bottom-2 sm:-bottom-3 w-full h-3 sm:h-4 overflow-visible pointer-events-none" 
-                viewBox="0 0 100 14" 
-                fill="none" 
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path 
-                  d="M 3 11 Q 50 2, 97 11" 
-                  stroke="#FA5A16" 
-                  strokeWidth="3.5" 
-                  strokeLinecap="round" 
-                  className="animate-draw-curved-underline"
-                />
-              </svg>
             </span>{' '}
             word for it...
           </h2>

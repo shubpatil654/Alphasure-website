@@ -163,25 +163,12 @@ export default function ControllerGettingStartedSection({ onOpenModal }) {
       <div className="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col items-center">
         {/* ================= Main Heading ================= */}
         <div className="text-center mb-6 sm:mb-8 md:mb-10">
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[48px] font-extrabold text-[#1E293B] tracking-tight">
+          <h2 className="alpha-h2 font-extrabold text-[#1E293B] tracking-tight">
             Getting Started{' '}
             <span className="whitespace-nowrap">
               <span className="text-[#1E293B]">is</span>{' '}
               <span className="relative inline-block text-[#FA5A16] font-black">
                 Easy
-                <svg
-                  className="absolute left-0 -bottom-2 w-full h-3 overflow-visible pointer-events-none"
-                  viewBox="0 0 100 16"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    d="M 2 12 Q 50 3, 98 12"
-                    stroke="#FA5A16"
-                    strokeWidth="3.5"
-                    strokeLinecap="round"
-                  />
-                </svg>
               </span>
             </span>
           </h2>

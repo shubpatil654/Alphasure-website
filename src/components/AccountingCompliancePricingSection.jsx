@@ -99,7 +99,7 @@ export default function AccountingCompliancePricingSection({ onOpenModal }) {
             <Calculator className="w-4 h-4 text-[#A67C52]" />
             CUSTOM PRICING & PACKAGES
           </div>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-slate-950 tracking-tight leading-tight capitalize">
+          <h2 className="alpha-h2 font-black text-slate-950 tracking-tight capitalize">
             Accounting and compliance
           </h2>
           <p className="mt-3 sm:mt-4 text-slate-700 font-medium text-base sm:text-lg md:text-xl max-w-3xl mx-auto">

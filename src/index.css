@@ -15,10 +15,10 @@
   --fw-h1: 700;
   --ls-h1: -0.02em;
 
-  --font-h2: 24px;
-  --lh-h2: 1.22;
-  --fw-h2: 700;
-  --ls-h2: -0.018em;
+  --font-h2: 36px;
+  --lh-h2: 1.14;
+  --fw-h2: 800;
+  --ls-h2: -0.02em;
 
   --font-h3: 20px;
   --lh-h3: 1.28;
@@ -72,8 +72,8 @@
     --lh-display: 1.12;
     --font-h1: 38px;
     --lh-h1: 1.15;
-    --font-h2: 30px;
-    --lh-h2: 1.2;
+    --font-h2: 44px;
+    --lh-h2: 1.12;
     --font-h3: 24px;
     --lh-h3: 1.25;
     --font-h4: 20px;
@@ -100,8 +100,8 @@
     --lh-display: 1.08;
     --font-h1: 48px;
     --lh-h1: 1.12;
-    --font-h2: 38px;
-    --lh-h2: 1.18;
+    --font-h2: 48px;
+    --lh-h2: 1.12;
     --font-h3: 28px;
     --lh-h3: 1.25;
     --font-h4: 22px;
@@ -127,8 +127,8 @@
     --lh-display: 1.06;
     --font-h1: 52px;
     --lh-h1: 1.1;
-    --font-h2: 40px;
-    --lh-h2: 1.18;
+    --font-h2: 52px;
+    --lh-h2: 1.12;
     --font-h3: 28px;
     --lh-h3: 1.25;
     --font-h4: 22px;
@@ -148,6 +148,14 @@
     --font-nav: 14.5px;
     --font-input: 14.5px;
     --input-min-height: 46px;
+  }
+}
+
+/* Wide Desktop: 1280px and above (xl) */
+@media (min-width: 1280px) {
+  :root {
+    --font-h2: 56px;
+    --lh-h2: 1.1;
   }
 }
 
@@ -264,7 +272,7 @@
 .alpha-h2, .h2 {
   font-size: var(--font-h2) !important;
   line-height: var(--lh-h2) !important;
-  font-weight: 700 !important;
+  font-weight: 800 !important;
   letter-spacing: -0.02em !important;
   text-wrap: balance !important;
 }
@@ -498,35 +506,6 @@ p, li, blockquote,
 .group:hover .pin-swing-right {
   animation: pin-swing-right 0.75s ease-in-out forwards;
   transform-origin: top center;
-}
-
-/* Animated SVG Curved Underline Stroke (Loops every 2s) */
-@keyframes drawUnderlineStrokeLoop {
-  0% {
-    stroke-dashoffset: 260;
-    opacity: 0;
-  }
-  15% {
-    opacity: 1;
-  }
-  65% {
-    stroke-dashoffset: 0;
-    opacity: 1;
-  }
-  85% {
-    stroke-dashoffset: 0;
-    opacity: 0.3;
-  }
-  100% {
-    stroke-dashoffset: -260;
-    opacity: 0;
-  }
-}
-
-.animate-draw-curved-underline {
-  stroke-dasharray: 260;
-  stroke-dashoffset: 260;
-  animation: drawUnderlineStrokeLoop 2s cubic-bezier(0.65, 0, 0.35, 1) infinite;
 }
 
 /* ==========================================================================

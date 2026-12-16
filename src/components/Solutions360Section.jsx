@@ -223,21 +223,6 @@ export default function Solutions360Section({ onOpenModal }) {
             We Offer{' '}
             <span className="relative inline-block text-[#FA5A16]">
               360° Solutions
-              <svg
-                className="absolute left-0 -bottom-1.5 sm:-bottom-2.5 w-full h-3 sm:h-4 overflow-visible pointer-events-none"
-                viewBox="0 0 180 16"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                aria-hidden="true"
-              >
-                <path
-                  d="M 2 12 Q 90 2, 178 12"
-                  stroke="#FA5A16"
-                  strokeWidth="3.5"
-                  strokeLinecap="round"
-                  className="animate-draw-curved-underline"
-                />
-              </svg>
             </span>
           </h2>
         </div>

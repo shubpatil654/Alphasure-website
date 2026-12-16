@@ -745,26 +745,12 @@ export default function PricingSection({ onOpenModal, structureType = 'pvt-ltd',
             ALL-INCLUSIVE PRICING
           </div>
 
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[46px] font-black text-[#0F172A] tracking-tight leading-tight whitespace-normal sm:whitespace-nowrap">
+          <h2 className="alpha-h2 font-black text-[#0F172A] tracking-tight whitespace-normal sm:whitespace-nowrap">
             Transparent Pricing.{' '}
             <span className="whitespace-nowrap">
               <span className="text-[#0F172A]">No</span>{' '}
               <span className="relative inline-block text-[#FA5A16]">
                 Surprises
-                <svg 
-                  className="absolute left-0 -bottom-2 sm:-bottom-3.5 w-full h-3.5 sm:h-5 overflow-visible pointer-events-none" 
-                  viewBox="0 0 200 20" 
-                  fill="none" 
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path 
-                    d="M 4 16 Q 100 3, 196 16" 
-                    stroke="#FA5A16" 
-                    strokeWidth="4" 
-                    strokeLinecap="round" 
-                    className="animate-draw-curved-underline"
-                  />
-                </svg>
               </span>
             </span>
           </h2>

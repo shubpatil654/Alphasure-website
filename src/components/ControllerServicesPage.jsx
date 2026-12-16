@@ -44,7 +44,7 @@ export default function ControllerServicesPage({ onOpenModal }) {
 
             {/* Main Headline Title */}
             <div className="space-y-1 sm:space-y-2 w-full">
-              <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[42px] font-bold text-white tracking-tight drop-shadow-xl whitespace-normal sm:whitespace-nowrap leading-tight">
+              <h2 className="alpha-h2 font-bold text-white tracking-tight drop-shadow-xl whitespace-normal sm:whitespace-nowrap">
                 Already have an accounting team?
               </h2>
               <h1 

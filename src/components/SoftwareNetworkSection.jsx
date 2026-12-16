@@ -117,7 +117,7 @@ export default function SoftwareNetworkSection() {
 
   return (
     <section className="relative w-full py-[25px] bg-white overflow-hidden select-none">
-      
+
       {/* Background Decorative Light Ambient Radial Glow */}
       <div className="absolute top-1/2 left-1/4 -translate-x-1/2 -translate-y-1/2 w-[550px] h-[550px] bg-blue-400/10 rounded-full blur-3xl pointer-events-none"></div>
 
@@ -160,29 +160,15 @@ export default function SoftwareNetworkSection() {
 
         {/* 2-Column Split: Left Side Heading & Content | Right Side Logos Network Diagram */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center w-full">
-          
+
           {/* ================= LEFT COLUMN: Heading & Description ================= */}
           <div className="lg:col-span-6 flex flex-col justify-center text-center lg:text-left">
-            <h2 className="alpha-h2 font-bold text-[#1B2A4A] tracking-tight">
-              <span className="block sm:inline lg:block whitespace-nowrap">You choose the software,</span>{' '}
-              <span className="text-[#FA5A16] block sm:inline lg:block whitespace-nowrap">
+            <h2 className="alpha-h2 font-extrabold text-[#1B2A4A] tracking-tight">
+              <span className="block">You choose the software,</span>
+              <span className="text-[#FA5A16] block">
                 We bring the{' '}
                 <span className="relative inline-block">
-                  expertise
-                  <svg 
-                    className="absolute left-0 -bottom-1.5 sm:-bottom-2.5 w-full h-3 sm:h-4 overflow-visible pointer-events-none" 
-                    viewBox="0 0 200 20" 
-                    fill="none" 
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path 
-                      d="M 4 16 Q 100 3, 196 16" 
-                      stroke="#FA5A16" 
-                      strokeWidth="4" 
-                      strokeLinecap="round" 
-                      className="animate-draw-curved-underline"
-                    />
-                  </svg>
+                  EXPERTISE.
                 </span>
               </span>
             </h2>
@@ -224,10 +210,10 @@ export default function SoftwareNetworkSection() {
 
           {/* ================= RIGHT COLUMN: Circular Software Integration Network Diagram ================= */}
           <div className="lg:col-span-6 flex justify-center items-center w-full">
-            
+
             {/* Desktop & Tablet Circular Network Diagram (800x800 scaling viewBox) */}
             <div className="relative w-full max-w-[480px] lg:max-w-[530px] aspect-square mx-auto hidden sm:block">
-              
+
               {/* SVG Vector Connections Layer */}
               <svg className="absolute inset-0 w-full h-full pointer-events-none z-0" viewBox="0 0 800 800">
                 <defs>
@@ -311,7 +297,7 @@ export default function SoftwareNetworkSection() {
               </svg>
 
               {/* Central Hub Component: Alphasure */}
-              <div 
+              <div
                 className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-[180px] h-[180px] sm:w-[200px] sm:h-[200px] rounded-full bg-white border-4 border-blue-500/30 shadow-[0_16px_50px_rgba(37,99,235,0.18)] flex flex-col items-center justify-center p-5 transition-all duration-300 hover:scale-105 hover:shadow-[0_20px_60px_rgba(37,99,235,0.3)]"
               >
                 {/* Alphasure Brand Logo Icon */}
@@ -346,11 +332,10 @@ export default function SoftwareNetworkSection() {
                       left: `${leftPct}%`,
                       top: `${topPct}%`,
                     }}
-                    className={`group absolute z-10 -translate-x-1/2 -translate-y-1/2 w-[110px] h-[110px] sm:w-[125px] sm:h-[125px] rounded-full bg-white border-2 transition-all duration-300 cursor-pointer flex items-center justify-center p-3 ${
-                      isHovered
-                        ? 'border-blue-500 shadow-[0_12px_35px_rgba(37,99,235,0.25)] scale-125 -translate-y-3 z-30 ring-4 ring-blue-500/20'
-                        : 'border-slate-200/90 shadow-md hover:shadow-xl hover:border-blue-400'
-                    }`}
+                    className={`group absolute z-10 -translate-x-1/2 -translate-y-1/2 w-[110px] h-[110px] sm:w-[125px] sm:h-[125px] rounded-full bg-white border-2 transition-all duration-300 cursor-pointer flex items-center justify-center p-3 ${isHovered
+                      ? 'border-blue-500 shadow-[0_12px_35px_rgba(37,99,235,0.25)] scale-125 -translate-y-3 z-30 ring-4 ring-blue-500/20'
+                      : 'border-slate-200/90 shadow-md hover:shadow-xl hover:border-blue-400'
+                      }`}
                   >
                     <div className="transform transition-transform duration-300 group-hover:scale-110">
                       <LogoComponent />

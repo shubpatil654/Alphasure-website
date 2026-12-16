@@ -80,7 +80,7 @@ export default function SecretarialCompliancePage({ onOpenModal }) {
                 </h1>
 
                 {/* Line 2 */}
-                <h2 className="text-[clamp(1.1rem,3.4vw,2.75rem)] font-bold text-white tracking-tight drop-shadow-2xl leading-[1.18] whitespace-normal sm:whitespace-nowrap [text-wrap:balance] sm:[text-wrap:nowrap]">
+                <h2 className="alpha-h2 font-bold text-white tracking-tight drop-shadow-2xl whitespace-normal sm:whitespace-nowrap">
                   We Keep You on the Right Path.
                 </h2>
               </div>

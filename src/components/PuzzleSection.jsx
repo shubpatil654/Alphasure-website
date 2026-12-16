@@ -3,7 +3,7 @@ import React from 'react';
 export default function PuzzleSection() {
   return (
     <section className="puzzle-section relative w-full bg-white overflow-hidden select-none border-t border-slate-100 py-[25px]">
-      
+
       {/* SVG Abstract Side Lines Background Accents - Positioned on outer sides */}
       <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden opacity-35">
         {/* Left Side Curved Lines Accent */}
@@ -24,18 +24,21 @@ export default function PuzzleSection() {
       </div>
 
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
+
         {/* 2-Column Split: Left Heading & Text | Right 3D Puzzle Illustration */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 xl:gap-12 items-center w-full">
-          
+
           {/* LEFT COLUMN: Section Heading & Content */}
-          <div className="lg:col-span-5 xl:col-span-5 flex flex-col justify-center text-center lg:text-left">
-            <h3 className="text-2xl sm:text-3xl md:text-4xl lg:text-[27px] xl:text-[34px] font-extrabold text-[#FA5A16] tracking-tight leading-[1.2] [text-wrap:balance] xl:whitespace-nowrap">
+          <div className="lg:col-span-6 xl:col-span-6 flex flex-col justify-center text-center lg:text-left">
+            <h2 className="alpha-h2 font-extrabold text-[#0B192C] tracking-tight mb-3 sm:mb-4">
+              We Just <span className="text-[#FA5A16]">Fit</span>
+            </h2>
+            <h3 className="text-2xl sm:text-3xl md:text-[34px] lg:text-[29px] xl:text-[35px] font-extrabold text-[#0B192C] tracking-[-0.015em] leading-[1.2] lg:whitespace-nowrap">
               A complete accounting solution
             </h3>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[23px] xl:text-[28px] font-black text-[#0B192C] tracking-tight leading-[1.2] mt-2.5 sm:mt-3 [text-wrap:balance] xl:whitespace-nowrap">
+            <p className="font-sans text-2xl sm:text-3xl md:text-[33px] lg:text-[28px] xl:text-[34px] font-extrabold text-[#FA5A16] tracking-[-0.022em] leading-[1.2] mt-2 sm:mt-2.5 lg:whitespace-nowrap">
               Easy. AI-Powered. Expert-Led.
-            </h2>
+            </p>
             <p className="mt-4 sm:mt-6 text-base sm:text-lg lg:text-[18px] text-slate-600 font-medium leading-relaxed max-w-xl mx-auto lg:mx-0">
               We bring the{' '}
               <span className="font-bold text-[#FA5A16]">
@@ -48,21 +51,11 @@ export default function PuzzleSection() {
             </p>
           </div>
 
-          {/* RIGHT COLUMN: 3D Puzzle Solution Graphic with "We Just Fit" Line (Enlarged & Beautifully Proportioned) */}
-          <div className="lg:col-span-7 xl:col-span-7 flex flex-col justify-center items-center lg:items-end relative">
-            <div className="w-full max-w-[580px] lg:max-w-[660px] xl:max-w-[700px] flex flex-col items-center">
-              
-              {/* Elegant "We Just Fit" Brand Line Centered Above Image */}
-              <div className="flex items-center justify-center gap-2.5 sm:gap-3.5 mb-3 sm:mb-4">
-                <span className="h-[2px] w-8 sm:w-12 bg-gradient-to-r from-transparent to-[#0B192C]/40 rounded-full"></span>
-                <span className="text-sm sm:text-base md:text-lg font-extrabold tracking-[0.16em] uppercase text-[#0B192C]">
-                  We Just <span className="text-[#FA5A16]">Fit</span>
-                </span>
-                <span className="h-[2px] w-8 sm:w-12 bg-gradient-to-l from-transparent to-[#FA5A16]/50 rounded-full"></span>
-              </div>
-
+          {/* RIGHT COLUMN: 3D Puzzle Solution Graphic */}
+          <div className="lg:col-span-6 xl:col-span-6 flex flex-col justify-center items-center lg:items-end relative">
+            <div className="w-full max-w-[580px] lg:max-w-[640px] xl:max-w-[680px] flex flex-col items-center">
               {/* Enlarged 3D Puzzle Graphic without clipping */}
-              <div className="relative z-10 w-full flex justify-center transition-transform duration-500 hover:scale-[1.03] scale-100 sm:scale-105 lg:scale-[1.10] origin-center">
+              <div className="relative z-10 w-full flex justify-center transition-transform duration-500 hover:scale-[1.03] scale-100 sm:scale-105 lg:scale-[1.08] origin-center">
                 <img
                   src="/images/puzzle-alphasure-solution.png"
                   alt="A complete accounting solution - Small businesses or growing businesses fit with Alphasure"

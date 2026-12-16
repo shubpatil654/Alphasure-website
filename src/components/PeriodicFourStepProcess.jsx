@@ -80,7 +80,7 @@ export default function PeriodicFourStepProcess({ onOpenModal }) {
           </div>
 
           {/* Main Title */}
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[50px] font-black text-white tracking-wide uppercase leading-tight drop-shadow-lg">
+          <h2 className="alpha-h2 font-black text-white tracking-wide uppercase drop-shadow-lg">
             FOUR STEP PROCESS
           </h2>
         </div>

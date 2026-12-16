@@ -81,7 +81,7 @@ export default function GstTdsServicesDiagramSection({ onOpenModal }) {
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#A67C52]/10 border border-[#A67C52]/30 text-[#A67C52] text-xs sm:text-sm font-extrabold uppercase tracking-wider mb-3 shadow-2xs">
             COMPLIANCE SERVICES SCOPE
           </div>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[52px] font-black text-slate-950 tracking-tight leading-tight">
+          <h2 className="alpha-h2 font-black text-slate-950 tracking-tight">
             One Partner, <span className="text-[#A67C52]">Every Tax Compliance</span>
           </h2>
           <p className="mt-3 text-slate-700 font-semibold text-base sm:text-lg md:text-xl max-w-2xl mx-auto">

@@ -177,7 +177,7 @@ export default function BenefitsSection({
               KEY ADVANTAGES
             </div>
 
-            <h2 className="w-full text-3xl sm:text-4xl lg:text-[40px] xl:text-[46px] 2xl:text-[48px] font-black text-[#0F172A] tracking-tight text-left flex flex-col gap-2 sm:gap-3 leading-none">
+            <h2 className="alpha-h2 w-full font-black text-[#0F172A] tracking-tight text-left flex flex-col gap-2 sm:gap-3">
               <span className="text-slate-900 leading-tight">{titlePrefix}</span>
               {Array.isArray(titleHighlight) ? (
                 titleHighlight.map((line, i) => (

@@ -209,14 +209,55 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
   };
 
   return (
-    <header 
-      className={`fixed top-0 left-0 right-0 z-50 w-full transition-all duration-300 ease-in-out px-2.5 sm:px-6 lg:px-8 apple-glass-header ${
-        isScrolled
-          ? 'bg-[#0B192C]/95 border-b border-white/[0.15] shadow-[0_12px_36px_rgba(0,0,0,0.35),inset_0_1px_0_0_rgba(255,255,255,0.2)] py-2 sm:py-2.5'
-          : 'bg-[#0B192C]/80 border-b border-white/[0.1] shadow-[0_4px_24px_rgba(0,0,0,0.18),inset_0_1px_0_0_rgba(255,255,255,0.15)] py-2.5 sm:py-3.5 md:py-4'
-      }`}
-    >
-      <div className="max-w-[1440px] mx-auto flex items-center justify-between gap-2 sm:gap-3">
+    <header className="fixed top-0 left-0 right-0 z-50 w-full">
+      {/* ================= TOP ANNOUNCEMENT BAR (RAZORPAY-STYLE) ================= */}
+      <div className="relative w-full overflow-hidden bg-gradient-to-r from-[#FFF2E8] via-[#FFF9F4] to-[#FFE7D6] border-b border-[#FA5A16]/15 text-[#0B192C]">
+        {/* Subtle ambient decorative glow matching reference ribbon depth */}
+        <div
+          className="pointer-events-none absolute -left-10 -top-10 h-28 w-56 rounded-full bg-[#FA5A16]/10 blur-2xl"
+          aria-hidden="true"
+        />
+        <div
+          className="pointer-events-none absolute right-1/4 -bottom-10 h-24 w-64 rounded-full bg-[#FA5A16]/10 blur-2xl"
+          aria-hidden="true"
+        />
+
+        <div className="relative max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-8 py-3 sm:py-3.5 md:py-4 flex items-center justify-center">
+          {/* Center Main Announcement Copy + Know More CTA */}
+          <div className="flex flex-wrap items-center justify-center gap-x-3.5 sm:gap-x-5 gap-y-2 text-center">
+            <p className="text-sm sm:text-base md:text-[17px] lg:text-[18px] font-semibold text-[#0B192C] leading-snug tracking-tight">
+              <span>
+                Incorporate your company starting @ just{' '}
+                <strong className="font-extrabold text-[#FA5A16]">₹10,000</strong>
+              </span>
+              <span className="mx-2.5 sm:mx-3 text-[#0B192C]/35 font-normal">|</span>
+              <span>
+                Accounting starts @ just{' '}
+                <strong className="font-extrabold text-[#FA5A16]">₹3,000</strong>
+              </span>
+            </p>
+
+            <button
+              type="button"
+              onClick={(e) => handleNavClick(e, 'pricing')}
+              style={{ minHeight: 'unset' }}
+              className="inline-flex items-center justify-center bg-[#0B192C] hover:bg-[#FA5A16] text-white text-xs sm:text-sm font-bold px-4 sm:px-5 py-1.5 sm:py-2 rounded-md shadow-sm transition-colors duration-200 whitespace-nowrap cursor-pointer"
+            >
+              Know More
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* ================= MAIN GLASS NAVIGATION BAR ================= */}
+      <div
+        className={`w-full transition-all duration-300 ease-in-out px-2.5 sm:px-6 lg:px-8 apple-glass-header ${
+          isScrolled
+            ? 'bg-[#0B192C]/95 border-b border-white/[0.15] shadow-[0_12px_36px_rgba(0,0,0,0.35),inset_0_1px_0_0_rgba(255,255,255,0.2)] py-2 sm:py-2.5'
+            : 'bg-[#0B192C]/80 border-b border-white/[0.1] shadow-[0_4px_24px_rgba(0,0,0,0.18),inset_0_1px_0_0_rgba(255,255,255,0.15)] py-2.5 sm:py-3.5 md:py-4'
+        }`}
+      >
+        <div className="max-w-[1440px] mx-auto flex items-center justify-between gap-2 sm:gap-3">
         
         {/* Alphasure Brand Logo */}
         <a 
@@ -1007,6 +1048,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
           </nav>
         </div>
       )}
+      </div>
     </header>
   );
 }

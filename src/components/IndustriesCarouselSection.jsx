@@ -113,7 +113,7 @@ export default function IndustriesCarouselSection() {
   };
 
   return (
-    <section 
+    <section
       className="industries-carousel-section relative w-full py-[25px] bg-[#FAF7F2] overflow-hidden select-none"
       id="industries"
     >
@@ -121,24 +121,10 @@ export default function IndustriesCarouselSection() {
 
         {/* ================= HEADING ONLY ================= */}
         <div className="text-center w-full max-w-5xl mx-auto mb-4 sm:mb-6 flex flex-col items-center px-2">
-          <h2 className="font-bold text-[#0B192C] tracking-tight whitespace-nowrap text-[clamp(1rem,3.4vw,2.65rem)] leading-tight">
+          <h2 className="alpha-h2 font-extrabold text-[#0B192C] tracking-tight">
             <span className="relative inline-block text-[#FA5A16]">
               Industries
               {/* Signature Animated Curved Underline SVG */}
-              <svg 
-                className="absolute left-0 -bottom-1.5 sm:-bottom-2.5 w-full h-2.5 sm:h-3.5 overflow-visible pointer-events-none" 
-                viewBox="0 0 200 20" 
-                fill="none" 
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path 
-                  d="M 4 16 Q 100 3, 196 16" 
-                  stroke="#FA5A16" 
-                  strokeWidth="3.5" 
-                  strokeLinecap="round" 
-                  className="animate-draw-curved-underline" 
-                />
-              </svg>
             </span>
             {' '}we serve
           </h2>
@@ -146,7 +132,7 @@ export default function IndustriesCarouselSection() {
 
         {/* ================= 3D COVER FLOW CAROUSEL STAGE WITH SIDE ARROWS ================= */}
         <div className="relative w-full flex items-center justify-center">
-          
+
           {/* Navigation Arrow Left */}
           <button
             onClick={prevSlide}
@@ -165,7 +151,7 @@ export default function IndustriesCarouselSection() {
             <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6 transition-transform duration-200 group-hover:translate-x-0.5" />
           </button>
 
-          <div 
+          <div
             className="industries-carousel-stage"
             onTouchStart={handleTouchStart}
             onTouchEnd={handleTouchEnd}

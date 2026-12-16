@@ -31,20 +31,6 @@ export default function TestimonialsPage({ onOpenModal }) {
             <span className="relative inline-block text-[#FA5A16]">
               Enterprises
               {/* Decorative Animated Curved Underline */}
-              <svg 
-                className="absolute left-0 -bottom-1.5 sm:-bottom-2.5 w-full h-2.5 sm:h-3.5 overflow-visible pointer-events-none" 
-                viewBox="0 0 200 20" 
-                fill="none" 
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path 
-                  d="M 4 16 Q 100 3, 196 16" 
-                  stroke="#FA5A16" 
-                  strokeWidth="3.5" 
-                  strokeLinecap="round" 
-                  className="animate-draw-curved-underline" 
-                />
-              </svg>
             </span>
           </h1>
 

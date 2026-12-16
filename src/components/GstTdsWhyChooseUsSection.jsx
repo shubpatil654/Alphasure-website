@@ -54,7 +54,7 @@ export default function GstTdsWhyChooseUsSection({ onOpenModal }) {
             </div>
 
             {/* Main Headline Title */}
-            <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-[56px] xl:text-[62px] font-black text-[#111827] tracking-tight leading-[1.08]">
+            <h2 className="alpha-h2 font-black text-[#111827] tracking-tight">
               Compliance <br />
               Made <span className="text-[#A67C52]">Simple.</span>
             </h2>

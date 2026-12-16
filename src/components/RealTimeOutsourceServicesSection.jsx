@@ -59,7 +59,7 @@ export default function RealTimeOutsourceServicesSection({ onOpenModal }) {
 
             {/* Main Title (2 Lines) */}
             <div className="space-y-1 sm:space-y-2">
-              <h2 className="text-4xl sm:text-5xl lg:text-[54px] xl:text-[62px] font-black text-white tracking-tight leading-[1.08] drop-shadow-2xl">
+              <h2 className="alpha-h2 font-black text-white tracking-tight drop-shadow-2xl">
                 Outsource Only
               </h2>
               <h3 className="text-4xl sm:text-5xl lg:text-[54px] xl:text-[62px] font-black tracking-tight leading-[1.08] bg-gradient-to-r from-[#F59E0B] via-[#F97316] to-[#EA580C] bg-clip-text text-transparent drop-shadow-xl">

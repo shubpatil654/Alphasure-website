@@ -74,7 +74,7 @@ export default function AnnualComplianceServicesSection({ onOpenModal }) {
           <span className="text-xs sm:text-sm font-bold tracking-widest text-[#003878] uppercase block mb-2 sm:mb-3">
             CORPORATE COMPLIANCE
           </span>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-slate-900 tracking-tight leading-tight">
+          <h2 className="alpha-h2 font-black text-slate-900 tracking-tight">
             Annual Compliance Services
           </h2>
           <p className="text-slate-600 font-medium text-sm sm:text-base mt-2.5 sm:mt-3">
