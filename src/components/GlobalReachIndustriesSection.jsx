@@ -324,17 +324,17 @@ export default function GlobalReachIndustriesSection() {
             </div>
 
             {/* Bottom Key Metrics Styled Directly After Reference Theme (Orange Top Bar + Bold White Stat) */}
-            <div className="flex flex-wrap items-start justify-center lg:justify-start gap-10 sm:gap-14 mt-5 sm:mt-6 pt-4 sm:pt-5 border-t border-white/[0.08]">
+            <div className="flex flex-wrap items-start justify-center lg:justify-start gap-12 sm:gap-16 lg:gap-20 mt-6 sm:mt-7 pt-5 sm:pt-6 border-t border-white/[0.08]">
               {/* Stat 1: 100+ Team */}
               <div className="flex flex-col items-center lg:items-start">
                 <span
-                  className="w-9 h-[3px] rounded-full bg-[#FA5A16] mb-2"
+                  className="w-12 h-[3.5px] rounded-full bg-[#FA5A16] mb-2.5"
                   aria-hidden="true"
                 />
-                <div className="text-2xl sm:text-3xl xl:text-[36px] font-extrabold text-white tracking-tight leading-none">
+                <div className="text-4xl sm:text-5xl xl:text-[52px] font-extrabold text-white tracking-tight leading-none">
                   100+
                 </div>
-                <div className="text-xs sm:text-[13px] font-semibold text-slate-300 mt-1.5">
+                <div className="text-sm sm:text-base lg:text-[17px] font-bold text-slate-200 mt-2">
                   Team
                 </div>
               </div>
@@ -342,13 +342,13 @@ export default function GlobalReachIndustriesSection() {
               {/* Stat 2: 11+ Years in Business */}
               <div className="flex flex-col items-center lg:items-start">
                 <span
-                  className="w-9 h-[3px] rounded-full bg-[#FA5A16] mb-2"
+                  className="w-12 h-[3.5px] rounded-full bg-[#FA5A16] mb-2.5"
                   aria-hidden="true"
                 />
-                <div className="text-2xl sm:text-3xl xl:text-[36px] font-extrabold text-white tracking-tight leading-none">
+                <div className="text-4xl sm:text-5xl xl:text-[52px] font-extrabold text-white tracking-tight leading-none">
                   11+
                 </div>
-                <div className="text-xs sm:text-[13px] font-semibold text-slate-300 mt-1.5">
+                <div className="text-sm sm:text-base lg:text-[17px] font-bold text-slate-200 mt-2">
                   Years in Business
                 </div>
               </div>

@@ -6,6 +6,7 @@ const SERVICES_DATA = [
     id: 'incorporation',
     number: '01',
     heading: 'Register your Business',
+    image: '/images/services/register-business-bg.jpg',
     subservices: [
       { name: 'Private limited company', id: 'pvt-ltd' },
       { name: 'Limited liability partnership', id: 'llp' },
@@ -17,6 +18,7 @@ const SERVICES_DATA = [
     id: 'accounting',
     number: '02',
     heading: 'Accounting',
+    image: '/images/services/accounting-bg.jpg',
     subservices: [
       { name: 'Periodic accounting', id: 'periodic-accounting' },
       { name: 'Real time accounting', id: 'real-time-accounting' },
@@ -27,6 +29,7 @@ const SERVICES_DATA = [
     id: 'tax-compliance',
     number: '03',
     heading: 'Compliance',
+    image: '/images/services/compliance-bg.jpg',
     subservices: [
       { name: 'GST registration', id: 'gst-tds-compliance' },
       { name: 'GST filing', id: 'gst-tds-compliance' },
@@ -38,6 +41,7 @@ const SERVICES_DATA = [
     id: 'other-services',
     number: '04',
     heading: 'Everything else',
+    image: '/images/services/everything-else-bg.jpg',
     subservices: [
       { name: 'Payroll', id: 'everything-else' },
       { name: 'Transfer pricing', id: 'everything-else' },
@@ -141,13 +145,13 @@ export default function ServicesSection({ onOpenModal, onNavigate }) {
       <div ref={stickyRef} className="services-sticky-viewport">
         <div className="max-w-[1280px] mx-auto w-full px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-0">
           {/* ================= SECTION HEADING ================= */}
-          <div className="mb-8 sm:mb-10 lg:mb-12">
+          <div className="mb-8 sm:mb-10 lg:mb-10">
             <h2 className="alpha-h2 font-extrabold text-[#0B192C] tracking-tight">
               Our <span className="text-[#FA5A16]">Services</span>
             </h2>
           </div>
 
-          {/* ================= 2-COLUMN SPLIT: LEFT 4 HEADINGS | RIGHT SUB-POINTS ================= */}
+          {/* ================= 2-COLUMN SPLIT: LEFT 4 HEADINGS | RIGHT IMAGE + BULLET SUB-POINTS ================= */}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 xl:gap-16 items-center">
             {/* LEFT COLUMN: 4 Numbered Service Headings with Active Vertical Bar */}
             <div className="lg:col-span-5 flex flex-col">
@@ -207,29 +211,49 @@ export default function ServicesSection({ onOpenModal, onNavigate }) {
               })}
             </div>
 
-            {/* RIGHT COLUMN: Clean Bullet-Point Sub-Services List (No Containers) */}
-            <div className="lg:col-span-7 w-full lg:pl-6">
-              <ul
+            {/* RIGHT COLUMN: Full-Bleed Editorial Background Image + Clean Bullet-Point Content Over It */}
+            <div className="lg:col-span-7 w-full">
+              <div
                 key={activeService.id}
-                className="services-content-panel space-y-4 sm:space-y-5"
+                className="services-content-panel relative rounded-[24px] overflow-hidden bg-[#0B192C] border border-slate-200/80 shadow-[0_20px_50px_-20px_rgba(11,25,44,0.16)] min-h-[340px] sm:min-h-[380px] lg:min-h-[420px] flex items-center p-7 sm:p-10 lg:p-12"
               >
-                {activeService.subservices.map((sub, idx) => (
-                  <li key={idx} className="flex items-start gap-3.5 sm:gap-4">
-                    <span
-                      className="w-2.5 h-2.5 rounded-full bg-[#FA5A16] mt-2.5 sm:mt-3 shrink-0"
-                      aria-hidden="true"
-                    />
-                    <button
-                      type="button"
-                      onClick={() => handleNavigateTarget(sub.id)}
-                      style={{ minHeight: 'unset' }}
-                      className="text-left text-xl sm:text-2xl lg:text-[26px] font-bold text-[#0B192C] hover:text-[#FA5A16] tracking-tight leading-snug transition-colors duration-200 cursor-pointer"
-                    >
-                      {sub.name}
-                    </button>
-                  </li>
-                ))}
-              </ul>
+                {/* Full-Bleed Background Image Related to the Active Heading */}
+                <img
+                  src={activeService.image}
+                  alt={activeService.heading}
+                  className="absolute inset-0 w-full h-full object-cover object-right pointer-events-none select-none"
+                />
+
+                {/* Soft Left-to-Right Dark Gradient Scrim for Crisp White Bullet Legibility */}
+                <div
+                  className="absolute inset-0 pointer-events-none"
+                  style={{
+                    background:
+                      'linear-gradient(90deg, rgba(11, 25, 44, 0.78) 0%, rgba(11, 25, 44, 0.44) 52%, rgba(11, 25, 44, 0.12) 100%)'
+                  }}
+                  aria-hidden="true"
+                />
+
+                {/* Bullet-Point Sub-Services Layered Over the Background Image */}
+                <ul className="relative z-10 space-y-4 sm:space-y-5 max-w-lg">
+                  {activeService.subservices.map((sub, idx) => (
+                    <li key={idx} className="flex items-start gap-3.5 sm:gap-4">
+                      <span
+                        className="w-2.5 h-2.5 rounded-full bg-[#FA5A16] mt-2.5 sm:mt-3 shrink-0"
+                        aria-hidden="true"
+                      />
+                      <button
+                        type="button"
+                        onClick={() => handleNavigateTarget(sub.id)}
+                        style={{ minHeight: 'unset' }}
+                        className="text-left text-xl sm:text-2xl lg:text-[25px] font-bold text-white hover:text-[#FA5A16] drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)] tracking-tight leading-snug transition-colors duration-200 cursor-pointer"
+                      >
+                        {sub.name}
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
           </div>
         </div>
