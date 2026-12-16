@@ -23,7 +23,7 @@ export default function Hero({ onOpenModal }) {
 
   return (
     <section className="relative min-h-screen min-h-[100dvh] w-full flex flex-col justify-between items-center overflow-hidden pt-32 sm:pt-36 md:pt-36 pb-6 sm:pb-8 select-none">
-      
+
       {/* ================= BACKGROUND: LIVE MOUNTAIN VIDEO ================= */}
       <div className="absolute inset-0 w-full h-full overflow-hidden pointer-events-none select-none z-0">
         <video
@@ -43,9 +43,9 @@ export default function Hero({ onOpenModal }) {
 
       {/* ================= HERO CONTENT (CENTER-ALIGNED) ================= */}
       <div className="relative z-10 w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 text-center flex-1 flex flex-col items-center justify-center py-4">
-        
+
         <div className="w-full max-w-5xl mx-auto text-center">
-          
+
           {/* Main Highlighted USP Headline: "Simplified" stays 100% locked in place while words roll smoothly */}
           <h1 className="alpha-display font-black tracking-tight flex flex-col sm:flex-row items-center sm:items-baseline justify-center gap-y-0.5 sm:gap-x-3.5 md:gap-x-4 text-center">
             {/* Fixed-width sizer locked to widest word ("Incorporation"); right-aligned on desktop so gap before "Simplified" never changes */}
@@ -74,17 +74,15 @@ export default function Hero({ onOpenModal }) {
                   <span
                     key={word}
                     aria-hidden={!isActive}
-                    className={`col-start-1 row-start-1 text-center sm:text-right text-[#FA5A16] font-black whitespace-nowrap will-change-transform ${
-                      isActive || isExiting
+                    className={`col-start-1 row-start-1 text-center sm:text-right bg-gradient-to-b from-[#FEF08A] via-[#FACC15] to-[#EAB308] bg-clip-text text-transparent py-1 -my-1 font-black whitespace-nowrap will-change-transform ${isActive || isExiting
                         ? 'transition-[transform,opacity] duration-[900ms] ease-[cubic-bezier(0.16,1,0.3,1)]'
                         : 'transition-none'
-                    } ${
-                      isActive
+                      } ${isActive
                         ? 'translate-y-0 opacity-100'
                         : isExiting
                           ? '-translate-y-[115%] opacity-0'
                           : 'translate-y-[115%] opacity-0'
-                    }`}
+                      }`}
                   >
                     {word}
                   </span>
@@ -106,14 +104,14 @@ export default function Hero({ onOpenModal }) {
           <div className="mt-6 sm:mt-7 md:mt-8 flex flex-col xs:flex-row sm:flex-row items-center justify-center gap-3 sm:gap-4 md:gap-5 w-full max-w-xs sm:max-w-none mx-auto">
             <a
               href="#services"
-              className="alpha-btn inline-flex items-center justify-center w-full sm:w-auto bg-[#FA5A16] hover:bg-[#e04806] text-white px-7 sm:px-9 py-3 rounded-xl shadow-btn-orange transition-all duration-200 transform hover:-translate-y-0.5 active:translate-y-0 text-shadow-subtle text-center min-h-[48px]"
+              className="alpha-btn inline-flex items-center justify-center w-full sm:w-auto bg-gradient-to-r from-[#FACC15] via-[#FDE047] to-[#EAB308] hover:from-[#FDE047] hover:via-[#FEF08A] hover:to-[#F59E0B] text-[#0B192C] font-extrabold px-7 sm:px-9 py-3 rounded-xl shadow-md transition-all duration-200 transform hover:-translate-y-0.5 active:translate-y-0 text-center min-h-[48px]"
             >
               Explore Services
             </a>
             <button
               onClick={onOpenModal}
               type="button"
-              className="alpha-btn inline-flex items-center justify-center w-full sm:w-auto bg-[#FA5A16]/20 hover:bg-[#FA5A16] border-2 border-[#FA5A16] text-white px-7 sm:px-9 py-3 rounded-xl shadow-lg shadow-orange-500/20 transition-all duration-200 transform hover:-translate-y-0.5 active:translate-y-0 text-shadow-subtle text-center min-h-[48px] backdrop-blur-md cursor-pointer"
+              className="alpha-btn inline-flex items-center justify-center w-full sm:w-auto bg-[#FACC15]/15 hover:bg-[#FACC15] border-2 border-[#FDE047] text-white hover:text-[#0B192C] font-bold px-7 sm:px-9 py-3 rounded-xl shadow-md transition-all duration-200 transform hover:-translate-y-0.5 active:translate-y-0 text-center min-h-[48px] backdrop-blur-md cursor-pointer"
             >
               Request A Call
             </button>

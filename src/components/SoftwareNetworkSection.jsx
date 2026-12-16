@@ -158,14 +158,14 @@ export default function SoftwareNetworkSection() {
 
       <div className="max-w-[1380px] mx-auto px-3 sm:px-5 lg:px-6 relative z-10">
 
-        {/* 2-Column Split: Left Side Heading & Content | Right Side Logos Network Diagram */}
+        {/* 2-Column Split: Left Side Logos Network Diagram | Right Side Heading & Content */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center w-full">
 
-          {/* ================= LEFT COLUMN: Heading & Description ================= */}
-          <div className="lg:col-span-6 flex flex-col justify-center text-center lg:text-left">
-            <h2 className="alpha-h2 font-extrabold text-[#1B2A4A] tracking-tight">
-              <span className="block">You choose the software,</span>
-              <span className="text-[#FA5A16] block">
+          {/* ================= RIGHT COLUMN (Desktop): Heading & Description ================= */}
+          <div className="order-1 lg:order-2 lg:col-span-7 flex flex-col justify-center text-center lg:text-left lg:pl-6">
+            <h2 className="text-[clamp(1.45rem,6vw,2.75rem)] lg:text-[clamp(2.1rem,3.35vw,3.35rem)] leading-[1.12] font-extrabold text-[#1B2A4A] tracking-[-0.02em]">
+              <span className="block whitespace-nowrap">You choose the software,</span>
+              <span className="text-[#FA5A16] block whitespace-nowrap mt-1">
                 We bring the{' '}
                 <span className="relative inline-block">
                   EXPERTISE.
@@ -208,8 +208,8 @@ export default function SoftwareNetworkSection() {
 
           </div>
 
-          {/* ================= RIGHT COLUMN: Circular Software Integration Network Diagram ================= */}
-          <div className="lg:col-span-6 flex justify-center items-center w-full">
+          {/* ================= LEFT COLUMN (Desktop): Circular Software Integration Network Diagram ================= */}
+          <div className="order-2 lg:order-1 lg:col-span-5 flex justify-center items-center w-full">
 
             {/* Desktop & Tablet Circular Network Diagram (800x800 scaling viewBox) */}
             <div className="relative w-full max-w-[480px] lg:max-w-[530px] aspect-square mx-auto hidden sm:block">
