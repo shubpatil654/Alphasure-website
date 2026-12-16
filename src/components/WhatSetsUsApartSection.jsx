@@ -42,7 +42,7 @@ export default function WhatSetsUsApartSection() {
       ref={sectionRef} 
       className="what-sets-us-apart-section relative w-full bg-white overflow-hidden select-none"
     >
-      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 pb-10 sm:pb-12 lg:pb-14">
         
         {/* Section Header */}
         <div className="text-center mb-8 sm:mb-10 lg:mb-12 flex flex-col items-center">

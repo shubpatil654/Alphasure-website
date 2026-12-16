@@ -161,7 +161,7 @@
 
 @layer base {
   html, body, #root {
-    overflow-x: hidden;
+    overflow-x: clip;
     max-width: 100vw;
     width: 100%;
     -webkit-text-size-adjust: 100%;
@@ -554,7 +554,7 @@ p, li, blockquote,
    ========================================================================== */
 
 /* Standard content sections across the entire website (25px vertical padding) */
-section:not([class*="min-h-"]):not([class*="min-h-[8"]):not([class*="min-h-[9"]):not([class*="min-h-screen"]):not(#hero) {
+section:not([class*="min-h-"]):not([class*="min-h-[8"]):not([class*="min-h-[9"]):not([class*="min-h-screen"]):not(#hero):not(#services) {
   padding-top: 25px !important;
   padding-bottom: 25px !important;
 }

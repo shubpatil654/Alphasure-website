@@ -1,155 +1,63 @@
 /* ==========================================================================
-   SERVICES SECTION - 4 HORIZONTAL EXPANDING PILLARS (LOGO COLORS)
+   SERVICES SECTION - PINNED SCROLL-DRIVEN 2-COLUMN SHOWCASE
    ========================================================================== */
 
-.services-accordion-wrapper {
+.services-scroll-section {
   position: relative;
   width: 100%;
   background: #FFFFFF;
-  padding-top: 25px;
-  padding-bottom: 25px;
-  overflow: hidden;
-  user-select: none;
 }
 
-@media (min-width: 640px) {
-  .services-accordion-wrapper {
-    padding-top: 25px;
-    padding-bottom: 25px;
-  }
-}
-
+/* Desktop Scroll Runway: pins the 75vh container smoothly while stepping through all 4 services */
 @media (min-width: 1024px) {
-  .services-accordion-wrapper {
-    padding-top: 25px;
-    padding-bottom: 25px;
+  .services-scroll-section {
+    height: 240vh;
+    overflow: visible;
+  }
+
+  .services-sticky-viewport {
+    position: sticky;
+    top: 116px;
+    height: 75vh;
+    min-height: 480px;
+    display: flex;
+    align-items: center;
   }
 }
 
-/* Flex Row Container on Desktop & Tablet */
-.services-accordion-container {
-  display: flex;
-  flex-direction: row;
-  gap: 0.85rem;
-  width: 100%;
-  min-height: 420px;
-  align-items: stretch;
-}
-
-@media (min-width: 1024px) {
-  .services-accordion-container {
-    gap: 1rem;
-    min-height: 460px;
+/* Mobile & Tablet: clean 75vh minimum height with tap-to-switch headings */
+@media (max-width: 1023px) {
+  .services-sticky-viewport {
+    position: relative;
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
   }
 }
 
-/* Individual Accordion Pillar Card */
-.services-accordion-card {
-  position: relative;
-  border-radius: 1.25rem;
-  overflow: hidden;
-  cursor: pointer;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 25px 1.25rem;
-  transition: flex 0.5s cubic-bezier(0.16, 1, 0.3, 1),
-              background-color 0.4s ease,
-              border-color 0.4s ease,
-              transform 0.35s ease,
-              box-shadow 0.4s ease;
-  user-select: none;
+.services-nav-row {
+  min-height: unset !important;
+  background: transparent;
 }
 
-/* Default state: When no card is hovered, all 4 cards are equal (25% each) */
-.services-card-default {
-  flex: 1;
-  background-color: #0B192C;
-  color: #FFFFFF;
-  border: 1.5px solid rgba(255, 255, 255, 0.08);
-  min-width: 150px;
-}
-
-.services-card-default:hover {
-  background-color: #11223A;
-  border-color: rgba(250, 90, 22, 0.5);
-  transform: translateY(-3px);
-  box-shadow: 0 12px 28px rgba(11, 25, 44, 0.22);
-}
-
-/* Collapsed state: When another card is expanded */
-.services-card-collapsed {
-  flex: 0.85;
-  background-color: #0B192C;
-  color: #FFFFFF;
-  border: 1.5px solid rgba(255, 255, 255, 0.06);
-  min-width: 140px;
-  padding-left: 0.85rem;
-  padding-right: 0.85rem;
-}
-
-.services-card-collapsed:hover {
-  background-color: #11223A;
-  border-color: rgba(250, 90, 22, 0.4);
-  transform: translateY(-2px);
-}
-
-/* Expanded state: The currently hovered / active card */
-.services-card-expanded {
-  flex: 2.45;
-  border: 2px solid;
-  box-shadow: 
-    0 20px 40px -10px rgba(11, 25, 44, 0.10),
-    0 6px 18px -4px rgba(0, 0, 0, 0.04);
-}
-
-/* Expanded Card Internal Content Animation */
-.services-expanded-content {
-  opacity: 0;
-  transform: translateY(6px);
-  transition: opacity 0.35s ease 0.12s, transform 0.35s ease 0.12s;
-  pointer-events: none;
-}
-
-.services-card-expanded .services-expanded-content {
-  opacity: 1;
-  transform: translateY(0);
-  pointer-events: auto;
-}
-
-/* Collapsed Card Bottom Bar */
-.services-collapsed-content {
-  transition: opacity 0.25s ease;
-}
-
-/* Mobile Stacked Accordion (< 768px) */
-@media (max-width: 767px) {
-  .services-accordion-container {
-    flex-direction: column;
-    min-height: auto;
-    gap: 0.75rem;
+/* Smooth fade-slide entrance whenever scroll advances to a new service */
+@keyframes servicesPanelReveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.99);
   }
-
-  .services-accordion-card {
-    min-height: 80px;
-    padding: 20px 1.15rem;
-    border-radius: 1rem;
-    flex: none !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    max-width: 100% !important;
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
   }
+}
 
-  .services-card-default,
-  .services-card-collapsed {
-    min-height: 80px;
-    min-width: 0 !important;
-    max-width: 100% !important;
-  }
+.services-content-panel {
+  animation: servicesPanelReveal 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
 
-  .services-card-expanded {
-    min-height: 380px;
-    min-width: 0 !important;
-    max-width: 100% !important;
+@media (prefers-reduced-motion: reduce) {
+  .services-content-panel {
+    animation: none;
   }
 }

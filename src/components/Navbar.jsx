@@ -227,7 +227,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
           <div className="flex flex-wrap items-center justify-center gap-x-3.5 sm:gap-x-5 gap-y-2 text-center">
             <p className="text-sm sm:text-base md:text-[17px] lg:text-[18px] font-semibold text-[#0B192C] leading-snug tracking-tight">
               <span>
-                Incorporate your company starting @ just{' '}
+                Incorporation @ just{' '}
                 <strong className="font-extrabold text-[#FA5A16]">₹10,000</strong>
               </span>
               <span className="mx-2.5 sm:mx-3 text-[#0B192C]/35 font-normal">|</span>
@@ -269,7 +269,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
         </a>
 
         {/* Desktop Navigation Menu */}
-        <nav className="hidden lg:flex items-center gap-1.5 xl:gap-3.5 flex-nowrap justify-center">
+        <nav className="hidden lg:flex items-center gap-4 xl:gap-6 2xl:gap-8 flex-nowrap justify-center">
           
           {/* HOME */}
           <a

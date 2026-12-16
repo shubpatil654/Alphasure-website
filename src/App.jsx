@@ -76,7 +76,7 @@ export default function App() {
   }
 
   return (
-    <div className="min-h-screen w-full relative bg-[#0e1726] text-white flex flex-col justify-between selection:bg-[#FA5A16] selection:text-white overflow-x-hidden">
+    <div className="min-h-screen w-full relative bg-[#0e1726] text-white flex flex-col justify-between selection:bg-[#FA5A16] selection:text-white overflow-x-clip">
       {/* Top Fixed Translucent Glass Navbar */}
       <Navbar 
         onOpenModal={() => setModalOpen(true)} 
@@ -121,9 +121,9 @@ export default function App() {
             <Hero onOpenModal={() => setModalOpen(true)} onNavigate={handleNavigate} />
             <ServicesSection onOpenModal={() => setModalOpen(true)} onNavigate={handleNavigate} />
             <PuzzleSection />
-            <WhatSetsUsApartSection />
             <SoftwareNetworkSection />
             <GettingStartedSection onOpenModal={() => setModalOpen(true)} />
+            <WhatSetsUsApartSection />
             <GlobalReachIndustriesSection />
             <LeaderSection />
             <ReviewsSection />

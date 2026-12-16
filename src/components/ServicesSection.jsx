@@ -1,122 +1,127 @@
-import React, { useState } from 'react';
-import { 
-  Building2, 
-  Calculator, 
-  ShieldCheck, 
-  Layers, 
-  ArrowRight, 
-  CheckCircle2,
-  ChevronDown
-} from 'lucide-react';
+import React, { useState, useEffect, useRef } from 'react';
 import './ServicesSection.css';
 
-// Pillar configurations with Alphasure logo colors (Orange #FA5A16 & Blue #0084F4)
 const SERVICES_DATA = [
   {
     id: 'incorporation',
     number: '01',
     heading: 'Register your Business',
-    shortTitle: 'Business Registration',
-    image: '/images/services/incorporation-plane.jpg',
-    themeColor: '#FA5A16',
-    bgClass: 'bg-[#FFF8F5]',
-    borderColor: 'border-[#FA5A16]/30',
-    accentColor: '#FA5A16',
-    iconColor: 'text-[#FA5A16]',
-    badgeBg: 'bg-[#FA5A16]/10 text-[#FA5A16]',
-    btnClass: 'bg-[#FA5A16] hover:bg-[#EA4A06]',
-    topBarColor: 'bg-[#FA5A16]',
-    icon: Building2,
-    targetPage: 'pvt-ltd',
     subservices: [
       { name: 'Private limited company', id: 'pvt-ltd' },
       { name: 'Limited liability partnership', id: 'llp' },
       { name: 'One person company', id: 'opc' },
-      { name: 'Secretarial compliance', id: 'secretarial' },
+      { name: 'Secretarial compliance', id: 'secretarial' }
     ]
   },
   {
     id: 'accounting',
     number: '02',
     heading: 'Accounting',
-    shortTitle: 'Accounting',
-    image: '/images/services/accounting-hand.jpg',
-    themeColor: '#0084F4',
-    bgClass: 'bg-[#F0F7FF]',
-    borderColor: 'border-[#0084F4]/30',
-    accentColor: '#0084F4',
-    iconColor: 'text-[#0084F4]',
-    badgeBg: 'bg-[#0084F4]/10 text-[#0084F4]',
-    btnClass: 'bg-[#0084F4] hover:bg-[#0070D6]',
-    topBarColor: 'bg-[#0084F4]',
-    icon: Calculator,
-    targetPage: 'periodic-accounting',
     subservices: [
       { name: 'Periodic accounting', id: 'periodic-accounting' },
       { name: 'Real time accounting', id: 'real-time-accounting' },
-      { name: 'Controller and CFO services', id: 'controller-services' },
+      { name: 'Controller and CFO services', id: 'controller-services' }
     ]
   },
   {
     id: 'tax-compliance',
     number: '03',
     heading: 'Compliance',
-    shortTitle: 'Compliance',
-    image: '/images/services/compliance-hourglass.png',
-    themeColor: '#FA5A16',
-    bgClass: 'bg-[#FFF8F5]',
-    borderColor: 'border-[#FA5A16]/30',
-    accentColor: '#FA5A16',
-    iconColor: 'text-[#FA5A16]',
-    badgeBg: 'bg-[#FA5A16]/10 text-[#FA5A16]',
-    btnClass: 'bg-[#FA5A16] hover:bg-[#EA4A06]',
-    topBarColor: 'bg-[#FA5A16]',
-    icon: ShieldCheck,
-    targetPage: 'gst-tds-compliance',
     subservices: [
       { name: 'GST registration', id: 'gst-tds-compliance' },
       { name: 'GST filing', id: 'gst-tds-compliance' },
       { name: 'TDS filing', id: 'gst-tds-compliance' },
-      { name: 'Income tax filing', id: 'gst-tds-compliance' },
+      { name: 'Income tax filing', id: 'gst-tds-compliance' }
     ]
   },
   {
     id: 'other-services',
     number: '04',
     heading: 'Everything else',
-    shortTitle: 'Everything Else',
-    image: '/images/services/everything-else-knife.png',
-    themeColor: '#0084F4',
-    bgClass: 'bg-[#F0F7FF]',
-    borderColor: 'border-[#0084F4]/30',
-    accentColor: '#0084F4',
-    iconColor: 'text-[#0084F4]',
-    badgeBg: 'bg-[#0084F4]/10 text-[#0084F4]',
-    btnClass: 'bg-[#0084F4] hover:bg-[#0070D6]',
-    topBarColor: 'bg-[#0084F4]',
-    icon: Layers,
-    targetPage: 'everything-else',
     subservices: [
       { name: 'Payroll', id: 'everything-else' },
       { name: 'Transfer pricing', id: 'everything-else' },
       { name: 'M & A', id: 'everything-else' },
       { name: 'International taxation', id: 'everything-else' },
       { name: 'IFRS and Ind AS', id: 'everything-else' },
-      { name: 'Corporate legal', id: 'everything-else' },
+      { name: 'Corporate legal', id: 'everything-else' }
     ]
   }
 ];
 
-export default function ServicesSection({ onOpenModal, onNavigate }) {
-  // All containers closed by default, open only on hover
-  const [activeId, setActiveId] = useState(null);
+const STICKY_TOP_OFFSET = 116; // Matches fixed announcement bar + navbar height
 
-  const handleCardClick = (serviceId) => {
-    setActiveId(prev => prev === serviceId ? null : serviceId);
+export default function ServicesSection({ onOpenModal, onNavigate }) {
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [segmentProgress, setSegmentProgress] = useState(0);
+  const sectionRef = useRef(null);
+  const stickyRef = useRef(null);
+
+  useEffect(() => {
+    let rafId = null;
+
+    const updateOnScroll = () => {
+      rafId = null;
+      const el = sectionRef.current;
+      const stickyEl = stickyRef.current;
+      if (!el || !stickyEl || window.innerWidth < 1024) return;
+
+      const rect = el.getBoundingClientRect();
+      const stickyHeight = stickyEl.offsetHeight;
+      const scrollableDistance = rect.height - stickyHeight;
+      if (scrollableDistance <= 0) return;
+
+      const scrolled = Math.min(
+        Math.max(STICKY_TOP_OFFSET - rect.top, 0),
+        scrollableDistance
+      );
+      const totalProgress = scrolled / scrollableDistance;
+      const scaled = totalProgress * SERVICES_DATA.length;
+      const nextIdx = Math.min(SERVICES_DATA.length - 1, Math.floor(scaled));
+      const segProg =
+        nextIdx === SERVICES_DATA.length - 1 && totalProgress >= 0.999
+          ? 1
+          : Math.min(Math.max(scaled - nextIdx, 0), 1);
+
+      setActiveIndex((prev) => (prev === nextIdx ? prev : nextIdx));
+      setSegmentProgress(segProg);
+    };
+
+    const handleScroll = () => {
+      if (rafId === null) {
+        rafId = window.requestAnimationFrame(updateOnScroll);
+      }
+    };
+
+    updateOnScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    window.addEventListener('resize', handleScroll, { passive: true });
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener('resize', handleScroll);
+      if (rafId !== null) window.cancelAnimationFrame(rafId);
+    };
+  }, []);
+
+  const handleHeadingClick = (idx) => {
+    setActiveIndex(idx);
+    const el = sectionRef.current;
+    const stickyEl = stickyRef.current;
+    if (el && stickyEl && window.innerWidth >= 1024) {
+      const rect = el.getBoundingClientRect();
+      const sectionTopDoc = window.scrollY + rect.top;
+      const scrollableDistance = rect.height - stickyEl.offsetHeight;
+      if (scrollableDistance > 0) {
+        const targetProgress = (idx + 0.12) / SERVICES_DATA.length;
+        const targetScrollY =
+          sectionTopDoc - STICKY_TOP_OFFSET + targetProgress * scrollableDistance;
+        window.scrollTo({ top: targetScrollY, behavior: 'smooth' });
+      }
+    }
   };
 
-  const handleSubserviceClick = (e, pageId) => {
-    e.stopPropagation();
+  const handleNavigateTarget = (pageId) => {
     if (onNavigate && pageId) {
       onNavigate(pageId);
     } else if (onOpenModal) {
@@ -124,181 +129,110 @@ export default function ServicesSection({ onOpenModal, onNavigate }) {
     }
   };
 
+  const activeService = SERVICES_DATA[activeIndex];
+
   return (
-    <section 
-      className="services-accordion-wrapper border-t border-slate-100" 
+    <section
       id="services"
-      onMouseLeave={() => setActiveId(null)}
+      ref={sectionRef}
+      className="services-scroll-section relative w-full bg-white border-t border-slate-100 select-none"
     >
-      <div className="max-w-[1240px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      {/* Sticky Pinned Container on Desktop — pauses cleanly while user scrolls through all 4 services */}
+      <div ref={stickyRef} className="services-sticky-viewport">
+        <div className="max-w-[1280px] mx-auto w-full px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-0">
+          {/* ================= SECTION HEADING ================= */}
+          <div className="mb-8 sm:mb-10 lg:mb-12">
+            <h2 className="alpha-h2 font-extrabold text-[#0B192C] tracking-tight">
+              Our <span className="text-[#FA5A16]">Services</span>
+            </h2>
+          </div>
 
-        {/* ================= SECTION HEADER ================= */}
-        <div className="text-center mb-5 sm:mb-7">
-          <h2 className="alpha-h2 font-bold text-[#0B192C] tracking-tight">
-            Our{' '}
-            <span className="relative inline-block text-[#FA5A16]">
-              Services
-              {/* Signature Curved Underline */}
-            </span>
-          </h2>
-        </div>
-
-        {/* ================= 4-PILLAR HORIZONTAL EXPANDING ACCORDION ================= */}
-        <div 
-          className="services-accordion-container"
-          onMouseLeave={() => setActiveId(null)}
-        >
-          {SERVICES_DATA.map((service) => {
-            const isExpanded = activeId === service.id;
-            const IconComponent = service.icon;
-
-            // Determine card styling state
-            const cardStateClass = isExpanded 
-              ? `services-card-expanded ${service.bgClass} ${service.borderColor}`
-              : (activeId === null ? 'services-card-default group' : 'services-card-collapsed group');
-
-            return (
-              <div
-                key={service.id}
-                className={`services-accordion-card ${cardStateClass}`}
-                onMouseEnter={() => setActiveId(service.id)}
-                onClick={() => handleCardClick(service.id)}
-                role="button"
-                tabIndex={0}
-                aria-expanded={isExpanded}
-                aria-label={`${service.heading} Services`}
-              >
-                {/* Top branded accent bar */}
-                <div 
-                  className="absolute top-0 left-0 right-0 h-1 transition-opacity z-20"
-                  style={{ backgroundColor: service.themeColor }}
-                />
-
-                {/* Full-Card Background Image: Bright and crisp when closed, Softly blurred when expanded */}
-                <div className="absolute inset-0 overflow-hidden pointer-events-none rounded-[1.25rem] z-0">
-                  <img 
-                    src={service.image} 
-                    alt="" 
-                    className={`w-full h-full object-cover transition-all duration-700 ${
-                      isExpanded 
-                        ? 'filter blur-md sm:blur-lg scale-105 opacity-35' 
-                        : 'filter brightness-[1.05] contrast-[1.02] group-hover:scale-105'
+          {/* ================= 2-COLUMN SPLIT: LEFT 4 HEADINGS | RIGHT SUB-POINTS ================= */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 xl:gap-16 items-center">
+            {/* LEFT COLUMN: 4 Numbered Service Headings with Active Vertical Bar */}
+            <div className="lg:col-span-5 flex flex-col">
+              {SERVICES_DATA.map((service, idx) => {
+                const isActive = idx === activeIndex;
+                return (
+                  <button
+                    key={service.id}
+                    type="button"
+                    onClick={() => handleHeadingClick(idx)}
+                    aria-current={isActive ? 'step' : undefined}
+                    className={`services-nav-row group relative w-full text-left py-4 sm:py-5 lg:py-6 pl-5 sm:pl-6 pr-3 border-b border-slate-200/80 first:border-t first:border-slate-200/80 transition-all duration-300 cursor-pointer focus:outline-none ${
+                      isActive ? 'is-active' : ''
                     }`}
-                  />
-                  <div 
-                    className={`absolute inset-0 transition-all duration-500 ${
-                      isExpanded 
-                        ? 'bg-white/70 backdrop-blur-[1px]' 
-                        : 'bg-gradient-to-b from-[#0B192C]/80 via-transparent to-black/60'
-                    }`} 
-                  />
-                </div>
+                  >
+                    {/* Left Vertical Accent Bar (Active Highlight + Scroll Fill) */}
+                    <span
+                      className={`absolute left-0 top-0 bottom-0 w-[3px] rounded-full transition-opacity duration-300 ${
+                        isActive
+                          ? 'bg-slate-200 opacity-100'
+                          : 'bg-slate-200 opacity-0 group-hover:opacity-60'
+                      }`}
+                      aria-hidden="true"
+                    >
+                      {isActive && (
+                        <span
+                          className="block w-full bg-[#FA5A16] rounded-full transition-all duration-150"
+                          style={{
+                            height: `${Math.max(22, Math.round(segmentProgress * 100))}%`
+                          }}
+                        />
+                      )}
+                    </span>
 
-                {/* ---------------- EXPANDED VIEW ---------------- */}
-                {isExpanded ? (
-                  <div className="services-expanded-content relative z-10 flex flex-col justify-between h-full w-full">
-                    
-                    {/* Header info */}
-                    <div>
-                      {/* Top Row: Icon + Heading beside it */}
-                      <div className="flex items-center gap-3 sm:gap-3.5 mb-3.5 sm:mb-4 pt-0.5">
-                        <div 
-                          className="w-10 h-10 rounded-xl bg-white shadow-2xs flex items-center justify-center border shrink-0"
-                          style={{ borderColor: `${service.themeColor}35` }}
-                        >
-                          <IconComponent className={`w-5 h-5 ${service.iconColor}`} />
-                        </div>
-
-                        {/* Pillar Title */}
-                        <h3 className="text-xl sm:text-2xl font-bold tracking-tight text-[#0B192C] min-w-0">
-                          {service.heading}
-                        </h3>
-                      </div>
-
-                      {/* Services Checklist: Single column line-by-line for pillars 1-3, grid for other-services */}
-                      <div className="mb-3">
-                        <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 block mb-2">
-                          Services Included:
-                        </span>
-                        <div 
-                          className={
-                            service.id === 'other-services' 
-                              ? "grid grid-cols-1 sm:grid-cols-2 gap-1.5 sm:gap-2" 
-                              : "flex flex-col gap-1.5 sm:gap-2"
-                          }
-                        >
-                          {service.subservices.map((sub, idx) => (
-                            <button
-                              key={idx}
-                              type="button"
-                              onClick={(e) => handleSubserviceClick(e, sub.id)}
-                              className="flex items-center justify-between w-full px-3 py-2 rounded-lg bg-white hover:bg-slate-50/90 border border-slate-200/80 shadow-2xs hover:shadow-xs text-left transition-all duration-200 group/item cursor-pointer"
-                            >
-                              <div className="flex items-center gap-2.5">
-                                <CheckCircle2 
-                                  size={15} 
-                                  className="shrink-0 transition-transform group-hover/item:scale-110" 
-                                  style={{ color: service.themeColor }}
-                                />
-                                <span className="text-xs sm:text-[13px] font-medium text-slate-800 transition-colors leading-tight">
-                                  {sub.name}
-                                </span>
-                              </div>
-                              <ArrowRight 
-                                size={13} 
-                                className="opacity-0 group-hover/item:opacity-100 group-hover/item:translate-x-0.5 transition-all text-slate-400 shrink-0" 
-                              />
-                            </button>
-                          ))}
-                        </div>
-                      </div>
-                    </div>
-
-                  </div>
-                ) : (
-                  /* ---------------- COLLAPSED / CLOSED VIEW ---------------- */
-                  <div className="services-collapsed-content relative z-10 flex flex-col justify-between h-full w-full">
-                    
-                    {/* Top: Branded Icon + Heading beside it */}
-                    <div className="flex items-center gap-2 sm:gap-2.5 pt-0.5 w-full">
-                      <div 
-                        className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl flex items-center justify-center shrink-0 transition-all duration-300 shadow-md backdrop-blur-md group-hover:scale-105"
-                        style={{ 
-                          backgroundColor: `${service.themeColor}40`, 
-                          border: `1.5px solid ${service.themeColor}90` 
-                        }}
+                    <div className="flex items-start gap-2.5 sm:gap-3">
+                      <span
+                        className={`text-xs sm:text-[13px] font-bold tracking-tight mt-1 transition-colors duration-300 ${
+                          isActive
+                            ? 'text-[#FA5A16]'
+                            : 'text-slate-400 group-hover:text-slate-500'
+                        }`}
                       >
-                        <IconComponent 
-                          className="w-4 h-4 sm:w-5 sm:h-5 text-white" 
-                        />
-                      </div>
-
-                      <h3 className="text-xs sm:text-sm md:text-[15px] font-bold tracking-tight text-white leading-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.95)] min-w-0 break-normal whitespace-normal">
+                        ({service.number})
+                      </span>
+                      <span
+                        className={`text-xl sm:text-2xl lg:text-[26px] xl:text-[30px] font-extrabold tracking-tight leading-[1.18] transition-all duration-300 ${
+                          isActive
+                            ? 'text-[#0B192C] translate-x-1'
+                            : 'text-slate-400/90 group-hover:text-slate-600'
+                        }`}
+                      >
                         {service.heading}
-                      </h3>
-
-                      {/* Mobile Expand Indicator */}
-                      <ChevronDown size={16} className="text-white/90 sm:hidden ml-auto shrink-0" />
+                      </span>
                     </div>
+                  </button>
+                );
+              })}
+            </div>
 
-                    {/* Bottom: Hover to Reveal hint badge */}
-                    <div className="w-full flex items-center justify-center">
-                      <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-black/60 backdrop-blur-md border border-white/20 text-white/95 text-[11px] sm:text-xs font-semibold tracking-wide shadow-lg group-hover:border-white/50 group-hover:bg-black/75 transition-all duration-300">
-                        <span 
-                          className="w-1.5 h-1.5 rounded-full animate-pulse"
-                          style={{ backgroundColor: service.themeColor }}
-                        />
-                        <span>Hover to reveal</span>
-                      </div>
-                    </div>
-
-                  </div>
-                )}
-              </div>
-            );
-          })}
+            {/* RIGHT COLUMN: Clean Bullet-Point Sub-Services List (No Containers) */}
+            <div className="lg:col-span-7 w-full lg:pl-6">
+              <ul
+                key={activeService.id}
+                className="services-content-panel space-y-4 sm:space-y-5"
+              >
+                {activeService.subservices.map((sub, idx) => (
+                  <li key={idx} className="flex items-start gap-3.5 sm:gap-4">
+                    <span
+                      className="w-2.5 h-2.5 rounded-full bg-[#FA5A16] mt-2.5 sm:mt-3 shrink-0"
+                      aria-hidden="true"
+                    />
+                    <button
+                      type="button"
+                      onClick={() => handleNavigateTarget(sub.id)}
+                      style={{ minHeight: 'unset' }}
+                      className="text-left text-xl sm:text-2xl lg:text-[26px] font-bold text-[#0B192C] hover:text-[#FA5A16] tracking-tight leading-snug transition-colors duration-200 cursor-pointer"
+                    >
+                      {sub.name}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
         </div>
-
       </div>
     </section>
   );
