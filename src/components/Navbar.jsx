@@ -308,9 +308,9 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
             {/* Register Your Business Menu Card */}
             <div 
               style={{
-                width: '740px',
-                maxWidth: '95vw',
-                left: '-160px',
+                width: '390px',
+                maxWidth: '92vw',
+                left: '-16px',
               }}
               className={`absolute top-full pt-3 z-50 transition-all duration-200 ease-out ${
                 isRegisterOpen 
@@ -325,98 +325,72 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
 
               <div 
                 style={{
-                  borderRadius: '24px',
+                  borderRadius: '20px',
                   boxShadow: '0 25px 60px -15px rgba(15, 23, 42, 0.22), 0 0 0 1px rgba(226, 232, 240, 0.95)',
                   backgroundColor: '#ffffff',
-                  padding: '24px 28px',
+                  padding: '18px 20px',
                 }}
                 className="select-none"
               >
                 {/* Top Header Bar */}
                 <div 
                   style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    paddingBottom: '14px',
-                    marginBottom: '16px',
+                    paddingBottom: '12px',
+                    marginBottom: '10px',
                     borderBottom: '1px solid #f1f5f9',
                   }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                    <div className="w-9 h-9 rounded-xl bg-orange-50 border border-orange-200/80 flex items-center justify-center shrink-0 shadow-xs">
-                      <Sparkles className="w-4.5 h-4.5 text-[#FA5A16]" />
-                    </div>
-                    <div>
-                      <span style={{ fontSize: '13px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#1E293B' }}>
-                        Corporate Registration & Compliance
-                      </span>
-                    </div>
-                  </div>
+                  <span style={{ fontSize: '11.5px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#64748B' }}>
+                    Corporate Registration & Compliance
+                  </span>
                 </div>
 
-                {/* 2-Column Grid */}
-                <div 
-                  style={{
-                    display: 'grid',
-                    gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
-                    gap: '10px 18px',
-                  }}
-                >
-                  {registerSubmenu.map((item) => {
-                    const IconComp = item.icon;
-                    return (
-                      <button
-                        key={item.id}
-                        onClick={() => {
-                          setIsRegisterOpen(false);
-                          if (onNavigate) onNavigate(item.id);
-                        }}
-                        className="group/item flex items-start gap-3.5 p-3 rounded-xl hover:bg-slate-50/90 transition-all duration-150 text-left cursor-pointer w-full"
-                      >
-                        <div className="mt-0.5 text-[#FA5A16] shrink-0 p-2 rounded-lg bg-orange-50/80 group-hover/item:scale-105 transition-transform duration-150">
-                          <IconComp className="w-5 h-5" />
-                        </div>
-                        <div className="flex flex-col min-w-0">
-                          <span 
-                            style={{ fontSize: '15px', fontWeight: 700, color: '#0f172a', lineHeight: 1.3 }} 
-                            className="group-hover/item:text-[#FA5A16] transition-colors"
-                          >
-                            {item.name}
-                          </span>
-                          <span 
-                            style={{ fontSize: '13px', color: '#64748b', fontWeight: 500, marginTop: '3px' }}
-                            className="inline-flex items-center gap-1.5 group-hover/item:text-slate-800 transition-colors"
-                          >
-                            <span>{item.subheading}</span>
-                            <ArrowRight className="w-3.5 h-3.5 text-[#FA5A16] transform transition-transform duration-150 group-hover/item:translate-x-1" />
-                          </span>
-                        </div>
-                      </button>
-                    );
-                  })}
+                {/* Single-Column List View (No Icons) */}
+                <div className="flex flex-col gap-1">
+                  {registerSubmenu.map((item) => (
+                    <button
+                      key={item.id}
+                      onClick={() => {
+                        setIsRegisterOpen(false);
+                        if (onNavigate) onNavigate(item.id);
+                      }}
+                      style={{ minHeight: 'unset' }}
+                      className="group/item flex items-center justify-between px-3 py-2.5 rounded-xl hover:bg-slate-50 transition-all duration-150 text-left cursor-pointer w-full"
+                    >
+                      <div className="flex flex-col min-w-0">
+                        <span 
+                          style={{ fontSize: '14.5px', fontWeight: 700, color: '#0f172a', lineHeight: 1.3 }} 
+                          className="group-hover/item:text-[#FA5A16] transition-colors"
+                        >
+                          {item.name}
+                        </span>
+                        <span 
+                          style={{ fontSize: '12.5px', color: '#64748b', fontWeight: 500, marginTop: '2px' }}
+                          className="group-hover/item:text-slate-700 transition-colors"
+                        >
+                          {item.subheading}
+                        </span>
+                      </div>
+                      <ArrowRight className="w-4 h-4 text-slate-300 group-hover/item:text-[#FA5A16] transform transition-all duration-150 group-hover/item:translate-x-0.5 shrink-0 ml-3" />
+                    </button>
+                  ))}
                 </div>
 
                 {/* Bottom Guidance Footer Strip */}
                 <div 
                   style={{
-                    marginTop: '16px',
-                    paddingTop: '14px',
+                    marginTop: '12px',
+                    paddingTop: '12px',
                     borderTop: '1px solid #f1f5f9',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
                   }}
                 >
-                  <span style={{ fontSize: '13px', color: '#475569', fontWeight: 500 }}>
-                    Not sure which business structure fits you best?
-                  </span>
                   <button
                     onClick={() => {
                       setIsRegisterOpen(false);
                       if (onOpenModal) onOpenModal();
                     }}
-                    className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-orange-50 hover:bg-orange-100 border border-orange-200/80 text-[#FA5A16] font-bold text-xs sm:text-sm transition-all hover:scale-102 active:scale-98 shadow-xs cursor-pointer"
+                    style={{ minHeight: 'unset' }}
+                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-orange-50 hover:bg-orange-100 border border-orange-200/80 text-[#FA5A16] font-bold text-xs sm:text-sm transition-all cursor-pointer"
                   >
                     <span>Talk to an Expert Advisor</span>
                     <ArrowRight className="w-3.5 h-3.5" />
@@ -450,9 +424,9 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
             {/* Accounting and Compliance Menu Card */}
             <div 
               style={{
-                width: '740px',
-                maxWidth: '95vw',
-                left: '-260px',
+                width: '390px',
+                maxWidth: '92vw',
+                left: '-16px',
               }}
               className={`absolute top-full pt-3 z-50 transition-all duration-200 ease-out ${
                 isAccountingOpen 
@@ -467,98 +441,72 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
 
               <div 
                 style={{
-                  borderRadius: '24px',
+                  borderRadius: '20px',
                   boxShadow: '0 25px 60px -15px rgba(15, 23, 42, 0.22), 0 0 0 1px rgba(226, 232, 240, 0.95)',
                   backgroundColor: '#ffffff',
-                  padding: '24px 28px',
+                  padding: '18px 20px',
                 }}
                 className="select-none"
               >
                 {/* Top Header Bar */}
                 <div 
                   style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    paddingBottom: '14px',
-                    marginBottom: '16px',
+                    paddingBottom: '12px',
+                    marginBottom: '10px',
                     borderBottom: '1px solid #f1f5f9',
                   }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                    <div className="w-9 h-9 rounded-xl bg-blue-50 border border-blue-200/80 flex items-center justify-center shrink-0 shadow-xs">
-                      <Calculator className="w-4.5 h-4.5 text-[#2563EB]" />
-                    </div>
-                    <div>
-                      <span style={{ fontSize: '13px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#1E293B' }}>
-                        Accounting, Bookkeeping & Tax Compliance
-                      </span>
-                    </div>
-                  </div>
+                  <span style={{ fontSize: '11.5px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#64748B' }}>
+                    Accounting, Bookkeeping & Tax Compliance
+                  </span>
                 </div>
 
-                {/* 2-Column Grid */}
-                <div 
-                  style={{
-                    display: 'grid',
-                    gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
-                    gap: '10px 18px',
-                  }}
-                >
-                  {accountingSubmenu.map((item) => {
-                    const IconComp = item.icon;
-                    return (
-                      <button
-                        key={item.id}
-                        onClick={() => {
-                          setIsAccountingOpen(false);
-                          if (onNavigate) onNavigate(item.id);
-                        }}
-                        className="group/item flex items-start gap-3.5 p-3 rounded-xl hover:bg-slate-50/90 transition-all duration-150 text-left cursor-pointer w-full"
-                      >
-                        <div className="mt-0.5 text-[#2563EB] shrink-0 p-2 rounded-lg bg-blue-50/80 group-hover/item:scale-105 transition-transform duration-150">
-                          <IconComp className="w-5 h-5" />
-                        </div>
-                        <div className="flex flex-col min-w-0">
-                          <span 
-                            style={{ fontSize: '15px', fontWeight: 700, color: '#0f172a', lineHeight: 1.3 }} 
-                            className="group-hover/item:text-[#2563EB] transition-colors"
-                          >
-                            {item.name}
-                          </span>
-                          <span 
-                            style={{ fontSize: '13px', color: '#64748b', fontWeight: 500, marginTop: '3px' }}
-                            className="inline-flex items-center gap-1.5 group-hover/item:text-slate-800 transition-colors"
-                          >
-                            <span>{item.subheading}</span>
-                            <ArrowRight className="w-3.5 h-3.5 text-[#2563EB] transform transition-transform duration-150 group-hover/item:translate-x-1" />
-                          </span>
-                        </div>
-                      </button>
-                    );
-                  })}
+                {/* Single-Column List View (No Icons) */}
+                <div className="flex flex-col gap-1">
+                  {accountingSubmenu.map((item) => (
+                    <button
+                      key={item.id}
+                      onClick={() => {
+                        setIsAccountingOpen(false);
+                        if (onNavigate) onNavigate(item.id);
+                      }}
+                      style={{ minHeight: 'unset' }}
+                      className="group/item flex items-center justify-between px-3 py-2.5 rounded-xl hover:bg-slate-50 transition-all duration-150 text-left cursor-pointer w-full"
+                    >
+                      <div className="flex flex-col min-w-0">
+                        <span 
+                          style={{ fontSize: '14.5px', fontWeight: 700, color: '#0f172a', lineHeight: 1.3 }} 
+                          className="group-hover/item:text-[#FA5A16] transition-colors"
+                        >
+                          {item.name}
+                        </span>
+                        <span 
+                          style={{ fontSize: '12.5px', color: '#64748b', fontWeight: 500, marginTop: '2px' }}
+                          className="group-hover/item:text-slate-700 transition-colors"
+                        >
+                          {item.subheading}
+                        </span>
+                      </div>
+                      <ArrowRight className="w-4 h-4 text-slate-300 group-hover/item:text-[#FA5A16] transform transition-all duration-150 group-hover/item:translate-x-0.5 shrink-0 ml-3" />
+                    </button>
+                  ))}
                 </div>
 
                 {/* Bottom Guidance Footer Strip */}
                 <div 
                   style={{
-                    marginTop: '16px',
-                    paddingTop: '14px',
+                    marginTop: '12px',
+                    paddingTop: '12px',
                     borderTop: '1px solid #f1f5f9',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
                   }}
                 >
-                  <span style={{ fontSize: '13px', color: '#475569', fontWeight: 500 }}>
-                    Need a custom bookkeeping & accounting setup?
-                  </span>
                   <button
                     onClick={() => {
                       setIsAccountingOpen(false);
                       if (onOpenModal) onOpenModal();
                     }}
-                    className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-orange-50 hover:bg-orange-100 border border-orange-200/80 text-[#FA5A16] font-bold text-xs sm:text-sm transition-all hover:scale-102 active:scale-98 shadow-xs cursor-pointer"
+                    style={{ minHeight: 'unset' }}
+                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-orange-50 hover:bg-orange-100 border border-orange-200/80 text-[#FA5A16] font-bold text-xs sm:text-sm transition-all cursor-pointer"
                   >
                     <span>Schedule Free Consultation</span>
                     <ArrowRight className="w-3.5 h-3.5" />
@@ -611,9 +559,9 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
             {/* About Dropdown Menu Card */}
             <div 
               style={{
-                width: '540px',
+                width: '320px',
                 maxWidth: '92vw',
-                left: '-180px',
+                left: '-16px',
               }}
               className={`absolute top-full pt-3 z-50 transition-all duration-200 ease-out ${
                 isAboutOpen 
@@ -628,79 +576,42 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
 
               <div 
                 style={{
-                  borderRadius: '24px',
+                  borderRadius: '20px',
                   boxShadow: '0 25px 60px -15px rgba(15, 23, 42, 0.22), 0 0 0 1px rgba(226, 232, 240, 0.95)',
                   backgroundColor: '#ffffff',
-                  padding: '22px 24px',
+                  padding: '16px 18px',
                 }}
                 className="select-none"
               >
-                {/* 2 Items Grid */}
-                <div 
-                  style={{
-                    display: 'grid',
-                    gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
-                    gap: '12px',
-                  }}
-                >
-                  {aboutSubmenu.map((item) => {
-                    const IconComp = item.icon;
-                    return (
-                      <button
-                        key={item.id}
-                        onClick={() => {
-                          setIsAboutOpen(false);
-                          if (onNavigate) onNavigate(item.id);
-                        }}
-                        className="group/item flex items-start gap-3 p-3 rounded-xl hover:bg-slate-50 transition-all duration-150 text-left cursor-pointer w-full border border-slate-100 hover:border-slate-200"
-                      >
-                        <div className="mt-0.5 text-[#D97706] shrink-0 p-2 rounded-lg bg-amber-50 group-hover/item:scale-105 transition-transform duration-150">
-                          <IconComp className="w-5 h-5" />
-                        </div>
-                        <div className="flex flex-col min-w-0">
-                          <span 
-                            style={{ fontSize: '15px', fontWeight: 700, color: '#0f172a', lineHeight: 1.3 }} 
-                            className="group-hover/item:text-[#D97706] transition-colors"
-                          >
-                            {item.name}
-                          </span>
-                          <span 
-                            style={{ fontSize: '12.5px', color: '#64748b', fontWeight: 500, marginTop: '2px' }}
-                            className="inline-flex items-center gap-1 group-hover/item:text-slate-800 transition-colors"
-                          >
-                            <span>{item.subheading}</span>
-                            <ArrowRight className="w-3.5 h-3.5 text-[#D97706] transform transition-transform duration-150 group-hover/item:translate-x-1" />
-                          </span>
-                        </div>
-                      </button>
-                    );
-                  })}
-                </div>
-
-                {/* Bottom Guidance Strip */}
-                <div 
-                  style={{
-                    marginTop: '16px',
-                    paddingTop: '14px',
-                    borderTop: '1px solid #f1f5f9',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                  }}
-                >
-                  <span style={{ fontSize: '13px', color: '#475569', fontWeight: 500 }}>
-                    Want to learn more about our team?
-                  </span>
-                  <button
-                    onClick={() => {
-                      setIsAboutOpen(false);
-                      if (onNavigate) onNavigate('about');
-                    }}
-                    className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-orange-50 hover:bg-orange-100 border border-orange-200/80 text-[#FA5A16] font-bold text-xs transition-all hover:scale-102 active:scale-98 shadow-xs cursor-pointer"
-                  >
-                    <span>Our Story</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </button>
+                {/* Single-Column List View (No Icons) */}
+                <div className="flex flex-col gap-1">
+                  {aboutSubmenu.map((item) => (
+                    <button
+                      key={item.id}
+                      onClick={() => {
+                        setIsAboutOpen(false);
+                        if (onNavigate) onNavigate(item.id);
+                      }}
+                      style={{ minHeight: 'unset' }}
+                      className="group/item flex items-center justify-between px-3 py-2.5 rounded-xl hover:bg-slate-50 transition-all duration-150 text-left cursor-pointer w-full"
+                    >
+                      <div className="flex flex-col min-w-0">
+                        <span 
+                          style={{ fontSize: '14.5px', fontWeight: 700, color: '#0f172a', lineHeight: 1.3 }} 
+                          className="group-hover/item:text-[#FA5A16] transition-colors"
+                        >
+                          {item.name}
+                        </span>
+                        <span 
+                          style={{ fontSize: '12.5px', color: '#64748b', fontWeight: 500, marginTop: '2px' }}
+                          className="group-hover/item:text-slate-700 transition-colors"
+                        >
+                          {item.subheading}
+                        </span>
+                      </div>
+                      <ArrowRight className="w-4 h-4 text-slate-300 group-hover/item:text-[#FA5A16] transform transition-all duration-150 group-hover/item:translate-x-0.5 shrink-0 ml-3" />
+                    </button>
+                  ))}
                 </div>
               </div>
             </div>
@@ -731,9 +642,9 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
             {/* Resources Dropdown Menu Card */}
             <div 
               style={{
-                width: '360px',
+                width: '310px',
                 maxWidth: '92vw',
-                right: '-20px',
+                right: '-16px',
               }}
               className={`absolute top-full pt-3 z-50 transition-all duration-200 ease-out ${
                 isResourcesOpen 
@@ -748,16 +659,15 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
 
               <div 
                 style={{
-                  borderRadius: '24px',
+                  borderRadius: '20px',
                   boxShadow: '0 25px 60px -15px rgba(15, 23, 42, 0.22), 0 0 0 1px rgba(226, 232, 240, 0.95)',
                   backgroundColor: '#ffffff',
                   padding: '16px 18px',
                 }}
                 className="select-none"
               >
-                <div className="flex flex-col gap-2">
+                <div className="flex flex-col gap-1">
                   {resourcesSubmenu.map((item) => {
-                    const IconComp = item.icon;
                     const isSubActive = activePage === item.id;
                     return (
                       <button
@@ -766,15 +676,13 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                           setIsResourcesOpen(false);
                           if (onNavigate) onNavigate(item.id);
                         }}
-                        className={`group/item flex items-start gap-3 p-2.5 rounded-xl transition-all duration-150 text-left cursor-pointer w-full border ${
+                        style={{ minHeight: 'unset' }}
+                        className={`group/item flex items-center justify-between px-3 py-2.5 rounded-xl transition-all duration-150 text-left cursor-pointer w-full ${
                           isSubActive
-                            ? 'bg-orange-50/70 border-orange-200'
-                            : 'hover:bg-slate-50 border-slate-100 hover:border-slate-200'
+                            ? 'bg-orange-50/70'
+                            : 'hover:bg-slate-50'
                         }`}
                       >
-                        <div className="mt-0.5 text-[#FA5A16] shrink-0 p-2 rounded-lg bg-orange-50 group-hover/item:scale-105 transition-transform duration-150">
-                          <IconComp className="w-4.5 h-4.5" />
-                        </div>
                         <div className="flex flex-col min-w-0">
                           <span 
                             style={{ fontSize: '14.5px', fontWeight: 700, color: '#0f172a', lineHeight: 1.3 }} 
@@ -783,13 +691,13 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                             {item.name}
                           </span>
                           <span 
-                            style={{ fontSize: '12px', color: '#64748b', fontWeight: 500, marginTop: '2px' }}
-                            className="inline-flex items-center gap-1 group-hover/item:text-slate-800 transition-colors"
+                            style={{ fontSize: '12.5px', color: '#64748b', fontWeight: 500, marginTop: '2px' }}
+                            className="group-hover/item:text-slate-700 transition-colors"
                           >
-                            <span>{item.subheading}</span>
-                            <ArrowRight className="w-3 h-3 text-[#FA5A16] transform transition-transform duration-150 group-hover/item:translate-x-1" />
+                            {item.subheading}
                           </span>
                         </div>
+                        <ArrowRight className="w-4 h-4 text-slate-300 group-hover/item:text-[#FA5A16] transform transition-all duration-150 group-hover/item:translate-x-0.5 shrink-0 ml-3" />
                       </button>
                     );
                   })}

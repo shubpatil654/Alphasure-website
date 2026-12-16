@@ -75,13 +75,13 @@ export default function LimitedLiabilityPartnershipPage({ onOpenModal }) {
                 </span>
               </div>
 
-              {/* Main Headline Title (Exact Font & Typography as Pvt Ltd) */}
-              <div className="space-y-1 sm:space-y-2">
-                <h1 className="alpha-h1 font-bold text-white tracking-tight drop-shadow-2xl">
+              {/* Main Headline Title */}
+              <div className="space-y-1.5 sm:space-y-2">
+                <h1 className="text-5xl sm:text-6xl md:text-[64px] lg:text-[68px] xl:text-[74px] font-extrabold text-white tracking-tight leading-[1.06] drop-shadow-2xl">
                   Fly Together.
                 </h1>
-                <h2 className="alpha-h2 font-bold text-white tracking-tight drop-shadow-xl">
-                  We’ll Take Care of <span className="whitespace-nowrap">What’s Below</span>
+                <h2 className="text-2xl sm:text-3xl md:text-[34px] lg:text-[34px] xl:text-[40px] font-bold text-white tracking-tight leading-tight drop-shadow-xl whitespace-normal lg:whitespace-nowrap">
+                  We’ll Take Care of What’s Below
                 </h2>
               </div>
 

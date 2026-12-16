@@ -47,18 +47,18 @@ export default function PrivateLimitedPage({ onOpenModal }) {
             muted
             playsInline
             poster="/images/clean-rocket-hero-bg.jpg"
-            className="w-full h-full object-cover object-center filter brightness-[1.10] contrast-[1.02]"
+            className="w-full h-full object-cover object-center filter brightness-[0.78] contrast-[1.04]"
           >
             <source src="/videos/rocket-hero-video.mp4" type="video/mp4" />
             <img
               src="/images/clean-rocket-hero-bg.jpg"
               alt="Rocket Launch - Dream Big. We'll Help Launch It"
-              className="w-full h-full object-cover object-center filter brightness-[1.10] contrast-[1.02]"
+              className="w-full h-full object-cover object-center filter brightness-[0.78] contrast-[1.04]"
             />
           </video>
 
-          {/* Soft directional gradient to keep text crisp while keeping the rocket video bright and vivid */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black/35 via-black/10 to-transparent pointer-events-none" />
+          {/* Balanced dark gradient to keep text and orange headline crisp */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/25 to-black/10 pointer-events-none" />
         </div>
 
         <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
@@ -75,11 +75,11 @@ export default function PrivateLimitedPage({ onOpenModal }) {
               </div>
 
               {/* Main Headline Title */}
-              <div className="space-y-1 sm:space-y-2">
-                <h2 className="alpha-h2 font-bold text-white tracking-tight drop-shadow-xl whitespace-normal sm:whitespace-nowrap">
+              <div className="space-y-1 sm:space-y-1.5">
+                <h2 className="text-3xl sm:text-4xl lg:text-[40px] xl:text-[46px] font-bold text-white tracking-tight leading-tight drop-shadow-xl whitespace-normal sm:whitespace-nowrap">
                   Dream Big. We’ll Help
                 </h2>
-                <h1 className="alpha-h1 font-bold text-white tracking-tight drop-shadow-2xl">
+                <h1 className="text-5xl sm:text-6xl md:text-[68px] lg:text-[74px] xl:text-[84px] font-extrabold text-[#FA5A16] tracking-tight leading-[1.05] drop-shadow-[0_4px_20px_rgba(0,0,0,0.45)]">
                   Launch It
                 </h1>
               </div>
