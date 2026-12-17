@@ -120,14 +120,14 @@ export default function AccountingCompliancePricingSection({ onOpenModal }) {
               {/* Dropdown 1: Choose City Type */}
               <div className="flex flex-col space-y-2.5">
                 <label className="text-sm sm:text-base font-black text-slate-950 uppercase tracking-wider flex items-center gap-2">
-                  <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#FA5A16] text-white flex items-center justify-center text-xs font-bold shrink-0">1</span>
+                  <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#EAB308] text-[#0B192C] flex items-center justify-center text-xs font-bold shrink-0">1</span>
                   <span>Choose City Type</span>
                 </label>
                 <div className="relative">
                   <select
                     value={cityTier}
                     onChange={(e) => setCityTier(e.target.value)}
-                    className="w-full bg-[#FAF7F2] hover:bg-[#F5EFE6] text-slate-950 font-bold text-sm sm:text-base md:text-lg py-3.5 sm:py-4 pl-4 pr-10 rounded-2xl border-2 border-[#E5D8C5] focus:border-[#FA5A16] focus:ring-2 focus:ring-[#FA5A16]/20 outline-none transition-all cursor-pointer appearance-none shadow-xs"
+                    className="w-full bg-[#FAF7F2] hover:bg-[#F5EFE6] text-slate-950 font-bold text-sm sm:text-base md:text-lg py-3.5 sm:py-4 pl-4 pr-10 rounded-2xl border-2 border-[#E5D8C5] focus:border-[#EAB308] focus:ring-2 focus:ring-[#EAB308]/20 outline-none transition-all cursor-pointer appearance-none shadow-xs"
                   >
                     <option value="other-cities">Any other City (Tier 2)</option>
                     <option value="top-metros">Top Metro Cities (Tier 1)</option>
@@ -142,14 +142,14 @@ export default function AccountingCompliancePricingSection({ onOpenModal }) {
               {/* Dropdown 2: Number of Transactions */}
               <div className="flex flex-col space-y-2.5">
                 <label className="text-sm sm:text-base font-black text-slate-950 uppercase tracking-wider flex items-center gap-2">
-                  <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#FA5A16] text-white flex items-center justify-center text-xs font-bold shrink-0">2</span>
+                  <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#EAB308] text-[#0B192C] flex items-center justify-center text-xs font-bold shrink-0">2</span>
                   <span>Number of Transactions</span>
                 </label>
                 <div className="relative">
                   <select
                     value={transactions}
                     onChange={(e) => setTransactions(e.target.value)}
-                    className="w-full bg-[#FAF7F2] hover:bg-[#F5EFE6] text-slate-950 font-bold text-sm sm:text-base md:text-lg py-3.5 sm:py-4 pl-4 pr-10 rounded-2xl border-2 border-[#E5D8C5] focus:border-[#FA5A16] focus:ring-2 focus:ring-[#FA5A16]/20 outline-none transition-all cursor-pointer appearance-none shadow-xs"
+                    className="w-full bg-[#FAF7F2] hover:bg-[#F5EFE6] text-slate-950 font-bold text-sm sm:text-base md:text-lg py-3.5 sm:py-4 pl-4 pr-10 rounded-2xl border-2 border-[#E5D8C5] focus:border-[#EAB308] focus:ring-2 focus:ring-[#EAB308]/20 outline-none transition-all cursor-pointer appearance-none shadow-xs"
                   >
                     <option value="50">Upto 50</option>
                     <option value="100">Upto 100</option>
@@ -168,14 +168,14 @@ export default function AccountingCompliancePricingSection({ onOpenModal }) {
               {/* Dropdown 3: Annually or Monthly */}
               <div className="flex flex-col space-y-2.5">
                 <label className="text-sm sm:text-base font-black text-slate-950 uppercase tracking-wider flex items-center gap-2">
-                  <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#FA5A16] text-white flex items-center justify-center text-xs font-bold shrink-0">3</span>
+                  <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#EAB308] text-[#0B192C] flex items-center justify-center text-xs font-bold shrink-0">3</span>
                   <span>Choose Frequency</span>
                 </label>
                 <div className="relative">
                   <select
                     value={billingCycle}
                     onChange={(e) => setBillingCycle(e.target.value)}
-                    className="w-full bg-[#FAF7F2] hover:bg-[#F5EFE6] text-slate-950 font-bold text-sm sm:text-base md:text-lg py-3.5 sm:py-4 pl-4 pr-10 rounded-2xl border-2 border-[#E5D8C5] focus:border-[#FA5A16] focus:ring-2 focus:ring-[#FA5A16]/20 outline-none transition-all cursor-pointer appearance-none shadow-xs"
+                    className="w-full bg-[#FAF7F2] hover:bg-[#F5EFE6] text-slate-950 font-bold text-sm sm:text-base md:text-lg py-3.5 sm:py-4 pl-4 pr-10 rounded-2xl border-2 border-[#E5D8C5] focus:border-[#EAB308] focus:ring-2 focus:ring-[#EAB308]/20 outline-none transition-all cursor-pointer appearance-none shadow-xs"
                   >
                     <option value="monthly">Monthly</option>
                     <option value="annually">Annual (Best Value)</option>
@@ -193,7 +193,7 @@ export default function AccountingCompliancePricingSection({ onOpenModal }) {
             <div className="pt-3 sm:pt-4 flex flex-col sm:flex-row items-center justify-center gap-4 border-t border-[#EFE6DA]/90">
               <button
                 type="submit"
-                className="w-full sm:w-auto px-10 py-4 sm:px-12 sm:py-4.5 rounded-2xl bg-gradient-to-r from-[#FF8A00] via-[#FF7A00] to-[#E66B00] hover:from-[#FF9500] hover:to-[#FF6B00] text-white font-black text-base sm:text-lg tracking-wide shadow-xl hover:shadow-[#FF8A00]/40 transition-all duration-300 transform hover:scale-[1.02] active:scale-95 cursor-pointer flex items-center justify-center gap-2.5"
+                className="w-full sm:w-auto px-10 py-4 sm:px-12 sm:py-4.5 rounded-2xl bg-gradient-to-r from-[#FACC15] via-[#EAB308] to-[#CA8A04] hover:from-[#FDE047] hover:to-[#EAB308] text-[#0B192C] font-black text-base sm:text-lg tracking-wide shadow-xl hover:shadow-[#FACC15]/40 transition-all duration-300 transform hover:scale-[1.02] active:scale-95 cursor-pointer flex items-center justify-center gap-2.5"
               >
                 <span>Show Pricing</span>
                 <ArrowRight className="w-5 h-5" />
@@ -224,7 +224,7 @@ export default function AccountingCompliancePricingSection({ onOpenModal }) {
               {/* Top Banner: Selected Filter Summary Pills */}
               <div className="bg-[#FAF5ED] px-6 sm:px-8 py-4.5 border-b border-[#E8DCCB] flex flex-wrap items-center justify-between gap-3">
                 <div className="flex items-center gap-2.5">
-                  <div className="w-7 h-7 rounded-full bg-[#FA5A16]/15 text-[#FA5A16] flex items-center justify-center">
+                  <div className="w-7 h-7 rounded-full bg-[#EAB308]/15 text-[#EAB308] flex items-center justify-center">
                     <Sparkles className="w-4 h-4" />
                   </div>
                   <div>
@@ -240,15 +240,15 @@ export default function AccountingCompliancePricingSection({ onOpenModal }) {
                 {/* Filter Badges */}
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white border border-[#E5D8C5] text-xs sm:text-sm font-bold text-slate-800 shadow-2xs">
-                    <MapPin className="w-3.5 h-3.5 text-[#FA5A16]" />
+                    <MapPin className="w-3.5 h-3.5 text-[#EAB308]" />
                     {cityTier === 'other-cities' ? 'Any Other City' : 'Top Metros'}
                   </span>
                   <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white border border-[#E5D8C5] text-xs sm:text-sm font-bold text-slate-800 shadow-2xs">
-                    <Layers className="w-3.5 h-3.5 text-[#FA5A16]" />
+                    <Layers className="w-3.5 h-3.5 text-[#EAB308]" />
                     {txnLabel}
                   </span>
-                  <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#FA5A16]/10 border border-[#FA5A16]/30 text-xs sm:text-sm font-bold text-[#FA5A16] shadow-2xs">
-                    <CalendarCheck className="w-3.5 h-3.5 text-[#FA5A16]" />
+                  <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#EAB308]/10 border border-[#EAB308]/30 text-xs sm:text-sm font-bold text-[#EAB308] shadow-2xs">
+                    <CalendarCheck className="w-3.5 h-3.5 text-[#EAB308]" />
                     {frequencyLabel}
                   </span>
                 </div>
@@ -289,7 +289,7 @@ export default function AccountingCompliancePricingSection({ onOpenModal }) {
                     <div className="pt-2">
                       <button
                         onClick={onOpenModal}
-                        className="w-full py-4 sm:py-4.5 rounded-2xl bg-gradient-to-r from-[#FF8A00] via-[#FF7A00] to-[#E66B00] hover:from-[#FF9500] hover:to-[#FF6B00] text-white font-extrabold text-base sm:text-lg tracking-wide shadow-xl hover:shadow-[#FF8A00]/40 transition-all duration-300 transform hover:scale-[1.02] active:scale-95 cursor-pointer flex items-center justify-center gap-2.5"
+                        className="w-full py-4 sm:py-4.5 rounded-2xl bg-gradient-to-r from-[#FACC15] via-[#EAB308] to-[#CA8A04] hover:from-[#FDE047] hover:to-[#EAB308] text-[#0B192C] font-extrabold text-base sm:text-lg tracking-wide shadow-xl hover:shadow-[#FACC15]/40 transition-all duration-300 transform hover:scale-[1.02] active:scale-95 cursor-pointer flex items-center justify-center gap-2.5"
                       >
                         <span>{isCustomPlan ? 'Request a Custom Quote' : 'Get Started with this Plan'}</span>
                         <ArrowRight className="w-5 h-5" />
@@ -301,22 +301,22 @@ export default function AccountingCompliancePricingSection({ onOpenModal }) {
                   <div className="lg:col-span-7 bg-[#FAF7F2] rounded-2xl p-6 sm:p-8 md:p-9 border border-[#E8DCCB]/90 flex flex-col justify-between">
                     <div>
                       <h4 className="font-black text-slate-950 text-sm sm:text-base uppercase tracking-wider mb-4 sm:mb-5 flex items-center gap-2.5">
-                        <Sparkles className="w-5 h-5 text-[#FA5A16]" />
+                        <Sparkles className="w-5 h-5 text-[#EAB308]" />
                         <span>What's Included In Your Plan:</span>
                       </h4>
 
                       <ul className="space-y-3 sm:space-y-3.5">
                         {includedFeatures.map((feat, idx) => (
                           <li key={idx} className="flex items-start gap-3 text-sm sm:text-base text-slate-900 font-medium leading-relaxed">
-                            <div className="w-5 h-5 rounded-full bg-[#FA5A16]/15 text-[#FA5A16] flex items-center justify-center shrink-0 mt-0.5">
-                              <Check className="w-3.5 h-3.5 text-[#FA5A16] stroke-[3]" />
+                            <div className="w-5 h-5 rounded-full bg-[#EAB308]/15 text-[#EAB308] flex items-center justify-center shrink-0 mt-0.5">
+                              <Check className="w-3.5 h-3.5 text-[#EAB308] stroke-[3]" />
                             </div>
                             <span>{feat}</span>
                           </li>
                         ))}
                         {isCustomPlan && (
-                          <li className="flex items-start gap-3 text-sm sm:text-base text-[#FA5A16] font-bold leading-relaxed">
-                            <div className="w-5 h-5 rounded-full bg-[#FA5A16] text-white flex items-center justify-center shrink-0 mt-0.5">
+                          <li className="flex items-start gap-3 text-sm sm:text-base text-[#EAB308] font-bold leading-relaxed">
+                            <div className="w-5 h-5 rounded-full bg-[#EAB308] text-[#0B192C] flex items-center justify-center shrink-0 mt-0.5">
                               <Check className="w-3.5 h-3.5 stroke-[3]" />
                             </div>
                             <span>Customized enterprise SLA and dedicated CA advisory</span>
@@ -329,7 +329,7 @@ export default function AccountingCompliancePricingSection({ onOpenModal }) {
                       <span>*Prices exclude statutory taxes</span>
                       <button
                         onClick={onOpenModal}
-                        className="text-[#FA5A16] font-bold hover:underline cursor-pointer"
+                        className="text-[#EAB308] font-bold hover:underline cursor-pointer"
                       >
                         Request consultation &rarr;
                       </button>

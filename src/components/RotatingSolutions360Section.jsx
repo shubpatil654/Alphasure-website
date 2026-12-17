@@ -125,7 +125,7 @@ export default function RotatingSolutions360Section({ onOpenModal }) {
         <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-8 sm:mb-12">
           {/* Main Headline */}
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-white tracking-tight leading-tight">
-            We Offer <span className="text-[#FA5A16]">360° Rotating</span> Solutions
+            We Offer <span className="text-[#EAB308]">360° Rotating</span> Solutions
           </h2>
         </div>
 
@@ -209,12 +209,12 @@ export default function RotatingSolutions360Section({ onOpenModal }) {
                           </div>
                           <div>
                             <h4 className="card-back-title">{item.title}</h4>
-                            <span className="text-[11px] font-bold text-[#FA5A16]">Core Offerings</span>
+                            <span className="text-[11px] font-bold text-[#EAB308]">Core Offerings</span>
                           </div>
                         </div>
 
                         <div className="card-back-flip-badge">
-                          <RotateCcw className="w-3 h-3 text-[#FA5A16]" />
+                          <RotateCcw className="w-3 h-3 text-[#EAB308]" />
                           <span>Flip</span>
                         </div>
                       </div>
@@ -302,7 +302,7 @@ export default function RotatingSolutions360Section({ onOpenModal }) {
             title={isPaused ? "Resume Auto-Orbit" : "Pause Orbit"}
             aria-label={isPaused ? "Resume auto-rotation" : "Pause auto-rotation"}
           >
-            {isPaused ? <Play className="w-4 h-4 text-emerald-400" /> : <Pause className="w-4 h-4 text-[#FA5A16]" />}
+            {isPaused ? <Play className="w-4 h-4 text-emerald-400" /> : <Pause className="w-4 h-4 text-[#EAB308]" />}
           </button>
 
           {/* Reset / Resume Auto-Orbit Button */}
@@ -310,10 +310,10 @@ export default function RotatingSolutions360Section({ onOpenModal }) {
             <button
               type="button"
               onClick={handleResumeAutoOrbit}
-              className="orbit-status-pill hover:border-[#FA5A16] cursor-pointer transition-colors"
+              className="orbit-status-pill hover:border-[#EAB308] cursor-pointer transition-colors"
               title="Resume automatic 360 rotation"
             >
-              <RotateCw className="w-3.5 h-3.5 text-[#FA5A16]" />
+              <RotateCw className="w-3.5 h-3.5 text-[#EAB308]" />
               <span>Resume Continuous Orbit</span>
             </button>
           )}

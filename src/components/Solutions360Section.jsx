@@ -221,7 +221,7 @@ export default function Solutions360Section({ onOpenModal }) {
         <div className="text-center mb-8 sm:mb-10">
           <h2 className="alpha-h2 font-black text-[#0B192C] tracking-tight">
             We Offer{' '}
-            <span className="relative inline-block text-[#FA5A16]">
+            <span className="relative inline-block text-[#EAB308]">
               360° Solutions
             </span>
           </h2>

@@ -75,7 +75,7 @@ export default function ServicesBentoHubSection({ onOpenModal, onNavigate }) {
     >
       {/* Subtle Circular Corner Ambient Rings echoing the reference composition */}
       <div
-        className="pointer-events-none absolute -top-32 -left-32 w-[440px] h-[440px] rounded-full bg-[#FA5A16]/[0.08] blur-3xl"
+        className="pointer-events-none absolute -top-32 -left-32 w-[440px] h-[440px] rounded-full bg-[#EAB308]/[0.08] blur-3xl"
         aria-hidden="true"
       />
       <div
@@ -83,11 +83,11 @@ export default function ServicesBentoHubSection({ onOpenModal, onNavigate }) {
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute -top-24 -left-24 w-72 h-72 rounded-full border-[36px] border-[#FA5A16]/[0.06]"
+        className="pointer-events-none absolute -top-24 -left-24 w-72 h-72 rounded-full border-[36px] border-[#EAB308]/[0.06]"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute bottom-12 -right-24 w-80 h-80 rounded-full border-[40px] border-[#FA5A16]/[0.05]"
+        className="pointer-events-none absolute bottom-12 -right-24 w-80 h-80 rounded-full border-[40px] border-[#EAB308]/[0.05]"
         aria-hidden="true"
       />
 
@@ -95,14 +95,14 @@ export default function ServicesBentoHubSection({ onOpenModal, onNavigate }) {
         {/* ================= SECTION HEADING ================= */}
         <div className="text-center mb-10 sm:mb-12">
           <h2 className="alpha-h2 font-extrabold text-white tracking-tight">
-            Our <span className="text-[#FA5A16]">Services</span>
+            Our <span className="text-[#EAB308]">Services</span>
           </h2>
         </div>
 
         {/* ================= 3x3 PINWHEEL BENTO GRID SURROUNDING CENTER LOGO ================= */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 lg:grid-rows-[minmax(205px,auto)_minmax(205px,auto)_minmax(205px,auto)] gap-4 sm:gap-5">
           {/* ---------------- 1. LEFT TALL CARD (ORANGE): REGISTER YOUR BUSINESS ---------------- */}
-          <div className="order-2 lg:order-none lg:col-start-1 lg:row-start-1 lg:row-span-2 rounded-[26px] bg-gradient-to-br from-[#FF6B2B] via-[#FA5A16] to-[#E04808] p-6 sm:p-7 flex flex-col justify-between shadow-[0_22px_50px_-16px_rgba(250,90,22,0.45)] border border-white/15 transition-transform duration-300 hover:-translate-y-1">
+          <div className="order-2 lg:order-none lg:col-start-1 lg:row-start-1 lg:row-span-2 rounded-[26px] bg-gradient-to-br from-[#EAB308] via-[#EAB308] to-[#CA8A04] p-6 sm:p-7 flex flex-col justify-between shadow-[0_22px_50px_-16px_rgba(234, 179, 8,0.45)] border border-white/15 transition-transform duration-300 hover:-translate-y-1">
             <div>
               <div className="w-12 h-12 rounded-2xl bg-white/15 border border-white/25 flex items-center justify-center mb-5">
                 <Building2 className="w-6 h-6 text-white" strokeWidth={2} />
@@ -136,8 +136,8 @@ export default function ServicesBentoHubSection({ onOpenModal, onNavigate }) {
           {/* ---------------- 2. TOP-RIGHT WIDE CARD (WHITE): ACCOUNTING ---------------- */}
           <div className="order-3 lg:order-none lg:col-start-2 lg:col-span-2 lg:row-start-1 rounded-[26px] bg-white text-[#0B192C] p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-7 shadow-[0_20px_48px_-16px_rgba(0,0,0,0.35)] border border-slate-100 transition-transform duration-300 hover:-translate-y-1">
             <div className="sm:w-[36%] shrink-0 flex flex-col items-start">
-              <div className="w-12 h-12 rounded-2xl bg-[#FFF3EB] border border-[#FA5A16]/20 flex items-center justify-center mb-3.5">
-                <Calculator className="w-6 h-6 text-[#FA5A16]" strokeWidth={2} />
+              <div className="w-12 h-12 rounded-2xl bg-[#FEFCE8] border border-[#EAB308]/20 flex items-center justify-center mb-3.5">
+                <Calculator className="w-6 h-6 text-[#EAB308]" strokeWidth={2} />
               </div>
               <h3 className="text-2xl sm:text-[26px] font-extrabold text-[#0B192C] tracking-tight leading-tight">
                 {PILLARS.accounting.heading}
@@ -152,13 +152,13 @@ export default function ServicesBentoHubSection({ onOpenModal, onNavigate }) {
                       type="button"
                       onClick={() => handleGo(sub.id)}
                       style={{ minHeight: 'unset' }}
-                      className="group/item w-full flex items-center justify-between gap-2 text-left text-sm sm:text-[15px] font-bold text-slate-700 hover:text-[#FA5A16] py-1.5 border-b border-slate-100 last:border-b-0 transition-colors cursor-pointer"
+                      className="group/item w-full flex items-center justify-between gap-2 text-left text-sm sm:text-[15px] font-bold text-slate-700 hover:text-[#EAB308] py-1.5 border-b border-slate-100 last:border-b-0 transition-colors cursor-pointer"
                     >
                       <span className="flex items-center gap-2.5">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#FA5A16] shrink-0" />
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#EAB308] shrink-0" />
                         <span>{sub.name}</span>
                       </span>
-                      <ArrowUpRight className="w-4 h-4 text-slate-400 group-hover/item:text-[#FA5A16] group-hover/item:translate-x-0.5 group-hover/item:-translate-y-0.5 transition-all shrink-0" />
+                      <ArrowUpRight className="w-4 h-4 text-slate-400 group-hover/item:text-[#EAB308] group-hover/item:translate-x-0.5 group-hover/item:-translate-y-0.5 transition-all shrink-0" />
                     </button>
                   </li>
                 ))}
@@ -167,10 +167,10 @@ export default function ServicesBentoHubSection({ onOpenModal, onNavigate }) {
           </div>
 
           {/* ---------------- 3. CENTER HUB CARD: ALPHASURE COMPANY LOGO ---------------- */}
-          <div className="order-1 md:col-span-2 lg:order-none lg:col-span-1 lg:col-start-2 lg:row-start-2 rounded-[26px] bg-gradient-to-b from-[#16223A] to-[#0F182B] p-6 flex flex-col items-center justify-center text-center border-2 border-[#FA5A16]/45 shadow-[0_0_45px_-8px_rgba(250,90,22,0.32)] relative overflow-hidden">
+          <div className="order-1 md:col-span-2 lg:order-none lg:col-span-1 lg:col-start-2 lg:row-start-2 rounded-[26px] bg-gradient-to-b from-[#16223A] to-[#0F182B] p-6 flex flex-col items-center justify-center text-center border-2 border-[#EAB308]/45 shadow-[0_0_45px_-8px_rgba(234, 179, 8,0.32)] relative overflow-hidden">
             {/* Subtle radial halo behind logo */}
             <div
-              className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(250,90,22,0.14)_0%,transparent_70%)]"
+              className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(234, 179, 8,0.14)_0%,transparent_70%)]"
               aria-hidden="true"
             />
             <div className="relative z-10 w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-white shadow-[0_12px_30px_rgba(0,0,0,0.35)] border border-white/80 flex items-center justify-center p-4 mb-3.5">
@@ -187,7 +187,7 @@ export default function ServicesBentoHubSection({ onOpenModal, onNavigate }) {
           </div>
 
           {/* ---------------- 4. RIGHT TALL CARD (ORANGE): COMPLIANCE ---------------- */}
-          <div className="order-4 lg:order-none lg:col-start-3 lg:row-start-2 lg:row-span-2 rounded-[26px] bg-gradient-to-br from-[#FF6B2B] via-[#FA5A16] to-[#E04808] p-6 sm:p-7 flex flex-col justify-between shadow-[0_22px_50px_-16px_rgba(250,90,22,0.45)] border border-white/15 transition-transform duration-300 hover:-translate-y-1">
+          <div className="order-4 lg:order-none lg:col-start-3 lg:row-start-2 lg:row-span-2 rounded-[26px] bg-gradient-to-br from-[#EAB308] via-[#EAB308] to-[#CA8A04] p-6 sm:p-7 flex flex-col justify-between shadow-[0_22px_50px_-16px_rgba(234, 179, 8,0.45)] border border-white/15 transition-transform duration-300 hover:-translate-y-1">
             <div>
               <div className="w-12 h-12 rounded-2xl bg-white/15 border border-white/25 flex items-center justify-center mb-5">
                 <ShieldCheck className="w-6 h-6 text-white" strokeWidth={2} />
@@ -221,8 +221,8 @@ export default function ServicesBentoHubSection({ onOpenModal, onNavigate }) {
           {/* ---------------- 5. BOTTOM-LEFT WIDE CARD (WHITE): EVERYTHING ELSE ---------------- */}
           <div className="order-5 md:col-span-2 lg:order-none lg:col-start-1 lg:col-span-2 lg:row-start-3 rounded-[26px] bg-white text-[#0B192C] p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-7 shadow-[0_20px_48px_-16px_rgba(0,0,0,0.35)] border border-slate-100 transition-transform duration-300 hover:-translate-y-1">
             <div className="sm:w-[34%] shrink-0 flex flex-col items-start">
-              <div className="w-12 h-12 rounded-2xl bg-[#FFF3EB] border border-[#FA5A16]/20 flex items-center justify-center mb-3.5">
-                <Layers className="w-6 h-6 text-[#FA5A16]" strokeWidth={2} />
+              <div className="w-12 h-12 rounded-2xl bg-[#FEFCE8] border border-[#EAB308]/20 flex items-center justify-center mb-3.5">
+                <Layers className="w-6 h-6 text-[#EAB308]" strokeWidth={2} />
               </div>
               <h3 className="text-2xl sm:text-[26px] font-extrabold text-[#0B192C] tracking-tight leading-tight">
                 {PILLARS.everythingElse.heading}
@@ -237,13 +237,13 @@ export default function ServicesBentoHubSection({ onOpenModal, onNavigate }) {
                       type="button"
                       onClick={() => handleGo(sub.id)}
                       style={{ minHeight: 'unset' }}
-                      className="group/item w-full flex items-center justify-between gap-2 text-left text-sm sm:text-[14.5px] font-bold text-slate-700 hover:text-[#FA5A16] py-1.5 border-b border-slate-100 transition-colors cursor-pointer"
+                      className="group/item w-full flex items-center justify-between gap-2 text-left text-sm sm:text-[14.5px] font-bold text-slate-700 hover:text-[#EAB308] py-1.5 border-b border-slate-100 transition-colors cursor-pointer"
                     >
                       <span className="flex items-center gap-2 min-w-0">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#FA5A16] shrink-0" />
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#EAB308] shrink-0" />
                         <span className="truncate">{sub.name}</span>
                       </span>
-                      <ArrowUpRight className="w-3.5 h-3.5 text-slate-400 group-hover/item:text-[#FA5A16] group-hover/item:translate-x-0.5 group-hover/item:-translate-y-0.5 transition-all shrink-0" />
+                      <ArrowUpRight className="w-3.5 h-3.5 text-slate-400 group-hover/item:text-[#EAB308] group-hover/item:translate-x-0.5 group-hover/item:-translate-y-0.5 transition-all shrink-0" />
                     </button>
                   </li>
                 ))}

@@ -8,7 +8,7 @@ export default function SecretarialCompliancePage({ onOpenModal }) {
     {
       id: 1,
       title: 'Legal Protection',
-      stickyBg: 'bg-[#FFE2D1]', // Soft warm peach/orange
+      stickyBg: 'bg-[#FEF08A]', // Soft warm peach/orange
       textColor: 'text-[#2D1808]',
       description: 'Establishes a distinct legal personality, insulating personal assets from liabilities.',
       rotationClass: '-rotate-3 hover:rotate-0',
@@ -34,10 +34,10 @@ export default function SecretarialCompliancePage({ onOpenModal }) {
   return (
     <div className="w-full min-h-screen">
       {/* ================= HERO SECTION (Exact Reference Match) ================= */}
-      <section className="relative w-full min-h-[85vh] lg:min-h-screen flex items-center pt-24 pb-12 sm:pt-28 sm:pb-16 overflow-hidden select-none">
+      <section className="relative w-full min-h-screen min-h-[100dvh] bg-[#0B192C] flex items-center pt-[calc(var(--header-height,124px)+1.5rem)] pb-10 sm:pb-14 overflow-hidden select-none">
         
         {/* Background Video (City Expressway at Sunset Skyline) */}
-        <div className="absolute inset-0 z-0 overflow-hidden">
+        <div className="absolute inset-x-0 bottom-0 top-[var(--header-height,124px)] z-0 overflow-hidden pointer-events-none">
           <video
             autoPlay
             loop
@@ -94,7 +94,7 @@ export default function SecretarialCompliancePage({ onOpenModal }) {
               <div className="pt-2">
                 <button
                   onClick={onOpenModal}
-                  className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-8 py-3.5 sm:px-9 rounded-xl bg-gradient-to-r from-[#FF8A00] via-[#FF7A00] to-[#E66B00] hover:from-[#FF9500] hover:to-[#FF6B00] text-white tracking-wide shadow-xl hover:shadow-[#FF8A00]/40 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-2"
+                  className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-8 py-3.5 sm:px-9 rounded-xl bg-gradient-to-r from-[#FACC15] via-[#EAB308] to-[#CA8A04] hover:from-[#FDE047] hover:to-[#EAB308] text-[#0B192C] tracking-wide shadow-xl hover:shadow-[#FACC15]/40 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-2"
                 >
                   <span>See Pricing</span>
                 </button>

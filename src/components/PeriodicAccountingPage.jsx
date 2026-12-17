@@ -10,23 +10,23 @@ export default function PeriodicAccountingPage({ onOpenModal }) {
   return (
     <div className="w-full min-h-screen">
       {/* ================= HERO SECTION (Exact Reference Mockup Match) ================= */}
-      <section className="relative w-full min-h-[85vh] lg:min-h-screen flex items-center pt-24 pb-12 sm:pt-28 sm:pb-16 overflow-hidden select-none">
+      <section className="relative w-full min-h-screen min-h-[100dvh] bg-[#0B192C] flex items-center pt-[calc(var(--header-height,124px)+1.5rem)] pb-10 sm:pb-14 overflow-hidden select-none">
         
         {/* Background Video (Artisan / Creator in Workshop with Receipts & Laptop) */}
-        <div className="absolute inset-0 z-0 overflow-hidden">
+        <div className="absolute inset-x-0 bottom-0 top-[var(--header-height,124px)] z-0 overflow-hidden pointer-events-none">
           <video
             autoPlay
             loop
             muted
             playsInline
             poster="/images/periodic-accounting-hero.jpg"
-            className="w-full h-full object-cover object-center filter brightness-[1.10] contrast-[1.02]"
+            className="w-full h-full object-cover object-top filter brightness-[1.10] contrast-[1.02]"
           >
             <source src="/videos/periodic-accounting-hero.mp4" type="video/mp4" />
             <img
               src="/images/periodic-accounting-hero.jpg"
               alt="Periodic Accounting - Need us monthly? Yearly? We're ready when you are"
-              className="w-full h-full object-cover object-center filter brightness-[1.10] contrast-[1.02]"
+              className="w-full h-full object-cover object-top filter brightness-[1.10] contrast-[1.02]"
             />
           </video>
 
@@ -50,7 +50,7 @@ export default function PeriodicAccountingPage({ onOpenModal }) {
               {/* Main Headline Title */}
               <div className="space-y-1 sm:space-y-2">
                 <h2 className="alpha-h2 font-bold text-white tracking-tight drop-shadow-xl whitespace-normal sm:whitespace-nowrap">
-                  Once a <span className="text-[#FA5A16]">month</span> or <span className="text-[#FA5A16]">year</span>?
+                  Once a <span className="text-[#EAB308]">month</span> or <span className="text-[#EAB308]">year</span>?
                 </h2>
                 <h1 className="alpha-h1 font-bold text-white tracking-tight drop-shadow-2xl whitespace-normal sm:whitespace-nowrap">
                   We’re ready <span className="whitespace-nowrap">when you are</span>
@@ -66,7 +66,7 @@ export default function PeriodicAccountingPage({ onOpenModal }) {
               <div className="pt-2">
                 <button
                   onClick={onOpenModal}
-                  className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-8 py-3.5 sm:px-9 rounded-xl bg-gradient-to-r from-[#FF8A00] via-[#FF7A00] to-[#E66B00] hover:from-[#FF9500] hover:to-[#FF6B00] text-white tracking-wide shadow-xl hover:shadow-[#FF8A00]/40 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-2"
+                  className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-8 py-3.5 sm:px-9 rounded-xl bg-gradient-to-r from-[#FACC15] via-[#EAB308] to-[#CA8A04] hover:from-[#FDE047] hover:to-[#EAB308] text-[#0B192C] tracking-wide shadow-xl hover:shadow-[#FACC15]/40 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-2"
                 >
                   <span>See Pricing</span>
                 </button>

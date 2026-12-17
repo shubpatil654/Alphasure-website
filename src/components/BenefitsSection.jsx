@@ -146,7 +146,7 @@ export default function BenefitsSection({
   onOpenModal,
   titlePrefix = "Benefits of",
   titleHighlight = ["Pvt Ltd", "Company."],
-  highlightColor = "text-[#FA5A16]",
+  highlightColor = "text-[#EAB308]",
   benefits = pvtLtdBenefits,
   sectionId = "benefits-section"
 }) {

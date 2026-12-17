@@ -7,6 +7,9 @@
    ========================================================================== */
 
 :root {
+  /* Fixed header height synced dynamically by Navbar.jsx so hero videos start cleanly below the navbar */
+  --header-height: 124px;
+
   /* Mobile Defaults (< 640px) - Perfectly proportioned for 360px-414px mobile devices */
   --font-display: 34px;
   --lh-display: 1.15;

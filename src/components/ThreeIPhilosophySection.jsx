@@ -8,7 +8,7 @@ export default function ThreeIPhilosophySection() {
       number: '01',
       title: 'Integrity',
       desc: 'You do the right thing, even when no one is watching.',
-      badgeBg: 'from-[#FF7A3D] via-[#FA5A16] to-[#C73C00]',
+      badgeBg: 'from-[#FACC15] via-[#EAB308] to-[#A16207]',
       icon: ShieldCheck,
     },
     {

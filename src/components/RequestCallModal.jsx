@@ -49,7 +49,7 @@ export default function RequestCallModal({ isOpen, onClose }) {
         ) : (
           <div>
             <div className="mb-6">
-              <span className="alpha-eyebrow text-[#FA5A16] block">Connect with Alphasure</span>
+              <span className="alpha-eyebrow text-[#EAB308] block">Connect with Alphasure</span>
               <h3 className="alpha-h3 text-white mt-1">Request A Call</h3>
               <p className="alpha-small text-white/70 mt-1">
                 Let our corporate & accounting advisors guide your business growth.
@@ -67,7 +67,7 @@ export default function RequestCallModal({ isOpen, onClose }) {
                     placeholder="John Doe"
                     value={form.name}
                     onChange={(e) => setForm({ ...form, name: e.target.value })}
-                    className="alpha-input w-full min-h-[48px] bg-white/10 border border-white/20 rounded-xl py-3 pl-11 pr-4 text-[16px] text-white placeholder-white/40 focus:outline-none focus:border-[#FA5A16] focus:ring-1 focus:ring-[#FA5A16] transition-all"
+                    className="alpha-input w-full min-h-[48px] bg-white/10 border border-white/20 rounded-xl py-3 pl-11 pr-4 text-[16px] text-white placeholder-white/40 focus:outline-none focus:border-[#EAB308] focus:ring-1 focus:ring-[#EAB308] transition-all"
                   />
                 </div>
               </div>
@@ -82,7 +82,7 @@ export default function RequestCallModal({ isOpen, onClose }) {
                     placeholder="+91 98765 43210"
                     value={form.phone}
                     onChange={(e) => setForm({ ...form, phone: e.target.value })}
-                    className="alpha-input w-full min-h-[48px] bg-white/10 border border-white/20 rounded-xl py-3 pl-11 pr-4 text-[16px] text-white placeholder-white/40 focus:outline-none focus:border-[#FA5A16] focus:ring-1 focus:ring-[#FA5A16] transition-all"
+                    className="alpha-input w-full min-h-[48px] bg-white/10 border border-white/20 rounded-xl py-3 pl-11 pr-4 text-[16px] text-white placeholder-white/40 focus:outline-none focus:border-[#EAB308] focus:ring-1 focus:ring-[#EAB308] transition-all"
                   />
                 </div>
               </div>
@@ -97,7 +97,7 @@ export default function RequestCallModal({ isOpen, onClose }) {
                     placeholder="john@company.com"
                     value={form.email}
                     onChange={(e) => setForm({ ...form, email: e.target.value })}
-                    className="alpha-input w-full min-h-[48px] bg-white/10 border border-white/20 rounded-xl py-3 pl-11 pr-4 text-[16px] text-white placeholder-white/40 focus:outline-none focus:border-[#FA5A16] focus:ring-1 focus:ring-[#FA5A16] transition-all"
+                    className="alpha-input w-full min-h-[48px] bg-white/10 border border-white/20 rounded-xl py-3 pl-11 pr-4 text-[16px] text-white placeholder-white/40 focus:outline-none focus:border-[#EAB308] focus:ring-1 focus:ring-[#EAB308] transition-all"
                   />
                 </div>
               </div>
@@ -109,7 +109,7 @@ export default function RequestCallModal({ isOpen, onClose }) {
                   <select
                     value={form.service}
                     onChange={(e) => setForm({ ...form, service: e.target.value })}
-                    className="alpha-input w-full min-h-[48px] bg-slate-800 border border-white/20 rounded-xl py-3 pl-11 pr-4 text-[16px] text-white focus:outline-none focus:border-[#FA5A16] transition-all cursor-pointer"
+                    className="alpha-input w-full min-h-[48px] bg-slate-800 border border-white/20 rounded-xl py-3 pl-11 pr-4 text-[16px] text-white focus:outline-none focus:border-[#EAB308] transition-all cursor-pointer"
                   >
                     <option value="Accounting & Compliance">Accounting & Compliance</option>
                     <option value="Company Incorporation">Company Incorporation</option>
@@ -121,7 +121,7 @@ export default function RequestCallModal({ isOpen, onClose }) {
 
               <button
                 type="submit"
-                className="alpha-btn w-full min-h-[48px] mt-2 bg-gradient-to-r from-[#FA5A16] to-[#ff7336] hover:from-[#EA4B07] hover:to-[#FA5A16] text-white font-semibold py-3 px-6 rounded-xl shadow-lg shadow-orange-500/25 flex items-center justify-center gap-2 transition-all transform hover:-translate-y-0.5 cursor-pointer"
+                className="alpha-btn w-full min-h-[48px] mt-2 bg-gradient-to-r from-[#EAB308] to-[#EAB308] hover:from-[#CA8A04] hover:to-[#EAB308] text-[#0B192C] font-semibold py-3 px-6 rounded-xl shadow-lg shadow-yellow-500/25 flex items-center justify-center gap-2 transition-all transform hover:-translate-y-0.5 cursor-pointer"
               >
                 <span>Confirm Call Request</span>
                 <ArrowRight size={18} />

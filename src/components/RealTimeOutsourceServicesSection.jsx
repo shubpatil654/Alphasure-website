@@ -62,7 +62,7 @@ export default function RealTimeOutsourceServicesSection({ onOpenModal }) {
               <h2 className="alpha-h2 font-black text-white tracking-tight drop-shadow-2xl">
                 Outsource Only
               </h2>
-              <h3 className="text-4xl sm:text-5xl lg:text-[54px] xl:text-[62px] font-black tracking-tight leading-[1.08] bg-gradient-to-r from-[#F59E0B] via-[#F97316] to-[#EA580C] bg-clip-text text-transparent drop-shadow-xl">
+              <h3 className="text-4xl sm:text-5xl lg:text-[54px] xl:text-[62px] font-black tracking-tight leading-[1.08] bg-gradient-to-r from-[#F59E0B] via-[#EAB308] to-[#CA8A04] bg-clip-text text-transparent drop-shadow-xl">
                 What You Need
               </h3>
             </div>
@@ -76,7 +76,7 @@ export default function RealTimeOutsourceServicesSection({ onOpenModal }) {
             <div className="pt-1">
               <button
                 onClick={onOpenModal}
-                className="inline-flex items-center gap-3 px-8 py-3.5 sm:px-9 sm:py-4 rounded-xl bg-gradient-to-r from-[#FF8A00] via-[#FF7A00] to-[#E66B00] hover:from-[#FF9500] hover:to-[#FF6B00] text-white font-extrabold text-base tracking-wide shadow-xl hover:shadow-[#FF8A00]/50 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer"
+                className="inline-flex items-center gap-3 px-8 py-3.5 sm:px-9 sm:py-4 rounded-xl bg-gradient-to-r from-[#FACC15] via-[#EAB308] to-[#CA8A04] hover:from-[#FDE047] hover:to-[#EAB308] text-[#0B192C] font-extrabold text-base tracking-wide shadow-xl hover:shadow-[#FACC15]/50 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer"
               >
                 <span>Customize Your Scope</span>
                 <ArrowRight className="w-5 h-5" />
@@ -91,9 +91,9 @@ export default function RealTimeOutsourceServicesSection({ onOpenModal }) {
                   <div
                     key={item.id}
                     onClick={onOpenModal}
-                    className="group/pill bg-black/80 hover:bg-black/95 backdrop-blur-xl border border-white/25 hover:border-[#FF8A00] p-3 sm:p-3.5 rounded-xl flex items-center gap-3 text-sm sm:text-[15px] font-bold text-white cursor-pointer transition-all duration-300 shadow-xl hover:shadow-[#FF8A00]/25 transform hover:-translate-y-0.5"
+                    className="group/pill bg-black/80 hover:bg-black/95 backdrop-blur-xl border border-white/25 hover:border-[#FACC15] p-3 sm:p-3.5 rounded-xl flex items-center gap-3 text-sm sm:text-[15px] font-bold text-white cursor-pointer transition-all duration-300 shadow-xl hover:shadow-[#FACC15]/25 transform hover:-translate-y-0.5"
                   >
-                    <div className="w-7 h-7 rounded-lg bg-[#FF8A00]/25 border border-[#FF8A00]/50 flex items-center justify-center text-[#FF9E2C] shrink-0 group-hover/pill:bg-[#FF8A00] group-hover/pill:text-white transition-colors duration-200 shadow-sm">
+                    <div className="w-7 h-7 rounded-lg bg-[#FACC15]/25 border border-[#FACC15]/50 flex items-center justify-center text-[#FACC15] shrink-0 group-hover/pill:bg-[#FACC15] group-hover/pill:text-white transition-colors duration-200 shadow-sm">
                       <Icon className="w-4 h-4 stroke-[2.2]" />
                     </div>
                     <span className="text-white font-extrabold tracking-wide drop-shadow-sm leading-snug">

@@ -22,7 +22,7 @@ export default function OurJourneySection({ onOpenModal }) {
           
           <h2 className="alpha-h2 font-bold text-[#0B192C] tracking-tight">
             Our{' '}
-            <span className="relative inline-block text-[#FA5A16]">
+            <span className="relative inline-block text-[#EAB308]">
               Journey
             </span>
           </h2>

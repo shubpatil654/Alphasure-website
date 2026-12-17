@@ -76,13 +76,13 @@ export default function SecretarialScopeSection({ onOpenModal }) {
         
         {/* Section Header */}
         <div className="text-center max-w-4xl mx-auto mb-10 sm:mb-12 lg:mb-14">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-orange-50 border border-orange-200/80 text-[#FA5A16] text-xs sm:text-sm font-bold uppercase tracking-wider mb-4 shadow-xs">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-yellow-50 border border-yellow-200/80 text-[#EAB308] text-xs sm:text-sm font-bold uppercase tracking-wider mb-4 shadow-xs">
             ANNUAL SECRETARIAL DELIVERABLES
           </div>
 
           <h2 className="alpha-h2 font-black text-[#0F172A] tracking-tight">
             One Package. Complete{' '}
-            <span className="relative inline-block text-[#FA5A16]">
+            <span className="relative inline-block text-[#EAB308]">
               Peace of Mind.
             </span>
           </h2>
@@ -97,7 +97,7 @@ export default function SecretarialScopeSection({ onOpenModal }) {
               <div>
                 {/* Header with Icon Badge */}
                 <div className="flex items-center gap-4 mb-6">
-                  <div className="w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-orange-50 to-orange-100/70 border border-orange-200/80 flex items-center justify-center shrink-0 text-[#FA5A16] shadow-sm">
+                  <div className="w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-yellow-50 to-yellow-100/70 border border-yellow-200/80 flex items-center justify-center shrink-0 text-[#EAB308] shadow-sm">
                     <FileText className="w-7 h-7 stroke-[2.2]" />
                   </div>
                   <div>
@@ -116,12 +116,12 @@ export default function SecretarialScopeSection({ onOpenModal }) {
                         key={idx} 
                         className={`group relative p-4 sm:p-4.5 rounded-2xl border transition-all duration-200 flex items-start gap-3.5 ${
                           item.highlight 
-                            ? 'bg-orange-50/40 border-orange-200/90 hover:bg-orange-50/80 hover:border-orange-300 sm:col-span-2' 
-                            : 'bg-white border-slate-200/80 hover:border-orange-200 hover:bg-orange-50/20 hover:shadow-sm'
+                            ? 'bg-yellow-50/40 border-yellow-200/90 hover:bg-yellow-50/80 hover:border-yellow-300 sm:col-span-2' 
+                            : 'bg-white border-slate-200/80 hover:border-yellow-200 hover:bg-yellow-50/20 hover:shadow-sm'
                         }`}
                       >
                         {/* Status / Glyph Icon */}
-                        <div className="w-8 h-8 rounded-xl bg-orange-100/70 flex items-center justify-center shrink-0 text-[#FA5A16] group-hover:scale-110 transition-transform mt-0.5">
+                        <div className="w-8 h-8 rounded-xl bg-yellow-100/70 flex items-center justify-center shrink-0 text-[#EAB308] group-hover:scale-110 transition-transform mt-0.5">
                           <CheckCircle2 className="w-4.5 h-4.5 stroke-[2.5]" />
                         </div>
 
@@ -143,7 +143,7 @@ export default function SecretarialScopeSection({ onOpenModal }) {
               {/* Bottom Quick Tag */}
               <div className="mt-8 pt-5 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm font-bold text-slate-500">
                 <span>Companies Act, 2013 Mandate</span>
-                <span className="text-[#FA5A16] font-extrabold flex items-center gap-1">
+                <span className="text-[#EAB308] font-extrabold flex items-center gap-1">
                   Comprehensive Filings
                 </span>
               </div>
@@ -217,7 +217,7 @@ export default function SecretarialScopeSection({ onOpenModal }) {
         <div className="mt-10 sm:mt-12 text-center">
           <button
             onClick={onOpenModal}
-            className="inline-flex items-center gap-3 px-8 py-4 rounded-2xl bg-gradient-to-r from-[#FF8A00] via-[#FF7A00] to-[#E66B00] hover:from-[#FF9500] hover:to-[#FF6B00] text-white font-extrabold text-base sm:text-lg tracking-wide shadow-xl hover:shadow-[#FF8A00]/40 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer"
+            className="inline-flex items-center gap-3 px-8 py-4 rounded-2xl bg-gradient-to-r from-[#FACC15] via-[#EAB308] to-[#CA8A04] hover:from-[#FDE047] hover:to-[#EAB308] text-[#0B192C] font-extrabold text-base sm:text-lg tracking-wide shadow-xl hover:shadow-[#FACC15]/40 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer"
           >
             <span>Get Complete Secretarial Coverage</span>
             <ArrowRight className="w-5 h-5" />

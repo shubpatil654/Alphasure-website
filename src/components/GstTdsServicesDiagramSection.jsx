@@ -6,7 +6,7 @@ export default function GstTdsServicesDiagramSection({ onOpenModal }) {
       id: 'gst-registration',
       title: 'GST Registration',
       subtitle: 'Start your business the right way with hassle-free GST registration.',
-      boxBg: 'bg-[#FFE3C4]', // Warm peach / apricot
+      boxBg: 'bg-[#FEF08A]', // Warm peach / apricot
       boxTitle: "What's included",
       items: [
         'Eligibility assessment',
@@ -129,7 +129,7 @@ export default function GstTdsServicesDiagramSection({ onOpenModal }) {
         <div className="mt-12 sm:mt-16 text-center">
           <button
             onClick={onOpenModal}
-            className="px-9 py-4 sm:px-11 sm:py-4.5 rounded-2xl bg-gradient-to-r from-[#FF8A00] via-[#FF7A00] to-[#E66B00] hover:from-[#FF9500] hover:to-[#FF6B00] text-white font-black text-base sm:text-lg tracking-wide shadow-xl hover:shadow-[#FF8A00]/40 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer"
+            className="px-9 py-4 sm:px-11 sm:py-4.5 rounded-2xl bg-gradient-to-r from-[#FACC15] via-[#EAB308] to-[#CA8A04] hover:from-[#FDE047] hover:to-[#EAB308] text-[#0B192C] font-black text-base sm:text-lg tracking-wide shadow-xl hover:shadow-[#FACC15]/40 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer"
           >
             <span>Consult a Compliance Expert</span>
           </button>

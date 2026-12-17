@@ -8,7 +8,7 @@ export default function TestimonialsPage({ onOpenModal }) {
       {/* ================= HERO SECTION ================= */}
       <section className="relative w-full pt-28 pb-16 sm:pt-36 sm:pb-20 lg:pt-40 lg:pb-24 bg-[#0e1726] text-white overflow-hidden select-none">
         {/* Ambient Radial Lighting Glows */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-gradient-to-b from-[#FA5A16]/15 via-blue-500/10 to-transparent blur-3xl pointer-events-none" />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-gradient-to-b from-[#EAB308]/15 via-blue-500/10 to-transparent blur-3xl pointer-events-none" />
         <div className="absolute -bottom-20 right-0 w-[400px] h-[400px] bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
 
         <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center flex flex-col items-center">
@@ -28,7 +28,7 @@ export default function TestimonialsPage({ onOpenModal }) {
           {/* Main Headline */}
           <h1 className="alpha-h1 font-bold text-white tracking-tight leading-tight max-w-4xl">
             Trusted by Fast-Growing{' '}
-            <span className="relative inline-block text-[#FA5A16]">
+            <span className="relative inline-block text-[#EAB308]">
               Enterprises
               {/* Decorative Animated Curved Underline */}
             </span>
@@ -42,19 +42,19 @@ export default function TestimonialsPage({ onOpenModal }) {
           {/* Trust Stat Cards */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 mt-10 w-full max-w-4xl">
             <div className="p-4 sm:p-5 rounded-2xl bg-white/5 backdrop-blur-md border border-white/10 text-center">
-              <div className="text-2xl sm:text-3xl font-extrabold text-[#FA5A16]">100%</div>
+              <div className="text-2xl sm:text-3xl font-extrabold text-[#EAB308]">100%</div>
               <div className="text-xs sm:text-sm text-slate-300 mt-1 font-medium">On-Time Closings</div>
             </div>
             <div className="p-4 sm:p-5 rounded-2xl bg-white/5 backdrop-blur-md border border-white/10 text-center">
-              <div className="text-2xl sm:text-3xl font-extrabold text-[#FA5A16]">5.0★</div>
+              <div className="text-2xl sm:text-3xl font-extrabold text-[#EAB308]">5.0★</div>
               <div className="text-xs sm:text-sm text-slate-300 mt-1 font-medium">Client Rating</div>
             </div>
             <div className="p-4 sm:p-5 rounded-2xl bg-white/5 backdrop-blur-md border border-white/10 text-center">
-              <div className="text-2xl sm:text-3xl font-extrabold text-[#FA5A16]">100+</div>
+              <div className="text-2xl sm:text-3xl font-extrabold text-[#EAB308]">100+</div>
               <div className="text-xs sm:text-sm text-slate-300 mt-1 font-medium">Verified Reviews</div>
             </div>
             <div className="p-4 sm:p-5 rounded-2xl bg-white/5 backdrop-blur-md border border-white/10 text-center">
-              <div className="text-2xl sm:text-3xl font-extrabold text-[#FA5A16]">Zero</div>
+              <div className="text-2xl sm:text-3xl font-extrabold text-[#EAB308]">Zero</div>
               <div className="text-xs sm:text-sm text-slate-300 mt-1 font-medium">Penalty Guarantee</div>
             </div>
           </div>
@@ -84,7 +84,7 @@ export default function TestimonialsPage({ onOpenModal }) {
             <div className="z-10 shrink-0">
               <button
                 onClick={onOpenModal}
-                className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-8 py-3.5 rounded-xl bg-[#FA5A16] hover:bg-[#E04808] text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-orange-500/25 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
+                className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-8 py-3.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/25 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
               >
                 Schedule Free Consultation
               </button>

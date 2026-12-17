@@ -7,24 +7,24 @@ export default function CareersPage({ onOpenModal }) {
   return (
     <div className="w-full min-h-screen bg-[#FAF7F2]">
       {/* ================= HERO SECTION (Be part of something bigger than Yourself) ================= */}
-      <section className="relative w-full min-h-[90vh] lg:min-h-screen flex flex-col items-center justify-start pt-28 pb-16 sm:pt-36 sm:pb-24 lg:pt-40 lg:pb-28 overflow-hidden select-none bg-[#0e1726]">
+      <section className="relative w-full min-h-screen min-h-[100dvh] flex flex-col items-center justify-start pt-[calc(var(--header-height,124px)+2rem)] pb-12 sm:pb-16 overflow-hidden select-none bg-[#0B192C]">
         
-        {/* Background Video / Media with Exact Same Aspect Ratio and Height */}
-        <div className="absolute inset-0 z-0 overflow-hidden">
+        {/* Background Video / Media Starting Cleanly Below Header (No Top Crop) */}
+        <div className="absolute inset-x-0 bottom-0 top-[var(--header-height,124px)] z-0 overflow-hidden pointer-events-none">
           <video
             autoPlay
             loop
             muted
             playsInline
             poster="/images/careers-hero-poster.jpg"
-            className="w-full h-full object-cover object-center filter brightness-[1.10] contrast-[1.02]"
+            className="w-full h-full object-cover object-top filter brightness-[1.10] contrast-[1.02]"
           >
             <source src="/videos/careers-hero-video.mp4" type="video/mp4" />
             {/* Fallback image */}
             <img
               src="/images/careers-hero-poster.jpg"
               alt="Be part of something bigger than Yourself - Alphasure Careers"
-              className="w-full h-full object-cover object-center filter brightness-[1.10] contrast-[1.02]"
+              className="w-full h-full object-cover object-top filter brightness-[1.10] contrast-[1.02]"
             />
           </video>
 
@@ -91,7 +91,7 @@ export default function CareersPage({ onOpenModal }) {
         {/* Center Text Form Content */}
         <div className="w-full py-8 sm:py-10 md:py-14 lg:py-16 px-4 sm:px-6 md:px-8 text-center max-w-[1200px] mx-auto flex flex-col items-center justify-center">
           <p className="text-base sm:text-xl md:text-2xl lg:text-[28px] xl:text-[32px] font-semibold text-[#0B192C] leading-snug sm:leading-snug md:leading-snug tracking-tight max-w-4xl">
-            We encourage <span className="text-[#FA5A16]">continuous learning</span>, recognise <span className="text-[#FA5A16]">contributions</span>, celebrate <span className="text-[#FA5A16]">achievements</span> and believe in giving our people opportunities to take on new <span className="text-[#FA5A16]">challenges</span>.
+            We encourage <span className="text-[#EAB308]">continuous learning</span>, recognise <span className="text-[#EAB308]">contributions</span>, celebrate <span className="text-[#EAB308]">achievements</span> and believe in giving our people opportunities to take on new <span className="text-[#EAB308]">challenges</span>.
           </p>
           <p className="mt-4 sm:mt-6 text-base sm:text-xl md:text-2xl lg:text-[28px] xl:text-[32px] font-semibold text-[#0B192C] leading-snug sm:leading-snug md:leading-snug tracking-tight max-w-3xl">
             We also believe that a successful career should go hand in hand with a healthy and fulfilling life outside work.

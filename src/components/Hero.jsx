@@ -22,17 +22,17 @@ export default function Hero({ onOpenModal }) {
   }, []);
 
   return (
-    <section className="relative min-h-screen min-h-[100dvh] w-full flex flex-col justify-between items-center overflow-hidden pt-32 sm:pt-36 md:pt-36 pb-6 sm:pb-8 select-none">
+    <section className="relative min-h-screen min-h-[100dvh] w-full flex flex-col justify-between items-center overflow-hidden bg-[#0B192C] pt-[calc(var(--header-height,124px)+1rem)] pb-6 sm:pb-8 select-none">
 
       {/* ================= BACKGROUND: LIVE MOUNTAIN VIDEO ================= */}
-      <div className="absolute inset-0 w-full h-full overflow-hidden pointer-events-none select-none z-0">
+      <div className="absolute inset-x-0 bottom-0 top-[var(--header-height,124px)] overflow-hidden pointer-events-none select-none z-0">
         <video
           autoPlay
           loop
           muted
           playsInline
           poster="/images/hero-mountain.jpg"
-          className="w-full h-full object-cover object-[40%_center] sm:object-center md:object-[center_top] -scale-x-100 filter brightness-[1.0] contrast-[1.02]"
+          className="w-full h-full object-cover object-top -scale-x-100 filter brightness-[1.0] contrast-[1.02]"
         >
           <source src="/videos/hero-bg.mp4" type="video/mp4" />
         </video>

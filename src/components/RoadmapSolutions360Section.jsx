@@ -64,7 +64,7 @@ export default function RoadmapSolutions360Section({ onOpenModal }) {
           </h3>
 
           {/* Giant bottom text: "SERVICES" in massive bold orange */}
-          <h2 className="text-[#FA5A16] text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-tight uppercase leading-none mt-1 sm:mt-2">
+          <h2 className="text-[#EAB308] text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-tight uppercase leading-none mt-1 sm:mt-2">
             SERVICES
           </h2>
 
@@ -261,7 +261,7 @@ export default function RoadmapSolutions360Section({ onOpenModal }) {
                   {activeItem.groups.map((grp, gIdx) => (
                     <div key={gIdx} className="bg-black/35 rounded-xl p-4 sm:p-5 border border-white/10">
                       <div className="roadmap-subgroup-title">
-                        <span className="w-2.5 h-2.5 rounded-full bg-[#FA5A16]" />
+                        <span className="w-2.5 h-2.5 rounded-full bg-[#EAB308]" />
                         <span>{grp.label}</span>
                       </div>
                       <div className="space-y-2 pt-1">

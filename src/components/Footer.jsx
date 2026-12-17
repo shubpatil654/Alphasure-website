@@ -44,7 +44,7 @@ export default function Footer({ onOpenModal, onNavigate }) {
     <footer className="relative bg-[#070D1B] text-slate-300 pt-16 pb-8 border-t border-slate-800/80 overflow-hidden select-none">
       {/* Background Subtle Radial Glow & Grid Pattern */}
       <div className="absolute inset-0 pointer-events-none z-0">
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[300px] bg-gradient-to-b from-blue-500/10 via-orange-500/5 to-transparent blur-3xl opacity-60"></div>
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[300px] bg-gradient-to-b from-blue-500/10 via-yellow-500/5 to-transparent blur-3xl opacity-60"></div>
         <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-emerald-500/5 rounded-full blur-3xl"></div>
       </div>
 
@@ -52,7 +52,7 @@ export default function Footer({ onOpenModal, onNavigate }) {
         
         {/* ================= Top CTA Callout Banner ================= */}
         <div className="mb-12 sm:mb-16 p-5 sm:p-10 md:p-12 rounded-2xl sm:rounded-3xl bg-gradient-to-r from-[#111C35] via-[#1B2A4A] to-[#111C35] border border-slate-700/60 shadow-2xl relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="absolute -right-10 -bottom-10 w-64 h-64 bg-[#FA5A16]/10 rounded-full blur-2xl pointer-events-none"></div>
+          <div className="absolute -right-10 -bottom-10 w-64 h-64 bg-[#EAB308]/10 rounded-full blur-2xl pointer-events-none"></div>
           
           <div className="text-center md:text-left z-10 max-w-2xl lg:max-w-3xl">
             <h3 className="text-2xl sm:text-3xl lg:text-[34px] font-extrabold text-white tracking-tight leading-tight">
@@ -66,7 +66,7 @@ export default function Footer({ onOpenModal, onNavigate }) {
           <div className="z-10 flex-shrink-0">
             <button
               onClick={onOpenModal}
-              className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-7 py-3.5 sm:px-9 rounded-xl bg-gradient-to-r from-[#FA5A16] to-[#E04808] hover:from-[#E04808] hover:to-[#C83A00] text-white tracking-wider uppercase shadow-xl hover:shadow-[#FA5A16]/20 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer"
+              className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-7 py-3.5 sm:px-9 rounded-xl bg-gradient-to-r from-[#EAB308] to-[#CA8A04] hover:from-[#CA8A04] hover:to-[#A16207] text-[#0B192C] tracking-wider uppercase shadow-xl hover:shadow-[#EAB308]/20 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer"
             >
               Get Free Consultation
             </button>
@@ -90,7 +90,7 @@ export default function Footer({ onOpenModal, onNavigate }) {
 
             <div className="space-y-3 pt-1 text-xs sm:text-sm text-slate-300">
               <div className="flex items-center gap-3 text-slate-300">
-                <Mail size={16} className="text-[#FA5A16] shrink-0" />
+                <Mail size={16} className="text-[#EAB308] shrink-0" />
                 <a href="mailto:contact@alphasure360.com" className="hover:text-white transition-colors">
                   contact@alphasure360.com
                 </a>
@@ -122,10 +122,10 @@ export default function Footer({ onOpenModal, onNavigate }) {
                   href="https://www.google.com/maps/search/?api=1&query=Alphasure%2C+RGP6%2B6MF%2C+Hanuman+Nagar%2C+Hindwadi%2C+Belagavi%2C+Karnataka+590011"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="absolute bottom-2.5 right-2.5 px-3 py-1.5 rounded-lg bg-[#070D1B]/90 hover:bg-[#FA5A16] text-[11px] font-bold text-white border border-slate-700/80 shadow-lg transition-all duration-200 flex items-center gap-1.5 backdrop-blur-sm cursor-pointer"
+                  className="absolute bottom-2.5 right-2.5 px-3 py-1.5 rounded-lg bg-[#070D1B]/90 hover:bg-[#EAB308] hover:text-[#0B192C] text-[11px] font-bold text-white border border-slate-700/80 shadow-lg transition-all duration-200 flex items-center gap-1.5 backdrop-blur-sm cursor-pointer"
                   title="Open exact location in Google Maps"
                 >
-                  <MapPin size={12} className="text-[#FA5A16] group-hover:text-white transition-colors" />
+                  <MapPin size={12} className="text-[#EAB308] group-hover:text-white transition-colors" />
                   <span>Open in Maps</span>
                 </a>
               </div>
@@ -150,7 +150,7 @@ export default function Footer({ onOpenModal, onNavigate }) {
 
           {/* Column 2: Our Services (lg:col-span-3) */}
           <div className="lg:col-span-3 space-y-4">
-            <h4 className="text-white font-extrabold text-sm sm:text-base tracking-wider uppercase border-l-2 border-[#FA5A16] pl-3">
+            <h4 className="text-white font-extrabold text-sm sm:text-base tracking-wider uppercase border-l-2 border-[#EAB308] pl-3">
               Services
             </h4>
             <ul className="space-y-1.5 sm:space-y-2 text-xs sm:text-[13px] font-medium text-slate-400">
@@ -181,15 +181,15 @@ export default function Footer({ onOpenModal, onNavigate }) {
               <li><a href="#about" onClick={(e) => handleNav(e, 'about')} className="hover:text-white transition-colors duration-150 flex items-center gap-1.5"><span className="text-slate-600">›</span> About Alphasure</a></li>
               <li><a href="#pricing" onClick={(e) => handleNav(e, 'pricing')} className="hover:text-white transition-colors duration-150 flex items-center gap-1.5"><span className="text-slate-600">›</span> Pricing</a></li>
               <li><a href="#careers" onClick={(e) => handleNav(e, 'careers')} className="hover:text-white transition-colors duration-150 flex items-center gap-1.5"><span className="text-slate-600">›</span> Careers</a></li>
-              <li><a href="#blogs" onClick={(e) => handleNav(e, 'blogs')} className="hover:text-[#FA5A16] transition-colors duration-150 flex items-center gap-1.5"><span className="text-[#FA5A16]">›</span> Blogs & Insights</a></li>
-              <li><a href="#testimonials" onClick={(e) => handleNav(e, 'testimonials')} className="hover:text-[#FA5A16] transition-colors duration-150 flex items-center gap-1.5"><span className="text-[#FA5A16]">›</span> Client Testimonials</a></li>
-              <li><a href="#faqs" onClick={(e) => handleNav(e, 'faqs')} className="hover:text-[#FA5A16] transition-colors duration-150 flex items-center gap-1.5"><span className="text-[#FA5A16]">›</span> FAQ's</a></li>
+              <li><a href="#blogs" onClick={(e) => handleNav(e, 'blogs')} className="hover:text-[#EAB308] transition-colors duration-150 flex items-center gap-1.5"><span className="text-[#EAB308]">›</span> Blogs & Insights</a></li>
+              <li><a href="#testimonials" onClick={(e) => handleNav(e, 'testimonials')} className="hover:text-[#EAB308] transition-colors duration-150 flex items-center gap-1.5"><span className="text-[#EAB308]">›</span> Client Testimonials</a></li>
+              <li><a href="#faqs" onClick={(e) => handleNav(e, 'faqs')} className="hover:text-[#EAB308] transition-colors duration-150 flex items-center gap-1.5"><span className="text-[#EAB308]">›</span> FAQ's</a></li>
             </ul>
           </div>
 
           {/* Column 4: Compliance & Global Presence (lg:col-span-2) */}
           <div className="lg:col-span-2 space-y-4">
-            <h4 className="text-white font-extrabold text-sm sm:text-base tracking-wider uppercase border-l-2 border-[#FA5A16] pl-3">
+            <h4 className="text-white font-extrabold text-sm sm:text-base tracking-wider uppercase border-l-2 border-[#EAB308] pl-3">
               Global Presence
             </h4>
             <div className="space-y-2 text-xs font-semibold text-slate-400">
@@ -230,15 +230,15 @@ export default function Footer({ onOpenModal, onNavigate }) {
             <a 
               href="#admin" 
               onClick={(e) => handleNav(e, 'admin')} 
-              className="hover:text-[#FA5A16] transition-colors flex items-center gap-1.5 opacity-80 hover:opacity-100"
+              className="hover:text-[#EAB308] transition-colors flex items-center gap-1.5 opacity-80 hover:opacity-100"
             >
-              <Lock size={12} className="text-[#FA5A16]" />
+              <Lock size={12} className="text-[#EAB308]" />
               <span>Admin</span>
             </a>
 
             <button
               onClick={scrollToTop}
-              className="p-2 rounded-xl bg-slate-800 hover:bg-[#FA5A16] text-slate-300 hover:text-white border border-slate-700/60 transition-all duration-200 flex items-center justify-center cursor-pointer"
+              className="p-2 rounded-xl bg-slate-800 hover:bg-[#EAB308] text-slate-300 hover:text-white border border-slate-700/60 transition-all duration-200 flex items-center justify-center cursor-pointer"
               title="Back to top"
               aria-label="Back to top"
             >

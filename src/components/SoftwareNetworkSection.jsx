@@ -165,7 +165,7 @@ export default function SoftwareNetworkSection() {
           <div className="order-1 lg:order-2 lg:col-span-7 flex flex-col justify-center text-center lg:text-left lg:pl-6">
             <h2 className="text-[clamp(1.45rem,6vw,2.75rem)] lg:text-[clamp(2.1rem,3.35vw,3.35rem)] leading-[1.12] font-extrabold text-[#1B2A4A] tracking-[-0.02em]">
               <span className="block whitespace-nowrap">You choose the software,</span>
-              <span className="text-[#FA5A16] block whitespace-nowrap mt-1">
+              <span className="text-[#EAB308] block whitespace-nowrap mt-1">
                 We bring the{' '}
                 <span className="relative inline-block">
                   EXPERTISE.
@@ -179,7 +179,7 @@ export default function SoftwareNetworkSection() {
             {/* Feature Highlights */}
             <div className="mt-6 sm:mt-8 space-y-3.5 text-left">
               <div className="flex items-center gap-3">
-                <div className="w-7 h-7 rounded-full bg-orange-50 text-[#FA5A16] flex items-center justify-center shrink-0">
+                <div className="w-7 h-7 rounded-full bg-yellow-50 text-[#EAB308] flex items-center justify-center shrink-0">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                     <polyline points="20 6 9 17 4 12"></polyline>
                   </svg>
@@ -188,7 +188,7 @@ export default function SoftwareNetworkSection() {
               </div>
 
               <div className="flex items-center gap-3">
-                <div className="w-7 h-7 rounded-full bg-orange-50 text-[#FA5A16] flex items-center justify-center shrink-0">
+                <div className="w-7 h-7 rounded-full bg-yellow-50 text-[#EAB308] flex items-center justify-center shrink-0">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                     <polyline points="20 6 9 17 4 12"></polyline>
                   </svg>
@@ -197,7 +197,7 @@ export default function SoftwareNetworkSection() {
               </div>
 
               <div className="flex items-center gap-3">
-                <div className="w-7 h-7 rounded-full bg-orange-50 text-[#FA5A16] flex items-center justify-center shrink-0">
+                <div className="w-7 h-7 rounded-full bg-yellow-50 text-[#EAB308] flex items-center justify-center shrink-0">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
                     <polyline points="20 6 9 17 4 12"></polyline>
                   </svg>

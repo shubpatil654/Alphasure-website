@@ -173,14 +173,14 @@ export default function JobOpeningsSection({ onOpenModal }) {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-50 border border-orange-200 text-[#FA5A16] alpha-eyebrow mb-3 sm:mb-4 shadow-xs">
-            <Briefcase size={14} className="text-[#FA5A16]" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-yellow-50 border border-yellow-200 text-[#EAB308] alpha-eyebrow mb-3 sm:mb-4 shadow-xs">
+            <Briefcase size={14} className="text-[#EAB308]" />
             <span className="tracking-wider uppercase font-extrabold text-xs">Join Our Growing Team</span>
           </div>
 
           <h2 className="alpha-h2 font-bold text-[#1B2A4A] tracking-tight">
             Current{' '}
-            <span className="relative inline-block text-[#FA5A16]">
+            <span className="relative inline-block text-[#EAB308]">
               Job Openings
             </span>
           </h2>
@@ -207,8 +207,8 @@ export default function JobOpeningsSection({ onOpenModal }) {
                   onClick={() => setSelectedDept(dept)}
                   className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold tracking-wide transition-all duration-200 cursor-pointer flex items-center gap-2 ${
                     isActive
-                      ? 'bg-[#FA5A16] text-white shadow-md shadow-orange-500/25 scale-[1.02]'
-                      : 'bg-white text-slate-600 hover:text-[#FA5A16] border border-slate-200/80 hover:border-slate-300'
+                      ? 'bg-[#EAB308] text-[#0B192C] shadow-md shadow-yellow-500/25 scale-[1.02]'
+                      : 'bg-white text-slate-600 hover:text-[#EAB308] border border-slate-200/80 hover:border-slate-300'
                   }`}
                 >
                   <span>{dept}</span>
@@ -226,12 +226,12 @@ export default function JobOpeningsSection({ onOpenModal }) {
         {/* Loading State */}
         {loading ? (
           <div className="text-center py-16">
-            <div className="w-10 h-10 border-4 border-[#FA5A16] border-t-transparent rounded-full animate-spin mx-auto mb-4" />
+            <div className="w-10 h-10 border-4 border-[#EAB308] border-t-transparent rounded-full animate-spin mx-auto mb-4" />
             <p className="text-slate-500 text-sm font-medium">Loading open positions...</p>
           </div>
         ) : filteredJobs.length === 0 ? (
           <div className="text-center py-16 px-6 bg-white rounded-3xl border border-slate-200/80 max-w-lg mx-auto shadow-sm">
-            <div className="w-14 h-14 mx-auto rounded-full bg-orange-50 text-[#FA5A16] flex items-center justify-center mb-4">
+            <div className="w-14 h-14 mx-auto rounded-full bg-yellow-50 text-[#EAB308] flex items-center justify-center mb-4">
               <Briefcase className="w-6 h-6" />
             </div>
             <h3 className="text-lg font-bold text-[#0B192C]">No active openings right now</h3>
@@ -240,7 +240,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
             </p>
             <button
               onClick={(e) => handleOpenApply({ id: 'general-opening', title: 'Open Application (General)', department: 'General', location: 'India (Hybrid / Remote)' }, e)}
-              className="px-6 py-2.5 rounded-xl bg-[#FA5A16] hover:bg-[#E04808] text-white text-xs sm:text-sm font-bold shadow-md transition-all cursor-pointer"
+              className="px-6 py-2.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs sm:text-sm font-bold shadow-md transition-all cursor-pointer"
             >
               Send Open Application
             </button>
@@ -257,7 +257,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                   onClick={() => toggleExpand(job.id)}
                   className={`bg-white rounded-2xl border transition-all duration-300 cursor-pointer overflow-hidden ${
                     isExpanded 
-                      ? 'border-[#FA5A16]/50 shadow-xl ring-1 ring-[#FA5A16]/20' 
+                      ? 'border-[#EAB308]/50 shadow-xl ring-1 ring-[#EAB308]/20' 
                       : 'border-slate-200/80 shadow-sm hover:shadow-md hover:border-slate-300'
                   }`}
                 >
@@ -265,7 +265,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                   <div className="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                     <div className="space-y-2">
                       <div className="flex items-center gap-2 flex-wrap">
-                        <span className="text-xs font-bold px-3 py-1 rounded-full bg-orange-50 text-[#FA5A16] border border-orange-200/70">
+                        <span className="text-xs font-bold px-3 py-1 rounded-full bg-yellow-50 text-[#EAB308] border border-yellow-200/70">
                           {job.department}
                         </span>
                         <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200/70">
@@ -273,14 +273,14 @@ export default function JobOpeningsSection({ onOpenModal }) {
                         </span>
                       </div>
 
-                      <h3 className="text-lg sm:text-xl font-bold text-[#0B192C] group-hover:text-[#FA5A16] transition-colors">
+                      <h3 className="text-lg sm:text-xl font-bold text-[#0B192C] group-hover:text-[#EAB308] transition-colors">
                         {job.title}
                       </h3>
 
                       {/* Meta Tags */}
                       <div className="flex items-center gap-4 text-xs sm:text-sm text-slate-500 flex-wrap">
                         <span className="inline-flex items-center gap-1.5">
-                          <MapPin className="w-3.5 h-3.5 text-[#FA5A16]" />
+                          <MapPin className="w-3.5 h-3.5 text-[#EAB308]" />
                           {job.location}
                         </span>
                         <span>•</span>
@@ -295,7 +295,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                     <div className="flex items-center gap-3 shrink-0 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100">
                       <button
                         onClick={(e) => handleOpenApply(job, e)}
-                        className="px-5 py-2.5 rounded-xl bg-[#FA5A16] hover:bg-[#E04808] text-white text-xs sm:text-sm font-extrabold uppercase tracking-wider shadow-md hover:shadow-orange-500/25 transition-all transform hover:scale-105 active:scale-95 cursor-pointer"
+                        className="px-5 py-2.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs sm:text-sm font-extrabold uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all transform hover:scale-105 active:scale-95 cursor-pointer"
                       >
                         Apply Now
                       </button>
@@ -329,7 +329,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                           <ul className="space-y-1.5">
                             {job.responsibilities.map((resp, idx) => (
                               <li key={idx} className="flex items-start gap-2.5 text-sm text-slate-700 leading-relaxed">
-                                <span className="w-1.5 h-1.5 rounded-full bg-[#FA5A16] shrink-0 mt-2" />
+                                <span className="w-1.5 h-1.5 rounded-full bg-[#EAB308] shrink-0 mt-2" />
                                 <span>{resp}</span>
                               </li>
                             ))}
@@ -357,11 +357,11 @@ export default function JobOpeningsSection({ onOpenModal }) {
                       {/* Bottom Apply CTA */}
                       <div className="pt-3 flex items-center justify-between border-t border-slate-200/60">
                         <span className="text-xs text-slate-500">
-                          Direct questions to <a href="mailto:careers@alphasure.in" className="text-[#FA5A16] font-semibold underline">careers@alphasure.in</a>
+                          Direct questions to <a href="mailto:careers@alphasure.in" className="text-[#EAB308] font-semibold underline">careers@alphasure.in</a>
                         </span>
                         <button
                           onClick={(e) => handleOpenApply(job, e)}
-                          className="px-6 py-2 rounded-xl bg-[#0B192C] hover:bg-[#FA5A16] text-white text-xs font-bold transition-colors cursor-pointer"
+                          className="px-6 py-2 rounded-xl bg-[#0B192C] hover:bg-[#EAB308] hover:text-[#0B192C] text-white text-xs font-bold transition-colors cursor-pointer"
                         >
                           Submit Your Application
                         </button>
@@ -410,7 +410,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                 <button
                   type="button"
                   onClick={handleCloseApply}
-                  className="px-6 py-2.5 rounded-xl bg-[#0B192C] text-white text-xs font-bold hover:bg-[#FA5A16] transition-colors cursor-pointer"
+                  className="px-6 py-2.5 rounded-xl bg-[#0B192C] text-white text-xs font-bold hover:bg-[#EAB308] hover:text-[#0B192C] transition-colors cursor-pointer"
                 >
                   Close Window
                 </button>
@@ -418,7 +418,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
             ) : (
               <div>
                 <div className="mb-6">
-                  <span className="text-xs font-extrabold uppercase tracking-wider text-[#FA5A16]">
+                  <span className="text-xs font-extrabold uppercase tracking-wider text-[#EAB308]">
                     Apply For Position
                   </span>
                   <h3 className="text-xl sm:text-2xl font-bold text-[#0B192C] mt-1">
@@ -448,7 +448,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                         value={applicantData.firstName}
                         onChange={(e) => setApplicantData({ ...applicantData, firstName: e.target.value })}
                         placeholder="e.g. Rahul"
-                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] focus:border-transparent outline-none"
+                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] focus:border-transparent outline-none"
                       />
                     </div>
                     <div>
@@ -461,7 +461,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                         value={applicantData.lastName}
                         onChange={(e) => setApplicantData({ ...applicantData, lastName: e.target.value })}
                         placeholder="e.g. Sharma"
-                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] focus:border-transparent outline-none"
+                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] focus:border-transparent outline-none"
                       />
                     </div>
                   </div>
@@ -478,7 +478,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                         value={applicantData.phone}
                         onChange={(e) => setApplicantData({ ...applicantData, phone: e.target.value })}
                         placeholder="+91 98765 43210"
-                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] focus:border-transparent outline-none"
+                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] focus:border-transparent outline-none"
                       />
                     </div>
                     <div>
@@ -491,7 +491,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                         value={applicantData.email}
                         onChange={(e) => setApplicantData({ ...applicantData, email: e.target.value })}
                         placeholder="you@example.com"
-                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] focus:border-transparent outline-none"
+                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] focus:border-transparent outline-none"
                       />
                     </div>
                   </div>
@@ -508,7 +508,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                         value={applicantData.city}
                         onChange={(e) => setApplicantData({ ...applicantData, city: e.target.value })}
                         placeholder="e.g. Mumbai"
-                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] focus:border-transparent outline-none"
+                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] focus:border-transparent outline-none"
                       />
                     </div>
                     <div>
@@ -522,7 +522,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                         value={applicantData.qualification}
                         onChange={(e) => setApplicantData({ ...applicantData, qualification: e.target.value })}
                         placeholder="e.g. CA, Semi-Qualified CA, MBA, B.Com"
-                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] focus:border-transparent outline-none"
+                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] focus:border-transparent outline-none"
                       />
                     </div>
                   </div>
@@ -542,7 +542,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                         value={applicantData.experienceYears}
                         onChange={(e) => setApplicantData({ ...applicantData, experienceYears: e.target.value })}
                         placeholder="e.g. 3.5"
-                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] focus:border-transparent outline-none"
+                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] focus:border-transparent outline-none"
                       />
                     </div>
                     <div>
@@ -557,7 +557,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                         onChange={handleDobChange}
                         placeholder="DD/MM/YYYY (e.g. 15/08/1996)"
                         className={`w-full px-4 py-2.5 rounded-xl border ${
-                          dobError ? 'border-red-400 focus:ring-red-400' : 'border-slate-300 focus:ring-[#FA5A16]'
+                          dobError ? 'border-red-400 focus:ring-red-400' : 'border-slate-300 focus:ring-[#EAB308]'
                         } text-sm text-[#0B192C] focus:ring-2 focus:border-transparent outline-none`}
                       />
                       {dobError && (
@@ -581,7 +581,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                         value={applicantData.currentCtc}
                         onChange={(e) => setApplicantData({ ...applicantData, currentCtc: e.target.value })}
                         placeholder="e.g. 8.5 (₹ Lakhs)"
-                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] focus:border-transparent outline-none"
+                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] focus:border-transparent outline-none"
                       />
                     </div>
                     <div>
@@ -592,7 +592,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                         required
                         value={applicantData.noticePeriod}
                         onChange={(e) => setApplicantData({ ...applicantData, noticePeriod: e.target.value })}
-                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] bg-white focus:ring-2 focus:ring-[#FA5A16] focus:border-transparent outline-none cursor-pointer"
+                        className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] bg-white focus:ring-2 focus:ring-[#EAB308] focus:border-transparent outline-none cursor-pointer"
                       >
                         <option value="" disabled>Select Notice Period</option>
                         {NOTICE_PERIOD_OPTIONS.map((opt) => (
@@ -613,7 +613,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                       value={applicantData.currentEmployer}
                       onChange={(e) => setApplicantData({ ...applicantData, currentEmployer: e.target.value })}
                       placeholder="e.g. Current Company / Firm or 'Fresher'"
-                      className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] focus:border-transparent outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] focus:border-transparent outline-none"
                     />
                   </div>
 
@@ -627,7 +627,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                       value={applicantData.resumeUrl}
                       onChange={(e) => setApplicantData({ ...applicantData, resumeUrl: e.target.value })}
                       placeholder="https://linkedin.com/in/profile or Google Drive link"
-                      className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] focus:border-transparent outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] focus:border-transparent outline-none"
                     />
                   </div>
 
@@ -635,7 +635,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                     <button
                       type="submit"
                       disabled={isSubmitting}
-                      className="w-full py-3.5 rounded-xl bg-[#FA5A16] hover:bg-[#E04808] text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-orange-500/25 transition-all cursor-pointer flex items-center justify-center gap-2 disabled:opacity-60"
+                      className="w-full py-3.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/25 transition-all cursor-pointer flex items-center justify-center gap-2 disabled:opacity-60"
                     >
                       <Send className="w-4 h-4" />
                       <span>{isSubmitting ? 'Submitting Application...' : 'Submit Application'}</span>

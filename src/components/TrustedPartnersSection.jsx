@@ -59,9 +59,9 @@ export const CORE_VALUES = [
     title: 'Expertise',
     icon: GraduationCap,
     description: 'Specialists with demonstrated knowledge in their field.',
-    iconColor: 'text-[#FA5A16]',
-    iconBg: 'bg-[#FFF0E6]',
-    borderColor: 'border-[#FED7AA]'
+    iconColor: 'text-[#EAB308]',
+    iconBg: 'bg-[#FEF9C3]',
+    borderColor: 'border-[#FEF08A]'
   },
   {
     number: '02',
@@ -102,7 +102,7 @@ export default function TrustedPartnersSection() {
         {/* Requested Heading: "Why We Work with Partners" with animated underline */}
         <h2 className="alpha-h2 font-black text-[#0B192C] tracking-tight">
           Why We Work with{' '}
-          <span className="relative inline-block text-[#FA5A16]">
+          <span className="relative inline-block text-[#EAB308]">
             Partners
           </span>
         </h2>
@@ -113,7 +113,7 @@ export default function TrustedPartnersSection() {
             We don’t believe that every service needs to be performed by Alphasure itself.
           </p>
           <p className="text-lg sm:text-xl font-bold text-[#0B192C] leading-snug">
-            We believe it needs to be done by the <span className="text-[#FA5A16]">right people</span>.
+            We believe it needs to be done by the <span className="text-[#EAB308]">right people</span>.
           </p>
           <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl mx-auto pt-1 font-normal">
             For services outside our core expertise, we work with carefully selected specialists rather than outsourcing work to multiple low-cost service providers.

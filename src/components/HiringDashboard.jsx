@@ -298,7 +298,7 @@ export default function HiringDashboard({
 
           <button
             onClick={() => onOpenUploadCv ? onOpenUploadCv() : setIsAddCandidateOpen(true)}
-            className="px-4 py-2 rounded-xl bg-gradient-to-r from-[#FA5A16] to-[#FF7A3D] hover:from-[#E04808] hover:to-[#FA5A16] text-white text-xs sm:text-sm font-bold shadow-md hover:shadow-orange-500/20 transition-all flex items-center gap-1.5 cursor-pointer"
+            className="px-4 py-2 rounded-xl bg-gradient-to-r from-[#EAB308] to-[#FACC15] hover:from-[#CA8A04] hover:to-[#EAB308] text-[#0B192C] text-xs sm:text-sm font-bold shadow-md hover:shadow-yellow-500/20 transition-all flex items-center gap-1.5 cursor-pointer"
           >
             <FileUp size={16} />
             <span>Upload CV / Add Candidate</span>
@@ -342,12 +342,12 @@ export default function HiringDashboard({
                       setSelectedPosition(null);
                     }}
                     className={`flex items-center gap-3 group cursor-pointer p-1 rounded-xl transition-all ${
-                      isSelected ? 'bg-orange-50/80 ring-1 ring-orange-400/50' : 'hover:bg-slate-50'
+                      isSelected ? 'bg-yellow-50/80 ring-1 ring-yellow-400/50' : 'hover:bg-slate-50'
                     }`}
                   >
                     {/* Stage Name */}
                     <span className={`w-24 text-xs font-semibold shrink-0 transition-colors ${
-                      isSelected ? 'text-[#FA5A16] font-bold' : 'text-slate-600 group-hover:text-slate-900'
+                      isSelected ? 'text-[#EAB308] font-bold' : 'text-slate-600 group-hover:text-slate-900'
                     }`}>
                       {stage}
                     </span>
@@ -358,7 +358,7 @@ export default function HiringDashboard({
                         <div
                           style={{ width: `${widthPercent}%` }}
                           className={`h-full bg-[#F59E0B] rounded-lg transition-all duration-500 flex items-center justify-end px-2.5 shadow-xs ${
-                            isSelected ? 'ring-2 ring-orange-500' : ''
+                            isSelected ? 'ring-2 ring-yellow-500' : ''
                           }`}
                         >
                           <span className="text-xs font-bold text-white leading-none">
@@ -460,13 +460,13 @@ export default function HiringDashboard({
                     setSelectedSource(null);
                   }}
                   className={`py-4 transition-all cursor-pointer group flex flex-col sm:flex-row sm:items-center justify-between gap-3 ${
-                    isSelected ? 'bg-orange-50/70 -mx-3 px-3 rounded-2xl ring-1 ring-orange-300' : 'hover:bg-slate-50/80 -mx-3 px-3 rounded-2xl'
+                    isSelected ? 'bg-yellow-50/70 -mx-3 px-3 rounded-2xl ring-1 ring-yellow-300' : 'hover:bg-slate-50/80 -mx-3 px-3 rounded-2xl'
                   }`}
                 >
                   {/* Position Title & Subtitle */}
                   <div className="space-y-0.5">
                     <h4 className={`text-sm sm:text-base font-bold transition-colors ${
-                      isSelected ? 'text-[#FA5A16]' : 'text-[#0B192C] group-hover:text-[#FA5A16]'
+                      isSelected ? 'text-[#EAB308]' : 'text-[#0B192C] group-hover:text-[#EAB308]'
                     }`}>
                       {pos.title}
                     </h4>
@@ -492,7 +492,7 @@ export default function HiringDashboard({
                     <ChevronRight 
                       size={16} 
                       className={`text-slate-300 transition-transform ${
-                        isSelected ? 'text-[#FA5A16] translate-x-0.5' : 'group-hover:text-slate-600'
+                        isSelected ? 'text-[#EAB308] translate-x-0.5' : 'group-hover:text-slate-600'
                       }`} 
                     />
                   </div>
@@ -530,9 +530,9 @@ export default function HiringDashboard({
                 </span>
               )}
               {selectedPosition && (
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-50 text-[#FA5A16] border border-orange-200 text-xs font-bold">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-yellow-50 text-[#EAB308] border border-yellow-200 text-xs font-bold">
                   Role: {selectedPosition.title}
-                  <button onClick={() => setSelectedPosition(null)} className="hover:text-orange-950">✕</button>
+                  <button onClick={() => setSelectedPosition(null)} className="hover:text-yellow-950">✕</button>
                 </span>
               )}
             </div>
@@ -551,7 +551,7 @@ export default function HiringDashboard({
                 placeholder="Search candidates..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-[#FA5A16] focus:border-transparent outline-none"
+                className="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 text-xs focus:ring-2 focus:ring-[#EAB308] focus:border-transparent outline-none"
               />
             </div>
 
@@ -586,7 +586,7 @@ export default function HiringDashboard({
                     <h4 className="text-sm font-bold text-[#0B192C]">
                       {cand.first_name} {cand.last_name}
                     </h4>
-                    <p className="text-xs font-medium text-[#FA5A16]">
+                    <p className="text-xs font-medium text-[#EAB308]">
                       {cand.job_title || 'General Opening'}
                     </p>
                   </div>
@@ -595,7 +595,7 @@ export default function HiringDashboard({
                   <select
                     value={cand.stage || 'New CVs'}
                     onChange={(e) => handleStageChange(cand.id, e.target.value)}
-                    className="text-[11px] font-bold px-2 py-1 rounded-lg border border-slate-200 bg-white text-slate-700 focus:ring-1 focus:ring-[#FA5A16] outline-none cursor-pointer"
+                    className="text-[11px] font-bold px-2 py-1 rounded-lg border border-slate-200 bg-white text-slate-700 focus:ring-1 focus:ring-[#EAB308] outline-none cursor-pointer"
                   >
                     {PIPELINE_STAGES.map(s => (
                       <option key={s} value={s}>{s}</option>
@@ -610,7 +610,7 @@ export default function HiringDashboard({
                     <span className="text-slate-400 block font-normal">Source:</span>
                     <strong className="text-slate-800 truncate block">
                       {cand.source || 'Referral'}
-                      {cand.referred_by && <span className="text-[#FA5A16] font-semibold text-[10px] block truncate">By: {cand.referred_by}</span>}
+                      {cand.referred_by && <span className="text-[#EAB308] font-semibold text-[10px] block truncate">By: {cand.referred_by}</span>}
                     </strong>
                   </div>
                   <div>
@@ -651,7 +651,7 @@ export default function HiringDashboard({
                     {(cand.resume_url || cand.resume_data_url) && (
                       <button 
                         onClick={() => onViewCv ? onViewCv(cand) : (cand.resume_url ? window.open(cand.resume_url, '_blank') : setCandidateDetail(cand))}
-                        className="px-2 py-1 rounded-md bg-orange-50 hover:bg-orange-100 text-[#FA5A16] font-bold text-[11px] flex items-center gap-1 border border-orange-200/60 transition-colors cursor-pointer"
+                        className="px-2 py-1 rounded-md bg-yellow-50 hover:bg-yellow-100 text-[#EAB308] font-bold text-[11px] flex items-center gap-1 border border-yellow-200/60 transition-colors cursor-pointer"
                         title="View Candidate CV"
                       >
                         <FileText size={12} />
@@ -663,7 +663,7 @@ export default function HiringDashboard({
                   <div className="flex items-center gap-2">
                     <button
                       onClick={() => setCandidateDetail(cand)}
-                      className="text-[11px] font-bold text-slate-600 hover:text-[#FA5A16] cursor-pointer"
+                      className="text-[11px] font-bold text-slate-600 hover:text-[#EAB308] cursor-pointer"
                     >
                       View Details
                     </button>
@@ -704,7 +704,7 @@ export default function HiringDashboard({
             </button>
 
             <div className="mb-6">
-              <span className="text-xs font-extrabold uppercase tracking-wider text-[#FA5A16]">
+              <span className="text-xs font-extrabold uppercase tracking-wider text-[#EAB308]">
                 Talent Pipeline
               </span>
               <h3 className="text-xl sm:text-2xl font-bold text-[#0B192C] mt-1">
@@ -725,7 +725,7 @@ export default function HiringDashboard({
                     value={newCandidate.firstName}
                     onChange={(e) => setNewCandidate({ ...newCandidate, firstName: e.target.value })}
                     placeholder="e.g. Rahul"
-                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
                 <div>
@@ -736,7 +736,7 @@ export default function HiringDashboard({
                     value={newCandidate.lastName}
                     onChange={(e) => setNewCandidate({ ...newCandidate, lastName: e.target.value })}
                     placeholder="e.g. Sharma"
-                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
               </div>
@@ -747,7 +747,7 @@ export default function HiringDashboard({
                   <select
                     value={newCandidate.jobTitle}
                     onChange={(e) => setNewCandidate({ ...newCandidate, jobTitle: e.target.value })}
-                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] bg-white focus:ring-2 focus:ring-[#FA5A16] outline-none cursor-pointer"
+                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] bg-white focus:ring-2 focus:ring-[#EAB308] outline-none cursor-pointer"
                   >
                     {allPositions.map(p => (
                       <option key={p.id} value={p.title}>{p.title}</option>
@@ -759,7 +759,7 @@ export default function HiringDashboard({
                   <select
                     value={newCandidate.stage}
                     onChange={(e) => setNewCandidate({ ...newCandidate, stage: e.target.value })}
-                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] bg-white focus:ring-2 focus:ring-[#FA5A16] outline-none cursor-pointer"
+                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] bg-white focus:ring-2 focus:ring-[#EAB308] outline-none cursor-pointer"
                   >
                     {PIPELINE_STAGES.map(s => (
                       <option key={s} value={s}>{s}</option>
@@ -774,7 +774,7 @@ export default function HiringDashboard({
                   <select
                     value={newCandidate.source}
                     onChange={(e) => setNewCandidate({ ...newCandidate, source: e.target.value })}
-                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] bg-white focus:ring-2 focus:ring-[#FA5A16] outline-none cursor-pointer"
+                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] bg-white focus:ring-2 focus:ring-[#EAB308] outline-none cursor-pointer"
                   >
                     {PIPELINE_SOURCES.map(s => (
                       <option key={s} value={s}>{s}</option>
@@ -785,7 +785,7 @@ export default function HiringDashboard({
 
                 {(newCandidate.source === 'Referral' || newCandidate.source.toLowerCase().includes('whatsapp')) ? (
                   <div className="animate-fadeIn">
-                    <label className="block text-xs font-bold text-[#FA5A16] mb-1 flex items-center gap-1.5">
+                    <label className="block text-xs font-bold text-[#EAB308] mb-1 flex items-center gap-1.5">
                       <UserCheck className="w-3.5 h-3.5" />
                       <span>By Whom *</span>
                     </label>
@@ -795,7 +795,7 @@ export default function HiringDashboard({
                       value={newCandidate.referredBy}
                       onChange={(e) => setNewCandidate({ ...newCandidate, referredBy: e.target.value })}
                       placeholder={newCandidate.source.toLowerCase().includes('whatsapp') ? "Sent via WhatsApp by..." : "Referred by..."}
-                      className="w-full px-4 py-2.5 rounded-xl border-2 border-orange-400 bg-orange-50/50 text-sm font-semibold text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl border-2 border-yellow-400 bg-yellow-50/50 text-sm font-semibold text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                     />
                   </div>
                 ) : (
@@ -807,7 +807,7 @@ export default function HiringDashboard({
                       value={newCandidate.city}
                       onChange={(e) => setNewCandidate({ ...newCandidate, city: e.target.value })}
                       placeholder="e.g. Mumbai"
-                      className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                      className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                     />
                   </div>
                 )}
@@ -822,7 +822,7 @@ export default function HiringDashboard({
                     value={newCandidate.city}
                     onChange={(e) => setNewCandidate({ ...newCandidate, city: e.target.value })}
                     placeholder="e.g. Mumbai"
-                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
               )}
@@ -836,7 +836,7 @@ export default function HiringDashboard({
                     value={newCandidate.email}
                     onChange={(e) => setNewCandidate({ ...newCandidate, email: e.target.value })}
                     placeholder="you@example.com"
-                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
                 <div>
@@ -847,7 +847,7 @@ export default function HiringDashboard({
                     value={newCandidate.phone}
                     onChange={(e) => setNewCandidate({ ...newCandidate, phone: e.target.value })}
                     placeholder="+91 98765 43210"
-                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
               </div>
@@ -863,7 +863,7 @@ export default function HiringDashboard({
                     value={newCandidate.experienceYears}
                     onChange={(e) => setNewCandidate({ ...newCandidate, experienceYears: e.target.value })}
                     placeholder="3.5"
-                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
                 <div>
@@ -876,7 +876,7 @@ export default function HiringDashboard({
                     value={newCandidate.currentCtc}
                     onChange={(e) => setNewCandidate({ ...newCandidate, currentCtc: e.target.value })}
                     placeholder="8.5"
-                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
               </div>
@@ -884,7 +884,7 @@ export default function HiringDashboard({
               <div className="pt-2">
                 <button
                   type="submit"
-                  className="w-full py-3.5 rounded-xl bg-[#FA5A16] hover:bg-[#E04808] text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-orange-500/25 transition-all cursor-pointer"
+                  className="w-full py-3.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/25 transition-all cursor-pointer"
                 >
                   Save to Pipeline
                 </button>
@@ -909,7 +909,7 @@ export default function HiringDashboard({
             </button>
 
             <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-[#FA5A16]">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#EAB308]">
                 Candidate Profile
               </span>
               <h3 className="text-xl sm:text-2xl font-bold text-[#0B192C] mt-1">
@@ -930,7 +930,7 @@ export default function HiringDashboard({
                   handleStageChange(candidateDetail.id, newStage);
                   setCandidateDetail(prev => ({ ...prev, stage: newStage }));
                 }}
-                className="text-xs font-bold px-3 py-1.5 rounded-xl border border-slate-300 bg-white text-[#FA5A16] focus:ring-2 focus:ring-[#FA5A16] outline-none cursor-pointer"
+                className="text-xs font-bold px-3 py-1.5 rounded-xl border border-slate-300 bg-white text-[#EAB308] focus:ring-2 focus:ring-[#EAB308] outline-none cursor-pointer"
               >
                 {PIPELINE_STAGES.map(s => (
                   <option key={s} value={s}>{s}</option>
@@ -963,7 +963,7 @@ export default function HiringDashboard({
               </div>
               <div>
                 <span className="text-slate-400 block font-medium">Annual CTC:</span>
-                <span className="font-bold text-[#FA5A16]">{candidateDetail.current_ctc ? `₹${candidateDetail.current_ctc} Lakhs` : '—'}</span>
+                <span className="font-bold text-[#EAB308]">{candidateDetail.current_ctc ? `₹${candidateDetail.current_ctc} Lakhs` : '—'}</span>
               </div>
               <div className="col-span-2">
                 <span className="text-slate-400 block font-medium">Notice Period:</span>
@@ -978,7 +978,7 @@ export default function HiringDashboard({
                   href={`mailto:${candidateDetail.email}`}
                   className="w-full py-2.5 px-4 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-semibold flex items-center justify-center gap-2 transition-colors"
                 >
-                  <Mail size={14} className="text-[#FA5A16]" />
+                  <Mail size={14} className="text-[#EAB308]" />
                   <span>Email: {candidateDetail.email}</span>
                 </a>
               )}
@@ -987,7 +987,7 @@ export default function HiringDashboard({
                   href={`tel:${candidateDetail.phone}`}
                   className="w-full py-2.5 px-4 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-semibold flex items-center justify-center gap-2 transition-colors"
                 >
-                  <Phone size={14} className="text-[#FA5A16]" />
+                  <Phone size={14} className="text-[#EAB308]" />
                   <span>Call: {candidateDetail.phone}</span>
                 </a>
               )}
@@ -1000,7 +1000,7 @@ export default function HiringDashboard({
                       window.open(candidateDetail.resume_url, '_blank');
                     }
                   }}
-                  className="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-[#FA5A16] to-[#FF7A3D] hover:from-[#E04808] hover:to-[#FA5A16] text-white text-xs font-bold flex items-center justify-center gap-2 shadow-md transition-all cursor-pointer"
+                  className="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-[#EAB308] to-[#FACC15] hover:from-[#CA8A04] hover:to-[#EAB308] text-[#0B192C] text-xs font-bold flex items-center justify-center gap-2 shadow-md transition-all cursor-pointer"
                 >
                   <FileText size={14} />
                   <span>View &amp; Download CV Document {candidateDetail.resume_file_size ? `(${candidateDetail.resume_file_size})` : ''}</span>
@@ -1015,14 +1015,14 @@ export default function HiringDashboard({
                 }}
                 className="w-full py-2 px-4 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-semibold flex items-center justify-center gap-2 transition-colors cursor-pointer"
               >
-                <Upload size={14} className="text-[#FA5A16]" />
+                <Upload size={14} className="text-[#EAB308]" />
                 <span>{(candidateDetail.resume_url || candidateDetail.resume_data_url) ? 'Replace / Upload New CV' : 'Upload Candidate CV Document'}</span>
               </button>
             </div>
 
             <button
               onClick={() => setCandidateDetail(null)}
-              className="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-[#FA5A16] text-white text-xs font-bold transition-colors cursor-pointer"
+              className="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-[#EAB308] hover:text-[#0B192C] text-white text-xs font-bold transition-colors cursor-pointer"
             >
               Close Window
             </button>

@@ -19,6 +19,9 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
   const [isAboutOpen, setIsAboutOpen] = useState(false);
   const [isResourcesOpen, setIsResourcesOpen] = useState(false);
 
+  const headerRef = useRef(null);
+  const headerHeightSetRef = useRef(false);
+
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 15);
@@ -27,6 +30,32 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
     window.addEventListener('scroll', handleScroll, { passive: true });
     handleScroll();
     return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  // Measure the un-scrolled fixed header height so every page hero video starts cleanly below it (zero top crop)
+  useEffect(() => {
+    const el = headerRef.current;
+    if (!el) return;
+
+    const updateHeaderHeight = () => {
+      if (window.scrollY <= 15 || !headerHeightSetRef.current) {
+        const rect = el.getBoundingClientRect();
+        if (rect.height > 0) {
+          document.documentElement.style.setProperty('--header-height', `${Math.round(rect.height)}px`);
+          headerHeightSetRef.current = true;
+        }
+      }
+    };
+
+    updateHeaderHeight();
+    const ro = new ResizeObserver(updateHeaderHeight);
+    ro.observe(el);
+    window.addEventListener('resize', updateHeaderHeight, { passive: true });
+
+    return () => {
+      ro.disconnect();
+      window.removeEventListener('resize', updateHeaderHeight);
+    };
   }, []);
   
   const registerTimeoutRef = useRef(null);
@@ -209,16 +238,16 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
   };
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 w-full">
+    <header ref={headerRef} className="fixed top-0 left-0 right-0 z-50 w-full">
       {/* ================= TOP ANNOUNCEMENT BAR (RAZORPAY-STYLE) ================= */}
-      <div className="relative w-full overflow-hidden bg-gradient-to-r from-[#FFF2E8] via-[#FFF9F4] to-[#FFE7D6] border-b border-[#FA5A16]/15 text-[#0B192C]">
+      <div className="relative w-full overflow-hidden bg-gradient-to-r from-[#FEFCE8] via-[#FFFDF2] to-[#FEF08A] border-b border-[#EAB308]/20 text-[#0B192C]">
         {/* Subtle ambient decorative glow matching reference ribbon depth */}
         <div
-          className="pointer-events-none absolute -left-10 -top-10 h-28 w-56 rounded-full bg-[#FA5A16]/10 blur-2xl"
+          className="pointer-events-none absolute -left-10 -top-10 h-28 w-56 rounded-full bg-[#EAB308]/10 blur-2xl"
           aria-hidden="true"
         />
         <div
-          className="pointer-events-none absolute right-1/4 -bottom-10 h-24 w-64 rounded-full bg-[#FA5A16]/10 blur-2xl"
+          className="pointer-events-none absolute right-1/4 -bottom-10 h-24 w-64 rounded-full bg-[#EAB308]/10 blur-2xl"
           aria-hidden="true"
         />
 
@@ -228,12 +257,12 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
             <p className="text-sm sm:text-base md:text-[17px] lg:text-[18px] font-semibold text-[#0B192C] leading-snug tracking-tight">
               <span>
                 Incorporation @ just{' '}
-                <strong className="font-extrabold text-[#FA5A16]">₹10,000</strong>
+                <strong className="font-extrabold text-[#EAB308]">₹10,000</strong>
               </span>
               <span className="mx-2.5 sm:mx-3 text-[#0B192C]/35 font-normal">|</span>
               <span>
                 Accounting starts @ just{' '}
-                <strong className="font-extrabold text-[#FA5A16]">₹3,000</strong>
+                <strong className="font-extrabold text-[#EAB308]">₹3,000</strong>
               </span>
             </p>
 
@@ -241,7 +270,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
               type="button"
               onClick={(e) => handleNavClick(e, 'pricing')}
               style={{ minHeight: 'unset' }}
-              className="inline-flex items-center justify-center bg-[#0B192C] hover:bg-[#FA5A16] text-white text-xs sm:text-sm font-bold px-4 sm:px-5 py-1.5 sm:py-2 rounded-md shadow-sm transition-colors duration-200 whitespace-nowrap cursor-pointer"
+              className="inline-flex items-center justify-center bg-[#0B192C] hover:bg-[#EAB308] hover:text-[#0B192C] text-white text-xs sm:text-sm font-bold px-4 sm:px-5 py-1.5 sm:py-2 rounded-md shadow-sm transition-colors duration-200 whitespace-nowrap cursor-pointer"
             >
               Know More
             </button>
@@ -360,7 +389,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                       <div className="flex flex-col min-w-0">
                         <span 
                           style={{ fontSize: '14.5px', fontWeight: 700, color: '#0f172a', lineHeight: 1.3 }} 
-                          className="group-hover/item:text-[#FA5A16] transition-colors"
+                          className="group-hover/item:text-[#EAB308] transition-colors"
                         >
                           {item.name}
                         </span>
@@ -371,7 +400,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                           {item.subheading}
                         </span>
                       </div>
-                      <ArrowRight className="w-4 h-4 text-slate-300 group-hover/item:text-[#FA5A16] transform transition-all duration-150 group-hover/item:translate-x-0.5 shrink-0 ml-3" />
+                      <ArrowRight className="w-4 h-4 text-slate-300 group-hover/item:text-[#EAB308] transform transition-all duration-150 group-hover/item:translate-x-0.5 shrink-0 ml-3" />
                     </button>
                   ))}
                 </div>
@@ -390,7 +419,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                       if (onOpenModal) onOpenModal();
                     }}
                     style={{ minHeight: 'unset' }}
-                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-orange-50 hover:bg-orange-100 border border-orange-200/80 text-[#FA5A16] font-bold text-xs sm:text-sm transition-all cursor-pointer"
+                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-yellow-50 hover:bg-yellow-100 border border-yellow-200/80 text-[#EAB308] font-bold text-xs sm:text-sm transition-all cursor-pointer"
                   >
                     <span>Talk to an Expert Advisor</span>
                     <ArrowRight className="w-3.5 h-3.5" />
@@ -476,7 +505,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                       <div className="flex flex-col min-w-0">
                         <span 
                           style={{ fontSize: '14.5px', fontWeight: 700, color: '#0f172a', lineHeight: 1.3 }} 
-                          className="group-hover/item:text-[#FA5A16] transition-colors"
+                          className="group-hover/item:text-[#EAB308] transition-colors"
                         >
                           {item.name}
                         </span>
@@ -487,7 +516,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                           {item.subheading}
                         </span>
                       </div>
-                      <ArrowRight className="w-4 h-4 text-slate-300 group-hover/item:text-[#FA5A16] transform transition-all duration-150 group-hover/item:translate-x-0.5 shrink-0 ml-3" />
+                      <ArrowRight className="w-4 h-4 text-slate-300 group-hover/item:text-[#EAB308] transform transition-all duration-150 group-hover/item:translate-x-0.5 shrink-0 ml-3" />
                     </button>
                   ))}
                 </div>
@@ -506,7 +535,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                       if (onOpenModal) onOpenModal();
                     }}
                     style={{ minHeight: 'unset' }}
-                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-orange-50 hover:bg-orange-100 border border-orange-200/80 text-[#FA5A16] font-bold text-xs sm:text-sm transition-all cursor-pointer"
+                    className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-yellow-50 hover:bg-yellow-100 border border-yellow-200/80 text-[#EAB308] font-bold text-xs sm:text-sm transition-all cursor-pointer"
                   >
                     <span>Schedule Free Consultation</span>
                     <ArrowRight className="w-3.5 h-3.5" />
@@ -598,7 +627,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                       <div className="flex flex-col min-w-0">
                         <span 
                           style={{ fontSize: '14.5px', fontWeight: 700, color: '#0f172a', lineHeight: 1.3 }} 
-                          className="group-hover/item:text-[#FA5A16] transition-colors"
+                          className="group-hover/item:text-[#EAB308] transition-colors"
                         >
                           {item.name}
                         </span>
@@ -609,7 +638,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                           {item.subheading}
                         </span>
                       </div>
-                      <ArrowRight className="w-4 h-4 text-slate-300 group-hover/item:text-[#FA5A16] transform transition-all duration-150 group-hover/item:translate-x-0.5 shrink-0 ml-3" />
+                      <ArrowRight className="w-4 h-4 text-slate-300 group-hover/item:text-[#EAB308] transform transition-all duration-150 group-hover/item:translate-x-0.5 shrink-0 ml-3" />
                     </button>
                   ))}
                 </div>
@@ -679,14 +708,14 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                         style={{ minHeight: 'unset' }}
                         className={`group/item flex items-center justify-between px-3 py-2.5 rounded-xl transition-all duration-150 text-left cursor-pointer w-full ${
                           isSubActive
-                            ? 'bg-orange-50/70'
+                            ? 'bg-yellow-50/70'
                             : 'hover:bg-slate-50'
                         }`}
                       >
                         <div className="flex flex-col min-w-0">
                           <span 
                             style={{ fontSize: '14.5px', fontWeight: 700, color: '#0f172a', lineHeight: 1.3 }} 
-                            className="group-hover/item:text-[#FA5A16] transition-colors"
+                            className="group-hover/item:text-[#EAB308] transition-colors"
                           >
                             {item.name}
                           </span>
@@ -697,7 +726,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                             {item.subheading}
                           </span>
                         </div>
-                        <ArrowRight className="w-4 h-4 text-slate-300 group-hover/item:text-[#FA5A16] transform transition-all duration-150 group-hover/item:translate-x-0.5 shrink-0 ml-3" />
+                        <ArrowRight className="w-4 h-4 text-slate-300 group-hover/item:text-[#EAB308] transform transition-all duration-150 group-hover/item:translate-x-0.5 shrink-0 ml-3" />
                       </button>
                     );
                   })}
@@ -711,7 +740,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
         <div className="hidden lg:block flex-shrink-0">
           <button
             onClick={onOpenModal}
-            className="bg-[#FA5A16] hover:bg-[#EA4B07] text-white text-[11px] xl:text-xs uppercase font-extrabold tracking-wider px-3.5 py-2.5 xl:px-6 xl:py-3 rounded-xl shadow-lg shadow-orange-500/25 hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 whitespace-nowrap cursor-pointer"
+            className="bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-[11px] xl:text-xs uppercase font-extrabold tracking-wider px-3.5 py-2.5 xl:px-6 xl:py-3 rounded-xl shadow-lg shadow-yellow-500/25 hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 whitespace-nowrap cursor-pointer"
           >
             TALK TO OUR TEAM
           </button>
@@ -721,7 +750,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
         <div className="flex lg:hidden items-center gap-1.5 sm:gap-2 flex-shrink-0">
           <button
             onClick={onOpenModal}
-            className="bg-[#FA5A16] hover:bg-[#EA4B07] text-white text-[10px] sm:text-xs uppercase font-extrabold px-2.5 py-1.5 sm:px-4 sm:py-2 rounded-lg sm:rounded-xl shadow-md shadow-orange-500/25 active:scale-95 transition-all whitespace-nowrap cursor-pointer flex-shrink-0"
+            className="bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-[10px] sm:text-xs uppercase font-extrabold px-2.5 py-1.5 sm:px-4 sm:py-2 rounded-lg sm:rounded-xl shadow-md shadow-yellow-500/25 active:scale-95 transition-all whitespace-nowrap cursor-pointer flex-shrink-0"
           >
             TALK TO TEAM
           </button>
@@ -758,7 +787,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                 className="text-left text-xs sm:text-sm font-bold tracking-wider py-2.5 px-3 rounded-lg text-white/95 hover:text-white hover:bg-white/10 cursor-pointer flex items-center justify-between"
               >
                 <span>REGISTER YOUR BUSINESS</span>
-                <span className="text-[10px] text-orange-400 bg-orange-500/20 px-2 py-0.5 rounded-full font-bold">
+                <span className="text-[10px] text-yellow-400 bg-yellow-500/20 px-2 py-0.5 rounded-full font-bold">
                   {mobileRegisterOpen ? 'Close' : 'View Options'}
                 </span>
               </button>
@@ -776,14 +805,14 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                         }}
                         className="text-left p-2.5 rounded-lg hover:bg-white/10 flex items-start gap-3 cursor-pointer group"
                       >
-                        <div className="text-[#FA5A16] shrink-0 mt-0.5">
+                        <div className="text-[#EAB308] shrink-0 mt-0.5">
                           <IconComp className="w-4 h-4" />
                         </div>
                         <div>
-                          <div className="text-xs font-bold text-white group-hover:text-[#FA5A16] transition-colors">{item.name}</div>
+                          <div className="text-xs font-bold text-white group-hover:text-[#EAB308] transition-colors">{item.name}</div>
                           <div className="text-[11px] text-slate-300 flex items-center gap-1.5 mt-0.5">
                             <span>{item.subheading}</span>
-                            <ArrowRight className="w-3 h-3 text-[#FA5A16]" />
+                            <ArrowRight className="w-3 h-3 text-[#EAB308]" />
                           </div>
                         </div>
                       </button>
@@ -924,14 +953,14 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                         }}
                         className="text-left p-2.5 rounded-lg hover:bg-white/10 flex items-start gap-3 cursor-pointer group"
                       >
-                        <div className="text-[#FA5A16] shrink-0 mt-0.5">
+                        <div className="text-[#EAB308] shrink-0 mt-0.5">
                           <IconComp className="w-4 h-4" />
                         </div>
                         <div>
-                          <div className="text-xs font-bold text-white group-hover:text-[#FA5A16] transition-colors">{item.name}</div>
+                          <div className="text-xs font-bold text-white group-hover:text-[#EAB308] transition-colors">{item.name}</div>
                           <div className="text-[11px] text-slate-300 flex items-center gap-1.5 mt-0.5">
                             <span>{item.subheading}</span>
-                            <ArrowRight className="w-3 h-3 text-[#FA5A16]" />
+                            <ArrowRight className="w-3 h-3 text-[#EAB308]" />
                           </div>
                         </div>
                       </button>
@@ -947,7 +976,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                   setMobileMenuOpen(false);
                   onOpenModal();
                 }}
-                className="w-full bg-[#FA5A16] hover:bg-[#EA4B07] text-white text-xs uppercase font-bold tracking-wider py-3 rounded-xl shadow-md shadow-orange-500/25 text-center flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                className="w-full bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs uppercase font-bold tracking-wider py-3 rounded-xl shadow-md shadow-yellow-500/25 text-center flex items-center justify-center gap-2 transition-colors cursor-pointer"
               >
                 <PhoneCall size={14} />
                 TALK TO OUR TEAM

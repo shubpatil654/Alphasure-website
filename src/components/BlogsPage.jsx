@@ -77,7 +77,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
       case 'Compliance':
         return 'bg-purple-50 text-purple-700 border-purple-200/80';
       default:
-        return 'bg-orange-50 text-[#FA5A16] border-orange-200/80';
+        return 'bg-yellow-50 text-[#EAB308] border-yellow-200/80';
     }
   };
 
@@ -93,7 +93,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
           <ul key={`ul-${key}`} className="my-4 space-y-2.5 pl-1 sm:pl-2">
             {currentBulletList.map((item, idx) => (
               <li key={idx} className="flex items-start gap-3 text-slate-700 text-base sm:text-lg leading-relaxed">
-                <span className="w-2 h-2 rounded-full bg-[#FA5A16] shrink-0 mt-2.5" />
+                <span className="w-2 h-2 rounded-full bg-[#EAB308] shrink-0 mt-2.5" />
                 <span>{item.replace(/^[•\-\*]\s*/, '')}</span>
               </li>
             ))}
@@ -131,9 +131,9 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
         renderedElements.push(
           <div 
             key={index} 
-            className="my-5 p-4 sm:p-5 rounded-2xl bg-[#FFF8F4] border-l-4 border-[#FA5A16] shadow-xs flex items-start gap-3.5"
+            className="my-5 p-4 sm:p-5 rounded-2xl bg-[#FFF8F4] border-l-4 border-[#EAB308] shadow-xs flex items-start gap-3.5"
           >
-            <div className="p-2 rounded-xl bg-orange-100 text-[#FA5A16] shrink-0 mt-0.5">
+            <div className="p-2 rounded-xl bg-yellow-100 text-[#EAB308] shrink-0 mt-0.5">
               <Lightbulb className="w-5 h-5" />
             </div>
             <div>
@@ -149,7 +149,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
         renderedElements.push(
           <div key={index} className="mt-8 mb-4">
             <h3 className="text-xl sm:text-2xl font-bold text-[#0B192C] flex items-center gap-2">
-              <span className="w-1.5 h-6 rounded-full bg-[#FA5A16]" />
+              <span className="w-1.5 h-6 rounded-full bg-[#EAB308]" />
               {trimmed}
             </h3>
           </div>
@@ -176,7 +176,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
             key={index} 
             className="text-lg sm:text-xl lg:text-2xl font-bold text-[#0B192C] mt-8 mb-3 pt-2 tracking-tight flex items-center gap-2.5"
           >
-            <span className="w-2 h-2 rounded-full bg-[#FA5A16] shrink-0" />
+            <span className="w-2 h-2 rounded-full bg-[#EAB308] shrink-0" />
             <span>{trimmed}</span>
           </h3>
         );
@@ -206,7 +206,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
           <div className="mb-8 flex items-center justify-between gap-4 border-b border-slate-200/80 pb-4">
             <button
               onClick={handleCloseArticle}
-              className="inline-flex items-center gap-2 text-sm font-bold text-slate-600 hover:text-[#FA5A16] transition-colors cursor-pointer group"
+              className="inline-flex items-center gap-2 text-sm font-bold text-slate-600 hover:text-[#EAB308] transition-colors cursor-pointer group"
             >
               <ArrowLeft className="w-4 h-4 transform group-hover:-translate-x-1 transition-transform" />
               <span>Back to all articles</span>
@@ -229,7 +229,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
             {/* Header Meta */}
             <div className="flex flex-wrap items-center gap-3 text-xs sm:text-sm text-slate-500 mb-4">
               <span className="inline-flex items-center gap-1.5 font-semibold text-[#0B192C]">
-                <User className="w-4 h-4 text-[#FA5A16]" />
+                <User className="w-4 h-4 text-[#EAB308]" />
                 Alphasure Editorial Team
               </span>
               <span>•</span>
@@ -268,7 +268,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
 
               <button
                 onClick={onOpenModal}
-                className="shrink-0 bg-[#FA5A16] hover:bg-[#E04808] text-white text-xs sm:text-sm font-extrabold tracking-wider uppercase px-6 py-3.5 rounded-xl shadow-lg hover:shadow-orange-500/25 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
+                className="shrink-0 bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs sm:text-sm font-extrabold tracking-wider uppercase px-6 py-3.5 rounded-xl shadow-lg hover:shadow-yellow-500/25 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
               >
                 Book a Free Consultation
               </button>
@@ -278,7 +278,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
             <div className="mt-8 pt-6 border-t border-slate-100 flex justify-between items-center">
               <button
                 onClick={handleCloseArticle}
-                className="inline-flex items-center gap-2 text-sm font-bold text-[#FA5A16] hover:underline cursor-pointer"
+                className="inline-flex items-center gap-2 text-sm font-bold text-[#EAB308] hover:underline cursor-pointer"
               >
                 <ArrowLeft className="w-4 h-4" />
                 <span>Return to all articles</span>
@@ -300,13 +300,13 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
                   <div
                     key={item.id}
                     onClick={() => handleOpenArticle(item.id)}
-                    className="p-6 rounded-2xl bg-white border border-slate-200/80 hover:border-[#FA5A16]/50 shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer group flex flex-col justify-between"
+                    className="p-6 rounded-2xl bg-white border border-slate-200/80 hover:border-[#EAB308]/50 shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer group flex flex-col justify-between"
                   >
                     <div>
                       <span className={`text-[11px] font-bold px-2.5 py-0.5 rounded-full border ${getCategoryColor(item.category)}`}>
                         {item.category}
                       </span>
-                      <h4 className="text-base font-bold text-[#0B192C] group-hover:text-[#FA5A16] transition-colors mt-3 line-clamp-2 leading-snug">
+                      <h4 className="text-base font-bold text-[#0B192C] group-hover:text-[#EAB308] transition-colors mt-3 line-clamp-2 leading-snug">
                         {item.title}
                       </h4>
                       <p className="text-xs text-slate-500 line-clamp-2 mt-2 leading-relaxed">
@@ -315,7 +315,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
                     </div>
                     <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-600">
                       <span>{item.readTime}</span>
-                      <span className="text-[#FA5A16] inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                      <span className="text-[#EAB308] inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
                         Read Now <ArrowRight className="w-3.5 h-3.5" />
                       </span>
                     </div>
@@ -345,7 +345,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
                         onClick={() => setSelectedCategory(cat)}
                         className={`px-4 sm:px-5 py-2 sm:py-2.5 rounded-xl text-xs sm:text-sm font-bold tracking-wide whitespace-nowrap transition-all duration-200 cursor-pointer flex items-center gap-2 ${
                           isActive
-                            ? 'bg-[#FA5A16] text-white shadow-lg shadow-orange-500/25 scale-[1.02]'
+                            ? 'bg-[#EAB308] text-[#0B192C] shadow-lg shadow-yellow-500/25 scale-[1.02]'
                             : 'bg-white/10 text-white/80 hover:bg-white/20 hover:text-white border border-white/10'
                         }`}
                       >
@@ -368,7 +368,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
                     value={searchQuery}
                     onChange={(e) => setSearchQuery(e.target.value)}
                     placeholder="Search articles & topics..."
-                    className="w-full pl-10 pr-8 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#FA5A16] focus:border-transparent transition-all"
+                    className="w-full pl-10 pr-8 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#EAB308] focus:border-transparent transition-all"
                   />
                   {searchQuery && (
                     <button
@@ -419,7 +419,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
                   </p>
                   <button
                     onClick={() => setSelectedCategory('All')}
-                    className="px-6 py-2.5 rounded-xl bg-[#0B192C] hover:bg-[#FA5A16] text-white text-xs sm:text-sm font-bold transition-colors cursor-pointer"
+                    className="px-6 py-2.5 rounded-xl bg-[#0B192C] hover:bg-[#EAB308] hover:text-[#0B192C] text-white text-xs sm:text-sm font-bold transition-colors cursor-pointer"
                   >
                     View All Articles
                   </button>
@@ -427,7 +427,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
               ) : filteredBlogs.length === 0 ? (
                 /* Search Empty State */
                 <div className="text-center py-16 px-4 bg-white rounded-3xl border border-slate-200/80 max-w-lg mx-auto">
-                  <div className="w-14 h-14 mx-auto rounded-full bg-orange-50 flex items-center justify-center text-[#FA5A16] mb-4">
+                  <div className="w-14 h-14 mx-auto rounded-full bg-yellow-50 flex items-center justify-center text-[#EAB308] mb-4">
                     <Search className="w-7 h-7" />
                   </div>
                   <h3 className="text-lg font-bold text-[#0B192C]">No articles found</h3>
@@ -439,7 +439,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
                       setSearchQuery('');
                       setSelectedCategory('All');
                     }}
-                    className="px-5 py-2.5 rounded-xl bg-[#0B192C] text-white text-xs font-bold hover:bg-[#FA5A16] transition-colors cursor-pointer"
+                    className="px-5 py-2.5 rounded-xl bg-[#0B192C] text-white text-xs font-bold hover:bg-[#EAB308] hover:text-[#0B192C] transition-colors cursor-pointer"
                   >
                     Reset Filters
                   </button>
@@ -451,7 +451,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
                     <div
                       key={blog.id}
                       onClick={() => handleOpenArticle(blog.id)}
-                      className="group bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 hover:border-[#FA5A16]/50 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between cursor-pointer relative overflow-hidden"
+                      className="group bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 hover:border-[#EAB308]/50 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between cursor-pointer relative overflow-hidden"
                     >
                       {/* Top Category Badge and Reading Time */}
                       <div>
@@ -466,7 +466,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
                         </div>
 
                         {/* Title */}
-                        <h3 className="text-lg sm:text-xl font-bold text-[#0B192C] group-hover:text-[#FA5A16] transition-colors duration-200 leading-snug line-clamp-2">
+                        <h3 className="text-lg sm:text-xl font-bold text-[#0B192C] group-hover:text-[#EAB308] transition-colors duration-200 leading-snug line-clamp-2">
                           {blog.title}
                         </h3>
 
@@ -481,7 +481,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
                         <span className="text-slate-400 font-medium">
                           Alphasure Advisory
                         </span>
-                        <span className="inline-flex items-center gap-1.5 text-[#FA5A16] font-bold group-hover:translate-x-1 transition-transform duration-200">
+                        <span className="inline-flex items-center gap-1.5 text-[#EAB308] font-bold group-hover:translate-x-1 transition-transform duration-200">
                           <span>Read Article</span>
                           <ArrowRight className="w-3.5 h-3.5" />
                         </span>
@@ -514,7 +514,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
                 <div className="z-10 shrink-0">
                   <button
                     onClick={onOpenModal}
-                    className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-8 py-3.5 rounded-xl bg-[#FA5A16] hover:bg-[#E04808] text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-orange-500/25 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
+                    className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-8 py-3.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/25 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
                   >
                     Schedule Free Consultation
                   </button>

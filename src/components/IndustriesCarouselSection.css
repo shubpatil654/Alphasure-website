@@ -67,7 +67,7 @@
 /* Center Active Card */
 .industries-card-active {
   box-shadow: 0 20px 48px -10px rgba(11, 25, 44, 0.32),
-              0 10px 24px -8px rgba(250, 90, 22, 0.18);
+              0 10px 24px -8px rgba(234, 179, 8, 0.18);
   cursor: default;
 }
 

@@ -54,7 +54,7 @@ export default function DataSecuritySection() {
               <span className="text-black font-bold">Your Data.</span>
               <br />
               <span className="text-[#0B192C]">Our </span>
-              <span className="relative inline-block text-[#FA5A16]">
+              <span className="relative inline-block text-[#EAB308]">
                 Responsibility.
               </span>
             </h2>

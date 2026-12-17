@@ -27,9 +27,9 @@ export default function GstTdsProcessSection({ onOpenModal }) {
       stepNumber: '03',
       title: 'Your filings always match the books',
       icon: Scale,
-      lampColor: '#FFA726', // Warm Golden Amber / Orange
-      lampGlowColor: '#FFB74D',
-      glowCone: 'rgba(255, 167, 38, 0.45)',
+      lampColor: '#FACC15', // Warm Golden Amber / Orange
+      lampGlowColor: '#FDE047',
+      glowCone: 'rgba(250, 204, 21, 0.45)',
       cordHeight: 'h-22 sm:h-24 md:h-26',
     },
     {

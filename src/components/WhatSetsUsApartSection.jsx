@@ -50,7 +50,7 @@ export default function WhatSetsUsApartSection() {
             What Sets{' '}
             <span className="whitespace-nowrap">
               <span className="text-[#1B2A4A]">Us</span>{' '}
-              <span className="relative inline-block text-[#FA5A16]">
+              <span className="relative inline-block text-[#EAB308]">
                 Apart
               </span>
             </span>
@@ -72,7 +72,7 @@ export default function WhatSetsUsApartSection() {
                     : 'opacity-0 -translate-x-6'
                 }`}
               >
-                <span className="font-sans font-bold text-lg sm:text-xl lg:text-[21px] xl:text-[24px] text-[#0B192C] hover:text-[#FA5A16] leading-snug tracking-tight transition-colors duration-300">
+                <span className="font-sans font-bold text-lg sm:text-xl lg:text-[21px] xl:text-[24px] text-[#0B192C] hover:text-[#EAB308] leading-snug tracking-tight transition-colors duration-300">
                   {text.includes('\n') ? (
                     text.split('\n').map((line, i) => (
                       <React.Fragment key={i}>
@@ -118,7 +118,7 @@ export default function WhatSetsUsApartSection() {
                     : 'opacity-0 translate-x-6'
                 }`}
               >
-                <span className="font-sans font-bold text-lg sm:text-xl lg:text-[21px] xl:text-[24px] text-[#0B192C] hover:text-[#FA5A16] leading-snug tracking-tight transition-colors duration-300">
+                <span className="font-sans font-bold text-lg sm:text-xl lg:text-[21px] xl:text-[24px] text-[#0B192C] hover:text-[#EAB308] leading-snug tracking-tight transition-colors duration-300">
                   {text.includes('\n') ? (
                     text.split('\n').map((line, i) => (
                       <React.Fragment key={i}>

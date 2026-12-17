@@ -52,10 +52,10 @@
 
 .partner-value-card:hover {
   transform: translateY(-6px);
-  border-color: #FA5A16;
+  border-color: #EAB308;
   box-shadow: 
-    0 4px 0 #FFF7ED inset,
-    0 16px 32px rgba(250, 90, 22, 0.15),
+    0 4px 0 #FEFCE8 inset,
+    0 16px 32px rgba(234, 179, 8, 0.15),
     0 4px 8px rgba(0, 0, 0, 0.04);
 }
 

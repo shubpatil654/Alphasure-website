@@ -145,7 +145,7 @@ export default function ServicesSection({ onOpenModal, onNavigate }) {
           {/* ================= SECTION HEADING ================= */}
           <div className="mb-8 sm:mb-10 lg:mb-10">
             <h2 className="alpha-h2 font-extrabold text-[#0B192C] tracking-tight">
-              Our <span className="text-[#FA5A16]">Services</span>
+              Our <span className="text-[#EAB308]">Services</span>
             </h2>
           </div>
 
@@ -176,7 +176,7 @@ export default function ServicesSection({ onOpenModal, onNavigate }) {
                     >
                       {isActive && (
                         <span
-                          className="block w-full bg-[#FA5A16] rounded-full transition-all duration-150"
+                          className="block w-full bg-[#EAB308] rounded-full transition-all duration-150"
                           style={{
                             height: `${Math.max(22, Math.round(segmentProgress * 100))}%`
                           }}
@@ -249,7 +249,7 @@ export default function ServicesSection({ onOpenModal, onNavigate }) {
                         {service.subservices.map((sub, subIdx) => (
                           <li key={subIdx} className="flex items-start gap-3.5 sm:gap-4">
                             <span
-                              className="w-2.5 h-2.5 rounded-full bg-[#FA5A16] mt-2.5 sm:mt-3 shrink-0"
+                              className="w-2.5 h-2.5 rounded-full bg-[#EAB308] mt-2.5 sm:mt-3 shrink-0"
                               aria-hidden="true"
                             />
                             <button
@@ -257,7 +257,7 @@ export default function ServicesSection({ onOpenModal, onNavigate }) {
                               tabIndex={isActive ? 0 : -1}
                               onClick={() => handleNavigateTarget(sub.id)}
                               style={{ minHeight: 'unset' }}
-                              className="text-left text-xl sm:text-2xl lg:text-[25px] font-bold text-white hover:text-[#FA5A16] drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)] tracking-tight leading-snug transition-colors duration-200 cursor-pointer"
+                              className="text-left text-xl sm:text-2xl lg:text-[25px] font-bold text-white hover:text-[#EAB308] drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)] tracking-tight leading-snug transition-colors duration-200 cursor-pointer"
                             >
                               {sub.name}
                             </button>

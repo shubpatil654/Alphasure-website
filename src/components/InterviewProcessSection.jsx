@@ -45,10 +45,10 @@ export default function InterviewProcessSection() {
         <div className="interview-process-header">
           <h2 className="interview-process-main-title">
             <span className="title-dark">Our </span>
-            <span className="relative inline-block text-[#FA5A16]">
+            <span className="relative inline-block text-[#EAB308]">
               Interview
             </span>
-            <span className="text-[#FA5A16]"> Process</span>
+            <span className="text-[#EAB308]"> Process</span>
           </h2>
         </div>
 

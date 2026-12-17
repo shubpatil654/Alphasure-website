@@ -8,8 +8,8 @@ export default {
     extend: {
       colors: {
         brand: {
-          orange: '#FA5A16',
-          'orange-hover': '#EA4B07',
+          orange: '#EAB308',
+          'orange-hover': '#CA8A04',
           blue: '#1E3A8A',
         }
       },
@@ -40,7 +40,7 @@ export default {
       boxShadow: {
         'glass': '0 8px 32px 0 rgba(0, 0, 0, 0.25)',
         'glass-glow': '0 0 25px rgba(255, 255, 255, 0.15)',
-        'btn-orange': '0 10px 25px -5px rgba(250, 90, 22, 0.45), 0 8px 10px -6px rgba(250, 90, 22, 0.3)',
+        'btn-orange': '0 10px 25px -5px rgba(234, 179, 8, 0.45), 0 8px 10px -6px rgba(234, 179, 8, 0.3)',
       }
     },
   },

@@ -11,7 +11,7 @@ export default function LimitedLiabilityPartnershipPage({ onOpenModal }) {
     {
       id: 1,
       title: 'Legal Protection',
-      stickyBg: 'bg-[#FFE2D1]', // Soft warm peach/orange
+      stickyBg: 'bg-[#FEF08A]', // Soft warm peach/orange
       textColor: 'text-[#2D1808]',
       description: 'Establishes a distinct legal personality, insulating personal assets from liabilities.',
       rotationClass: '-rotate-3 hover:rotate-0',
@@ -37,24 +37,24 @@ export default function LimitedLiabilityPartnershipPage({ onOpenModal }) {
   return (
     <div className="w-full min-h-screen">
       {/* ================= HERO SECTION (Exact Reference Match) ================= */}
-      <section className="relative w-full min-h-[85vh] lg:min-h-screen flex items-center pt-24 pb-12 sm:pt-28 sm:pb-16 overflow-hidden select-none">
+      <section className="relative w-full min-h-screen min-h-[100dvh] bg-[#0B192C] flex items-center pt-[calc(var(--header-height,124px)+1.5rem)] pb-10 sm:pb-14 overflow-hidden select-none">
         
         {/* Background Video / Media (Two fighter jets soaring together at sunset) */}
-        <div className="absolute inset-0 z-0 overflow-hidden">
+        <div className="absolute inset-x-0 bottom-0 top-[var(--header-height,124px)] z-0 overflow-hidden pointer-events-none">
           <video
             autoPlay
             loop
             muted
             playsInline
             poster="/images/llp-jets-poster.jpg"
-            className="w-full h-full object-cover object-center filter brightness-[1.12] contrast-[1.05]"
+            className="w-full h-full object-cover object-top filter brightness-[1.12] contrast-[1.05]"
           >
             <source src="/videos/llp-jets-hero.mp4" type="video/mp4" />
             {/* Fallback image */}
             <img
               src="/images/llp-jets-poster.jpg"
               alt="Two fighter jets soaring together at sunset - Fly Together. We'll Take Care of What's Below"
-              className="w-full h-full object-cover object-center filter brightness-[1.12] contrast-[1.05]"
+              className="w-full h-full object-cover object-top filter brightness-[1.12] contrast-[1.05]"
             />
           </video>
 
@@ -94,7 +94,7 @@ export default function LimitedLiabilityPartnershipPage({ onOpenModal }) {
               <div className="pt-2">
                 <button
                   onClick={onOpenModal}
-                  className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-8 py-3.5 sm:px-9 rounded-xl bg-gradient-to-r from-[#FF8A00] via-[#FF7A00] to-[#E66B00] hover:from-[#FF9500] hover:to-[#FF6B00] text-white tracking-wide shadow-xl hover:shadow-[#FF8A00]/40 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-2"
+                  className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-8 py-3.5 sm:px-9 rounded-xl bg-gradient-to-r from-[#FACC15] via-[#EAB308] to-[#CA8A04] hover:from-[#FDE047] hover:to-[#EAB308] text-[#0B192C] tracking-wide shadow-xl hover:shadow-[#FACC15]/40 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-2"
                 >
                   <span>See Pricing</span>
                 </button>
@@ -137,7 +137,7 @@ export default function LimitedLiabilityPartnershipPage({ onOpenModal }) {
         onOpenModal={onOpenModal} 
         titlePrefix="Benefits of"
         titleHighlight={["Limited Liability", "Partnership."]}
-        highlightColor="text-[#FA5A16]"
+        highlightColor="text-[#EAB308]"
         benefits={llpBenefits}
         sectionId="benefits-llp"
       />

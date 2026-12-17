@@ -116,7 +116,7 @@ export default function ReviewsSection() {
           {/* Section Heading matching global typography and styling */}
           <h2 className="text-center font-sans font-extrabold text-[#1B2A4A] alpha-h2 tracking-tight">
             Don’t just take{' '}
-            <span className="relative inline-block font-bold text-[#FA5A16]">
+            <span className="relative inline-block font-bold text-[#EAB308]">
               our
               {/* Signature Animated Curved Underline SVG */}
             </span>{' '}

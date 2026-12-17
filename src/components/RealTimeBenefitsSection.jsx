@@ -54,7 +54,7 @@ export default function RealTimeBenefitsSection({ onOpenModal }) {
         <div className="text-center max-w-5xl mx-auto mb-10 sm:mb-12 lg:mb-14 px-2">
           <h2 className="alpha-h2 font-black text-slate-900 tracking-tight mb-4">
             Benefits of{' '}
-            <span className="relative inline-block text-[#FA5A16]">
+            <span className="relative inline-block text-[#EAB308]">
               Real-Time Accounting
             </span>
           </h2>
@@ -106,7 +106,7 @@ export default function RealTimeBenefitsSection({ onOpenModal }) {
                 {/* Content Container */}
                 <div className="relative z-10 flex flex-col items-center justify-center w-full px-2">
                   {/* Quadrant Title - Single Line Display */}
-                  <h3 className="text-lg sm:text-xl md:text-2xl lg:text-[24px] xl:text-[26px] 2xl:text-[28px] font-black text-slate-950 tracking-tight leading-none whitespace-normal sm:whitespace-nowrap group-hover:text-[#FA5A16] group-hover:scale-[1.02] transition-all duration-200 drop-shadow-[0_1px_1px_rgba(255,255,255,0.8)]">
+                  <h3 className="text-lg sm:text-xl md:text-2xl lg:text-[24px] xl:text-[26px] 2xl:text-[28px] font-black text-slate-950 tracking-tight leading-none whitespace-normal sm:whitespace-nowrap group-hover:text-[#EAB308] group-hover:scale-[1.02] transition-all duration-200 drop-shadow-[0_1px_1px_rgba(255,255,255,0.8)]">
                     {item.title}
                   </h3>
                 </div>

@@ -26,7 +26,7 @@ export default function EverythingElsePage({ onOpenModal }) {
         {/* ================= BOTTOM HIGHLIGHT PHRASE ================= */}
         <div className="relative z-10 w-full px-4 sm:px-6 lg:px-8 text-center pt-8 pb-2">
           <p className="text-white text-base sm:text-lg md:text-xl lg:text-[23px] font-bold tracking-tight drop-shadow-[0_3px_10px_rgba(0,0,0,0.9)] max-w-5xl mx-auto">
-            You focus on <span className="text-[#FA5A16] font-extrabold uppercase">GROWING</span> the business. We help bring the right people around it.
+            You focus on <span className="text-[#EAB308] font-extrabold uppercase">GROWING</span> the business. We help bring the right people around it.
           </p>
         </div>
 

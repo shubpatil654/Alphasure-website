@@ -386,15 +386,15 @@ export default function AdminPage({ onNavigate }) {
       <div className="min-h-screen w-full bg-[#0e1726] text-white flex items-center justify-center p-4 relative overflow-hidden select-none">
         
         {/* Ambient Glows */}
-        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-gradient-to-b from-[#FA5A16]/20 via-blue-500/10 to-transparent blur-3xl pointer-events-none" />
+        <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-gradient-to-b from-[#EAB308]/20 via-blue-500/10 to-transparent blur-3xl pointer-events-none" />
 
         <div className="w-full max-w-md bg-white/5 backdrop-blur-xl border border-white/10 rounded-3xl p-8 sm:p-10 shadow-2xl relative z-10">
           
           <div className="text-center mb-8">
-            <div className="w-16 h-16 rounded-2xl bg-gradient-to-tr from-[#FA5A16] to-[#FF8A00] flex items-center justify-center text-white mx-auto mb-4 shadow-lg shadow-orange-500/25">
+            <div className="w-16 h-16 rounded-2xl bg-gradient-to-tr from-[#EAB308] to-[#FACC15] flex items-center justify-center text-[#0B192C] mx-auto mb-4 shadow-lg shadow-yellow-500/25">
               <Lock className="w-8 h-8" />
             </div>
-            <span className="text-xs font-extrabold uppercase tracking-widest text-[#FA5A16]">
+            <span className="text-xs font-extrabold uppercase tracking-widest text-[#EAB308]">
               Alphasure Portal
             </span>
             <h1 className="text-2xl sm:text-3xl font-extrabold text-white mt-1">
@@ -423,7 +423,7 @@ export default function AdminPage({ onNavigate }) {
                 value={loginEmail}
                 onChange={(e) => setLoginEmail(e.target.value)}
                 placeholder="admin@alphasure.in"
-                className="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-[#FA5A16] transition-all"
+                className="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-[#EAB308] transition-all"
               />
             </div>
 
@@ -437,7 +437,7 @@ export default function AdminPage({ onNavigate }) {
                 value={loginPassword}
                 onChange={(e) => setLoginPassword(e.target.value)}
                 placeholder="••••••••••••"
-                className="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-[#FA5A16] transition-all"
+                className="w-full px-4 py-3 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-[#EAB308] transition-all"
               />
             </div>
 
@@ -445,7 +445,7 @@ export default function AdminPage({ onNavigate }) {
               <button
                 type="submit"
                 disabled={isLoggingIn}
-                className="w-full py-3.5 rounded-xl bg-[#FA5A16] hover:bg-[#E04808] text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-orange-500/30 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
+                className="w-full py-3.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/30 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
               >
                 {isLoggingIn ? (
                   <>
@@ -465,7 +465,7 @@ export default function AdminPage({ onNavigate }) {
           {/* Demo helper tip */}
           <div className="mt-6 pt-6 border-t border-white/10 text-center">
             <p className="text-xs text-slate-400">
-              Master credentials: <span className="text-white font-bold">admin@alphasure.in</span> / <span className="text-[#FA5A16] font-bold">alphasure2026</span>
+              Master credentials: <span className="text-white font-bold">admin@alphasure.in</span> / <span className="text-[#EAB308] font-bold">alphasure2026</span>
             </p>
             <button
               onClick={() => onNavigate && onNavigate('home')}
@@ -508,7 +508,7 @@ export default function AdminPage({ onNavigate }) {
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
           
           <div className="flex items-center gap-4">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#FA5A16] to-[#FF8A00] flex items-center justify-center text-white font-bold shadow-md">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#EAB308] to-[#FACC15] flex items-center justify-center text-[#0B192C] font-bold shadow-md">
               A
             </div>
             <div>
@@ -516,7 +516,7 @@ export default function AdminPage({ onNavigate }) {
                 <span className="text-base sm:text-lg font-extrabold tracking-tight">
                   Alphasure Admin
                 </span>
-                <span className="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full bg-orange-500/20 text-[#FA5A16] border border-orange-500/30">
+                <span className="text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full bg-yellow-500/20 text-[#EAB308] border border-yellow-500/30">
                   Console
                 </span>
               </div>
@@ -532,7 +532,7 @@ export default function AdminPage({ onNavigate }) {
               onClick={() => onNavigate && onNavigate('home')}
               className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold text-white transition-colors cursor-pointer"
             >
-              <Globe className="w-3.5 h-3.5 text-[#FA5A16]" />
+              <Globe className="w-3.5 h-3.5 text-[#EAB308]" />
               <span>View Website</span>
             </button>
 
@@ -553,7 +553,7 @@ export default function AdminPage({ onNavigate }) {
             onClick={() => setActiveTab('dashboard')}
             className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold tracking-wide transition-all cursor-pointer flex items-center gap-2 ${
               activeTab === 'dashboard'
-                ? 'bg-[#FA5A16] text-white shadow-md'
+                ? 'bg-[#EAB308] text-[#0B192C] shadow-md'
                 : 'text-slate-300 hover:bg-white/10'
             }`}
           >
@@ -565,7 +565,7 @@ export default function AdminPage({ onNavigate }) {
             onClick={() => setActiveTab('blogs')}
             className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold tracking-wide transition-all cursor-pointer flex items-center gap-2 ${
               activeTab === 'blogs'
-                ? 'bg-[#FA5A16] text-white shadow-md'
+                ? 'bg-[#EAB308] text-[#0B192C] shadow-md'
                 : 'text-slate-300 hover:bg-white/10'
             }`}
           >
@@ -580,7 +580,7 @@ export default function AdminPage({ onNavigate }) {
             onClick={() => setActiveTab('jobs')}
             className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold tracking-wide transition-all cursor-pointer flex items-center gap-2 ${
               activeTab === 'jobs'
-                ? 'bg-[#FA5A16] text-white shadow-md'
+                ? 'bg-[#EAB308] text-[#0B192C] shadow-md'
                 : 'text-slate-300 hover:bg-white/10'
             }`}
           >
@@ -595,7 +595,7 @@ export default function AdminPage({ onNavigate }) {
             onClick={() => setActiveTab('applications')}
             className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold tracking-wide transition-all cursor-pointer flex items-center gap-2 ${
               activeTab === 'applications'
-                ? 'bg-[#FA5A16] text-white shadow-md'
+                ? 'bg-[#EAB308] text-[#0B192C] shadow-md'
                 : 'text-slate-300 hover:bg-white/10'
             }`}
           >
@@ -610,7 +610,7 @@ export default function AdminPage({ onNavigate }) {
             onClick={() => setActiveTab('database')}
             className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold tracking-wide transition-all cursor-pointer flex items-center gap-2 ${
               activeTab === 'database'
-                ? 'bg-[#FA5A16] text-white shadow-md'
+                ? 'bg-[#EAB308] text-[#0B192C] shadow-md'
                 : 'text-slate-300 hover:bg-white/10'
             }`}
           >
@@ -624,7 +624,7 @@ export default function AdminPage({ onNavigate }) {
               setCandidateForCvUpload(null);
               setIsUploadCvOpen(true);
             }}
-            className="ml-auto px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold tracking-wide transition-all cursor-pointer flex items-center gap-2 bg-gradient-to-r from-[#FA5A16] to-[#FF7A3D] hover:from-[#E04808] hover:to-[#FA5A16] text-white shadow-md hover:shadow-orange-500/25 shrink-0"
+            className="ml-auto px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold tracking-wide transition-all cursor-pointer flex items-center gap-2 bg-gradient-to-r from-[#EAB308] to-[#FACC15] hover:from-[#CA8A04] hover:to-[#EAB308] text-[#0B192C] shadow-md hover:shadow-yellow-500/25 shrink-0"
           >
             <FileUp className="w-4 h-4" />
             <span>Upload CV</span>
@@ -664,7 +664,7 @@ export default function AdminPage({ onNavigate }) {
                   <select
                     value={blogCategoryFilter}
                     onChange={(e) => setBlogCategoryFilter(e.target.value)}
-                    className="px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm font-bold text-[#0B192C] bg-white focus:outline-none focus:ring-2 focus:ring-[#FA5A16]"
+                    className="px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm font-bold text-[#0B192C] bg-white focus:outline-none focus:ring-2 focus:ring-[#EAB308]"
                   >
                     <option value="All">All Categories ({blogs.length})</option>
                     <option value="Incorporation">Incorporation</option>
@@ -680,7 +680,7 @@ export default function AdminPage({ onNavigate }) {
                       value={blogSearch}
                       onChange={(e) => setBlogSearch(e.target.value)}
                       placeholder="Search blogs..."
-                      className="w-full pl-10 pr-4 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#FA5A16]"
+                      className="w-full pl-10 pr-4 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#EAB308]"
                     />
                   </div>
 
@@ -696,7 +696,7 @@ export default function AdminPage({ onNavigate }) {
 
                 <button
                   onClick={() => setIsAddBlogOpen(true)}
-                  className="px-5 py-2.5 rounded-xl bg-[#FA5A16] hover:bg-[#E04808] text-white text-xs sm:text-sm font-extrabold uppercase tracking-wider shadow-md hover:shadow-orange-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer"
+                  className="px-5 py-2.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs sm:text-sm font-extrabold uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <Plus className="w-4 h-4" />
                   <span>Add New Blog</span>
@@ -726,7 +726,7 @@ export default function AdminPage({ onNavigate }) {
                       <div key={b.id} className="p-5 sm:p-6 hover:bg-slate-50/70 transition-colors flex flex-col md:flex-row md:items-center justify-between gap-4">
                         <div className="space-y-1.5 max-w-2xl">
                           <div className="flex items-center gap-2 flex-wrap">
-                            <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-orange-50 text-[#FA5A16] border border-orange-200">
+                            <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-yellow-50 text-[#EAB308] border border-yellow-200">
                               {b.category}
                             </span>
                             <span className="text-xs text-slate-400">
@@ -781,7 +781,7 @@ export default function AdminPage({ onNavigate }) {
                   <select
                     value={jobDeptFilter}
                     onChange={(e) => setJobDeptFilter(e.target.value)}
-                    className="px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm font-bold text-[#0B192C] bg-white focus:outline-none focus:ring-2 focus:ring-[#FA5A16]"
+                    className="px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs sm:text-sm font-bold text-[#0B192C] bg-white focus:outline-none focus:ring-2 focus:ring-[#EAB308]"
                   >
                     {departmentsList.map(dept => (
                       <option key={dept} value={dept}>{dept}</option>
@@ -796,7 +796,7 @@ export default function AdminPage({ onNavigate }) {
                       value={jobSearch}
                       onChange={(e) => setJobSearch(e.target.value)}
                       placeholder="Search job titles..."
-                      className="w-full pl-10 pr-4 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#FA5A16]"
+                      className="w-full pl-10 pr-4 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#EAB308]"
                     />
                   </div>
 
@@ -812,7 +812,7 @@ export default function AdminPage({ onNavigate }) {
 
                 <button
                   onClick={() => setIsAddJobOpen(true)}
-                  className="px-5 py-2.5 rounded-xl bg-[#FA5A16] hover:bg-[#E04808] text-white text-xs sm:text-sm font-extrabold uppercase tracking-wider shadow-md hover:shadow-orange-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer"
+                  className="px-5 py-2.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs sm:text-sm font-extrabold uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <Plus className="w-4 h-4" />
                   <span>Post Job Opening</span>
@@ -842,7 +842,7 @@ export default function AdminPage({ onNavigate }) {
                       <div key={j.id} className="p-5 sm:p-6 hover:bg-slate-50/70 transition-colors flex flex-col md:flex-row md:items-center justify-between gap-4">
                         <div className="space-y-1.5 max-w-2xl">
                           <div className="flex items-center gap-2 flex-wrap">
-                            <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-orange-50 text-[#FA5A16] border border-orange-200">
+                            <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-yellow-50 text-[#EAB308] border border-yellow-200">
                               {j.department}
                             </span>
                             <span className="text-xs text-slate-500 font-medium">
@@ -929,7 +929,7 @@ export default function AdminPage({ onNavigate }) {
                       placeholder="Search candidates, roles, cities..."
                       value={appSearch}
                       onChange={(e) => setAppSearch(e.target.value)}
-                      className="w-full pl-9 pr-4 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm focus:ring-2 focus:ring-[#FA5A16] focus:border-transparent outline-none"
+                      className="w-full pl-9 pr-4 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm focus:ring-2 focus:ring-[#EAB308] focus:border-transparent outline-none"
                     />
                   </div>
 
@@ -938,7 +938,7 @@ export default function AdminPage({ onNavigate }) {
                       setCandidateForCvUpload(null);
                       setIsUploadCvOpen(true);
                     }}
-                    className="px-3.5 py-2 rounded-xl bg-gradient-to-r from-[#FA5A16] to-[#FF7A3D] hover:from-[#E04808] hover:to-[#FA5A16] text-white text-xs sm:text-sm font-bold flex items-center gap-1.5 shadow-md hover:shadow-orange-500/25 transition-all cursor-pointer whitespace-nowrap"
+                    className="px-3.5 py-2 rounded-xl bg-gradient-to-r from-[#EAB308] to-[#FACC15] hover:from-[#CA8A04] hover:to-[#EAB308] text-[#0B192C] text-xs sm:text-sm font-bold flex items-center gap-1.5 shadow-md hover:shadow-yellow-500/25 transition-all cursor-pointer whitespace-nowrap"
                   >
                     <FileUp className="w-4 h-4" />
                     <span>Upload CV</span>
@@ -949,7 +949,7 @@ export default function AdminPage({ onNavigate }) {
                     className="p-2.5 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-600 transition-colors cursor-pointer"
                     title="Refresh Applications"
                   >
-                    <RefreshCw className={`w-4 h-4 ${loadingData ? 'animate-spin text-[#FA5A16]' : ''}`} />
+                    <RefreshCw className={`w-4 h-4 ${loadingData ? 'animate-spin text-[#EAB308]' : ''}`} />
                   </button>
                 </div>
               </div>
@@ -957,7 +957,7 @@ export default function AdminPage({ onNavigate }) {
               {/* Applications List */}
               {applications.length === 0 ? (
                 <div className="text-center py-16 bg-white rounded-3xl border border-slate-200 shadow-sm">
-                  <div className="w-16 h-16 rounded-full bg-orange-50 text-[#FA5A16] flex items-center justify-center mx-auto mb-4">
+                  <div className="w-16 h-16 rounded-full bg-yellow-50 text-[#EAB308] flex items-center justify-center mx-auto mb-4">
                     <Users className="w-8 h-8" />
                   </div>
                   <h4 className="text-lg font-bold text-[#0B192C]">No candidate applications yet</h4>
@@ -988,7 +988,7 @@ export default function AdminPage({ onNavigate }) {
                               <h4 className="text-lg font-bold text-[#0B192C]">
                                 {app.first_name} {app.last_name}
                               </h4>
-                              <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-orange-100 text-[#FA5A16]">
+                              <span className="text-xs font-bold px-2.5 py-0.5 rounded-full bg-yellow-100 text-[#EAB308]">
                                 {app.job_title}
                               </span>
                             </div>
@@ -1056,7 +1056,7 @@ export default function AdminPage({ onNavigate }) {
                           </div>
                           <div>
                             <span className="text-slate-400 block font-medium">Annual CTC</span>
-                            <span className="font-bold text-[#FA5A16]">{app.current_ctc ? `₹${app.current_ctc} Lakhs` : '—'}</span>
+                            <span className="font-bold text-[#EAB308]">{app.current_ctc ? `₹${app.current_ctc} Lakhs` : '—'}</span>
                           </div>
                         </div>
 
@@ -1067,10 +1067,10 @@ export default function AdminPage({ onNavigate }) {
                               Notice: <strong className="text-[#0B192C]">{app.notice_period || 'Not specified'}</strong>
                             </span>
                             <span className="px-2 py-0.5 rounded-md bg-slate-100 font-semibold text-slate-700">
-                              Stage: <strong className="text-[#FA5A16]">{app.stage || 'New CVs'}</strong>
+                              Stage: <strong className="text-[#EAB308]">{app.stage || 'New CVs'}</strong>
                             </span>
                             {app.referred_by && (
-                              <span className="px-2 py-0.5 rounded-md bg-orange-100 text-[#FA5A16] font-bold border border-orange-200">
+                              <span className="px-2 py-0.5 rounded-md bg-yellow-100 text-[#EAB308] font-bold border border-yellow-200">
                                 By: {app.referred_by}
                               </span>
                             )}
@@ -1078,7 +1078,7 @@ export default function AdminPage({ onNavigate }) {
                             {(app.resume_url || app.resume_data_url) ? (
                               <button
                                 onClick={() => setSelectedCvCandidate(app)}
-                                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-orange-50 hover:bg-orange-100 text-[#FA5A16] border border-orange-200 font-bold transition-all cursor-pointer"
+                                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-yellow-50 hover:bg-yellow-100 text-[#EAB308] border border-yellow-200 font-bold transition-all cursor-pointer"
                               >
                                 <FileText size={13} />
                                 <span>View CV {app.resume_file_size ? `(${app.resume_file_size})` : ''}</span>
@@ -1089,7 +1089,7 @@ export default function AdminPage({ onNavigate }) {
                                   setCandidateForCvUpload(app);
                                   setIsUploadCvOpen(true);
                                 }}
-                                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-orange-50 hover:bg-orange-100 text-[#FA5A16] border border-orange-200 font-semibold cursor-pointer"
+                                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-yellow-50 hover:bg-yellow-100 text-[#EAB308] border border-yellow-200 font-semibold cursor-pointer"
                               >
                                 <Upload size={12} />
                                 <span>Upload CV</span>
@@ -1130,7 +1130,7 @@ export default function AdminPage({ onNavigate }) {
               
               <div className="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm space-y-6">
                 <div>
-                  <div className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-[#FA5A16] mb-1">
+                  <div className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-[#EAB308] mb-1">
                     <Database className="w-4 h-4" />
                     <span>Supabase Backend Integration</span>
                   </div>
@@ -1153,10 +1153,10 @@ export default function AdminPage({ onNavigate }) {
                       value={supabaseUrl}
                       onChange={(e) => setSupabaseUrl(e.target.value)}
                       placeholder="https://abcdefghijklmnopqrst.supabase.co"
-                      className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] focus:border-transparent outline-none font-mono"
+                      className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] focus:border-transparent outline-none font-mono"
                     />
                     <p className="text-[11px] text-slate-500 mt-1">
-                      Must be formatted like <span className="text-[#FA5A16] font-bold font-mono">https://&lt;project-id&gt;.supabase.co</span> (from Supabase &rarr; Project Settings &rarr; API &rarr; Project URL).
+                      Must be formatted like <span className="text-[#EAB308] font-bold font-mono">https://&lt;project-id&gt;.supabase.co</span> (from Supabase &rarr; Project Settings &rarr; API &rarr; Project URL).
                     </p>
                   </div>
 
@@ -1170,17 +1170,17 @@ export default function AdminPage({ onNavigate }) {
                       value={supabaseAnonKey}
                       onChange={(e) => setSupabaseAnonKey(e.target.value)}
                       placeholder="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
-                      className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-xs text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] focus:border-transparent outline-none font-mono"
+                      className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-xs text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] focus:border-transparent outline-none font-mono"
                     />
                     <p className="text-[11px] text-slate-500 mt-1">
-                      Found in Supabase &rarr; Project Settings &rarr; API &rarr; Project API keys &rarr; <span className="text-[#FA5A16] font-bold">anon public</span>.
+                      Found in Supabase &rarr; Project Settings &rarr; API &rarr; Project API keys &rarr; <span className="text-[#EAB308] font-bold">anon public</span>.
                     </p>
                   </div>
 
                   {supabaseUrl && (
                     <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs flex flex-col sm:flex-row sm:items-center justify-between gap-1.5">
                       <span className="text-slate-500 font-semibold">Resolved API Endpoint:</span>
-                      <span className="font-mono font-bold text-[#FA5A16] break-all">{normalizeUrl(supabaseUrl)}</span>
+                      <span className="font-mono font-bold text-[#EAB308] break-all">{normalizeUrl(supabaseUrl)}</span>
                     </div>
                   )}
 
@@ -1213,7 +1213,7 @@ export default function AdminPage({ onNavigate }) {
 
                     <button
                       type="submit"
-                      className="px-6 py-2.5 rounded-xl bg-[#FA5A16] hover:bg-[#E04808] text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-md hover:shadow-orange-500/25 transition-all cursor-pointer"
+                      className="px-6 py-2.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all cursor-pointer"
                     >
                       Save & Connect
                     </button>
@@ -1275,8 +1275,8 @@ export default function AdminPage({ onNavigate }) {
 
                 <div className="p-4 rounded-xl bg-slate-900 text-slate-100 font-mono text-xs overflow-x-auto select-all leading-relaxed border border-slate-800">
                   <span className="text-amber-400">-- Run in Supabase SQL Editor:</span><br />
-                  <span className="text-emerald-400">ALTER TABLE</span> public.blogs <span className="text-orange-400">DISABLE ROW LEVEL SECURITY</span>;<br />
-                  <span className="text-emerald-400">ALTER TABLE</span> public.job_openings <span className="text-orange-400">DISABLE ROW LEVEL SECURITY</span>;
+                  <span className="text-emerald-400">ALTER TABLE</span> public.blogs <span className="text-yellow-400">DISABLE ROW LEVEL SECURITY</span>;<br />
+                  <span className="text-emerald-400">ALTER TABLE</span> public.job_openings <span className="text-yellow-400">DISABLE ROW LEVEL SECURITY</span>;
                 </div>
               </div>
 
@@ -1294,7 +1294,7 @@ export default function AdminPage({ onNavigate }) {
                 <button
                   onClick={handleSeedDatabase}
                   disabled={isSeeding || !isSupabaseConfigured()}
-                  className="shrink-0 px-6 py-3 rounded-xl bg-[#0B192C] hover:bg-[#FA5A16] text-white font-bold text-xs uppercase tracking-wider transition-colors disabled:opacity-40 cursor-pointer"
+                  className="shrink-0 px-6 py-3 rounded-xl bg-[#0B192C] hover:bg-[#EAB308] hover:text-[#0B192C] text-white font-bold text-xs uppercase tracking-wider transition-colors disabled:opacity-40 cursor-pointer"
                 >
                   {isSeeding ? 'Seeding Tables...' : 'Seed Initial Data'}
                 </button>
@@ -1319,7 +1319,7 @@ export default function AdminPage({ onNavigate }) {
             </button>
 
             <div className="mb-6">
-              <span className="text-xs font-extrabold uppercase tracking-wider text-[#FA5A16]">
+              <span className="text-xs font-extrabold uppercase tracking-wider text-[#EAB308]">
                 Content Publishing
               </span>
               <h3 className="text-xl sm:text-2xl font-bold text-[#0B192C] mt-1">
@@ -1338,7 +1338,7 @@ export default function AdminPage({ onNavigate }) {
                   value={newBlog.title}
                   onChange={(e) => setNewBlog({ ...newBlog, title: e.target.value })}
                   placeholder="e.g. Navigating Corporate Advance Tax for Startups"
-                  className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                  className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                 />
               </div>
 
@@ -1350,7 +1350,7 @@ export default function AdminPage({ onNavigate }) {
                   <select
                     value={newBlog.category}
                     onChange={(e) => setNewBlog({ ...newBlog, category: e.target.value })}
-                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none bg-white"
+                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none bg-white"
                   >
                     <option value="Accounting">Accounting</option>
                     <option value="Incorporation">Incorporation</option>
@@ -1367,7 +1367,7 @@ export default function AdminPage({ onNavigate }) {
                     value={newBlog.readTime}
                     onChange={(e) => setNewBlog({ ...newBlog, readTime: e.target.value })}
                     placeholder="e.g. 5 min read"
-                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
               </div>
@@ -1381,7 +1381,7 @@ export default function AdminPage({ onNavigate }) {
                   value={newBlog.excerpt}
                   onChange={(e) => setNewBlog({ ...newBlog, excerpt: e.target.value })}
                   placeholder="Brief 1-2 sentence preview shown in directory cards..."
-                  className="w-full px-4 py-2 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                  className="w-full px-4 py-2 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                 />
               </div>
 
@@ -1395,7 +1395,7 @@ export default function AdminPage({ onNavigate }) {
                   value={newBlog.content}
                   onChange={(e) => setNewBlog({ ...newBlog, content: e.target.value })}
                   placeholder="Write or paste your article content here. Use bullet points (- item) for lists..."
-                  className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none font-sans"
+                  className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none font-sans"
                 />
               </div>
 
@@ -1411,7 +1411,7 @@ export default function AdminPage({ onNavigate }) {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="px-6 py-2.5 rounded-xl bg-[#FA5A16] hover:bg-[#E04808] text-white text-xs font-extrabold uppercase tracking-wider shadow-md hover:shadow-orange-500/25 transition-all cursor-pointer disabled:opacity-50"
+                  className="px-6 py-2.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs font-extrabold uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all cursor-pointer disabled:opacity-50"
                 >
                   {isSubmitting ? 'Publishing...' : 'Publish Blog'}
                 </button>
@@ -1435,7 +1435,7 @@ export default function AdminPage({ onNavigate }) {
             </button>
 
             <div className="mb-6">
-              <span className="text-xs font-extrabold uppercase tracking-wider text-[#FA5A16]">
+              <span className="text-xs font-extrabold uppercase tracking-wider text-[#EAB308]">
                 Talent Acquisition
               </span>
               <h3 className="text-xl sm:text-2xl font-bold text-[#0B192C] mt-1">
@@ -1454,7 +1454,7 @@ export default function AdminPage({ onNavigate }) {
                   value={newJob.title}
                   onChange={(e) => setNewJob({ ...newJob, title: e.target.value })}
                   placeholder="e.g. Senior Tax Consultant (Direct Tax)"
-                  className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                  className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                 />
               </div>
 
@@ -1469,7 +1469,7 @@ export default function AdminPage({ onNavigate }) {
                     value={newJob.department}
                     onChange={(e) => setNewJob({ ...newJob, department: e.target.value })}
                     placeholder="e.g. Accounting & Advisory"
-                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
 
@@ -1483,7 +1483,7 @@ export default function AdminPage({ onNavigate }) {
                     value={newJob.location}
                     onChange={(e) => setNewJob({ ...newJob, location: e.target.value })}
                     placeholder="e.g. Mumbai (Hybrid) or Remote"
-                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
               </div>
@@ -1496,7 +1496,7 @@ export default function AdminPage({ onNavigate }) {
                   <select
                     value={newJob.type}
                     onChange={(e) => setNewJob({ ...newJob, type: e.target.value })}
-                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none bg-white"
+                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none bg-white"
                   >
                     <option value="Full-time">Full-time</option>
                     <option value="Part-time">Part-time</option>
@@ -1514,7 +1514,7 @@ export default function AdminPage({ onNavigate }) {
                     value={newJob.experience}
                     onChange={(e) => setNewJob({ ...newJob, experience: e.target.value })}
                     placeholder="e.g. 2-5 Years"
-                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
               </div>
@@ -1529,7 +1529,7 @@ export default function AdminPage({ onNavigate }) {
                   value={newJob.description}
                   onChange={(e) => setNewJob({ ...newJob, description: e.target.value })}
                   placeholder="Summary of what this role entails..."
-                  className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                  className="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                 />
               </div>
 
@@ -1542,7 +1542,7 @@ export default function AdminPage({ onNavigate }) {
                   value={newJob.responsibilities}
                   onChange={(e) => setNewJob({ ...newJob, responsibilities: e.target.value })}
                   placeholder="Prepare monthly financial statements&#10;Conduct ledger reconciliations&#10;Communicate directly with founders"
-                  className="w-full px-4 py-2 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none font-sans"
+                  className="w-full px-4 py-2 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none font-sans"
                 />
               </div>
 
@@ -1555,7 +1555,7 @@ export default function AdminPage({ onNavigate }) {
                   value={newJob.requirements}
                   onChange={(e) => setNewJob({ ...newJob, requirements: e.target.value })}
                   placeholder="Qualified CA or Semi-Qualified&#10;2+ years in client accounting&#10;Proficiency in Tally Prime and Zoho Books"
-                  className="w-full px-4 py-2 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none font-sans"
+                  className="w-full px-4 py-2 rounded-xl border border-slate-300 text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none font-sans"
                 />
               </div>
 
@@ -1571,7 +1571,7 @@ export default function AdminPage({ onNavigate }) {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="px-6 py-2.5 rounded-xl bg-[#FA5A16] hover:bg-[#E04808] text-white text-xs font-extrabold uppercase tracking-wider shadow-md hover:shadow-orange-500/25 transition-all cursor-pointer disabled:opacity-50"
+                  className="px-6 py-2.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs font-extrabold uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all cursor-pointer disabled:opacity-50"
                 >
                   {isSubmitting ? 'Posting...' : 'Post Job Opening'}
                 </button>

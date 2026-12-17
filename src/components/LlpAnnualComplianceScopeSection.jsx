@@ -157,7 +157,7 @@ export default function LlpAnnualComplianceScopeSection({ onOpenModal }) {
         <div className="mt-10 sm:mt-12 text-center">
           <button
             onClick={onOpenModal}
-            className="inline-flex items-center gap-3 px-8 py-4 rounded-2xl bg-gradient-to-r from-[#FA5A16] to-[#EA4B07] hover:from-[#EA4B07] hover:to-[#D43F00] text-white font-extrabold text-base sm:text-lg tracking-wide shadow-xl hover:shadow-orange-500/30 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer"
+            className="inline-flex items-center gap-3 px-8 py-4 rounded-2xl bg-gradient-to-r from-[#EAB308] to-[#CA8A04] hover:from-[#CA8A04] hover:to-[#A16207] text-[#0B192C] font-extrabold text-base sm:text-lg tracking-wide shadow-xl hover:shadow-yellow-500/30 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer"
           >
             <span>Consult an LLP Compliance Expert</span>
             <ArrowRight className="w-5 h-5" />

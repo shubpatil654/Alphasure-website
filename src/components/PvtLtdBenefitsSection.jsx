@@ -60,7 +60,7 @@ export default function PvtLtdBenefitsSection() {
         <div className="text-center max-w-[850px] mx-auto mb-10 sm:mb-12 lg:mb-14">
           <h2 className="alpha-h2 font-black text-slate-900 tracking-tight">
             Benefits of{' '}
-            <span className="relative inline-block text-[#FA5A16]">
+            <span className="relative inline-block text-[#EAB308]">
               Pvt Ltd Company:
             </span>
           </h2>

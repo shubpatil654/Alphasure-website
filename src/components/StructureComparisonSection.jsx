@@ -131,7 +131,7 @@ export default function StructureComparisonSection({ highlightedStructure = 'pvt
             }}
           >
             Find the Right Structure for{' '}
-            <span className="relative inline-block text-[#FA5A16]">
+            <span className="relative inline-block text-[#EAB308]">
               Your Business
             </span>
           </h2>
@@ -171,8 +171,8 @@ export default function StructureComparisonSection({ highlightedStructure = 'pvt
                   <th 
                     className={`p-1 py-2 sm:p-4 md:py-6 md:px-5 text-center align-middle relative transition-colors ${
                       isOpc 
-                        ? 'w-[27%] sm:w-[28%] bg-[#FFF2E2] border-t-2 sm:border-t-4 border-t-[#D97706] border-l-[1.5px] sm:border-l-[2.5px] border-l-[#F59E0B] border-r-[1.5px] sm:border-r-[2.5px] border-r-[#F59E0B] border-b-2 border-b-[#FCD34D]' 
-                        : 'w-[24.5%] sm:w-[24%] bg-[#FFF7ED] border-b border-r border-[#E2E8F0]'
+                        ? 'w-[27%] sm:w-[28%] bg-[#FEF9C3] border-t-2 sm:border-t-4 border-t-[#D97706] border-l-[1.5px] sm:border-l-[2.5px] border-l-[#F59E0B] border-r-[1.5px] sm:border-r-[2.5px] border-r-[#F59E0B] border-b-2 border-b-[#FCD34D]' 
+                        : 'w-[24.5%] sm:w-[24%] bg-[#FEFCE8] border-b border-r border-[#E2E8F0]'
                     }`}
                   >
                     <div className={`flex flex-col items-center ${isOpc ? 'gap-0.5 sm:gap-2' : 'gap-0.5 sm:gap-2.5'}`}>
@@ -360,11 +360,11 @@ export default function StructureComparisonSection({ highlightedStructure = 'pvt
                   <td 
                     className={`p-1 py-2 sm:py-5 sm:px-3 md:py-7 md:px-5 text-center align-middle ${
                       isOpc 
-                        ? 'bg-[#FFF2E2] border-l-[1.5px] sm:border-l-[2.5px] border-l-[#F59E0B] border-r-[1.5px] sm:border-r-[2.5px] border-r-[#F59E0B] border-b-2 sm:border-b-4 border-b-[#D97706]' 
-                        : 'bg-[#FFF7ED] border-r border-[#E2E8F0] border-b border-[#E2E8F0]'
+                        ? 'bg-[#FEF9C3] border-l-[1.5px] sm:border-l-[2.5px] border-l-[#F59E0B] border-r-[1.5px] sm:border-r-[2.5px] border-r-[#F59E0B] border-b-2 sm:border-b-4 border-b-[#D97706]' 
+                        : 'bg-[#FEFCE8] border-r border-[#E2E8F0] border-b border-[#E2E8F0]'
                     }`}
                   >
-                    <span className={`text-[8px] sm:text-xs md:text-sm lg:text-[19.5px] leading-tight block ${isOpc ? 'font-black text-[#B45309]' : 'font-extrabold text-[#C2410C]'}`}>
+                    <span className={`text-[8px] sm:text-xs md:text-sm lg:text-[19.5px] leading-tight block ${isOpc ? 'font-black text-[#B45309]' : 'font-extrabold text-[#A16207]'}`}>
                       Ideal for<br />solo entrepreneurs
                     </span>
                   </td>

@@ -99,7 +99,7 @@ export default function PeriodicIncludedSection({ onOpenModal }) {
         <div className="text-center max-w-4xl mx-auto mb-4 sm:mb-5 lg:mb-6 px-2">
           <h2 className="alpha-h2 font-black text-slate-900 tracking-tight mb-2.5 sm:mb-3 whitespace-nowrap">
             What’s{' '}
-            <span className="relative inline-block text-[#FA5A16]">
+            <span className="relative inline-block text-[#EAB308]">
               included
             </span>
           </h2>
@@ -192,7 +192,7 @@ export default function PeriodicIncludedSection({ onOpenModal }) {
                 {/* Content Container (Layered above background image & halo) */}
                 <div className="relative z-10 flex flex-col items-center justify-center max-w-[280px] lg:max-w-[300px]">
                   {/* Item Title - Large, Bold & High Contrast */}
-                  <h3 className="text-xl sm:text-2xl md:text-[23px] lg:text-[26px] font-black text-slate-950 tracking-tight leading-snug group-hover:text-[#FA5A16] group-hover:scale-[1.03] transition-all duration-200 drop-shadow-[0_1px_2px_rgba(255,255,255,0.9)]">
+                  <h3 className="text-xl sm:text-2xl md:text-[23px] lg:text-[26px] font-black text-slate-950 tracking-tight leading-snug group-hover:text-[#EAB308] group-hover:scale-[1.03] transition-all duration-200 drop-shadow-[0_1px_2px_rgba(255,255,255,0.9)]">
                     {item.title}
                   </h3>
                 </div>

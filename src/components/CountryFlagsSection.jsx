@@ -20,14 +20,14 @@ export default function CountryFlagsSection() {
       
       {/* Subtle Light Ambient Glow */}
       <div className="absolute inset-0 pointer-events-none z-0">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[160px] bg-gradient-to-r from-blue-400/10 via-[#FA5A16]/10 to-transparent blur-3xl opacity-60"></div>
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[160px] bg-gradient-to-r from-blue-400/10 via-[#EAB308]/10 to-transparent blur-3xl opacity-60"></div>
       </div>
 
       {/* Section Header */}
       <div className="max-w-[1360px] mx-auto px-3 sm:px-5 lg:px-6 text-center mb-5 sm:mb-6 flex flex-col items-center relative z-10">
         <h2 className="alpha-h2 font-bold text-[#1B2A4A] tracking-tight">
           Trusted by businesses{' '}
-          <span className="relative inline-block text-[#FA5A16]">
+          <span className="relative inline-block text-[#EAB308]">
             worldwide
           </span>
         </h2>
@@ -48,7 +48,7 @@ export default function CountryFlagsSection() {
             <div
               key={`${country.code}-${index}`}
               title={country.name}
-              className="relative w-14 h-9 sm:w-16 sm:h-10 md:w-20 md:h-[50px] lg:w-[88px] lg:h-[55px] rounded-lg sm:rounded-xl overflow-hidden shadow-xs hover:shadow-lg border border-slate-200/80 hover:border-[#FA5A16]/70 transition-all duration-300 transform hover:scale-110 shrink-0 cursor-pointer bg-white"
+              className="relative w-14 h-9 sm:w-16 sm:h-10 md:w-20 md:h-[50px] lg:w-[88px] lg:h-[55px] rounded-lg sm:rounded-xl overflow-hidden shadow-xs hover:shadow-lg border border-slate-200/80 hover:border-[#EAB308]/70 transition-all duration-300 transform hover:scale-110 shrink-0 cursor-pointer bg-white"
             >
               <img
                 src={country.flag}

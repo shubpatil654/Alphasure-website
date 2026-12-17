@@ -31,21 +31,21 @@ export default function PuzzleSection() {
           {/* LEFT COLUMN: Section Heading & Content */}
           <div className="lg:col-span-6 xl:col-span-6 flex flex-col justify-center text-center lg:text-left">
             <h2 className="alpha-h2 font-extrabold text-[#0B192C] tracking-tight mb-3 sm:mb-4">
-              We Just <span className="text-[#FA5A16]">Fit</span>
+              We Just <span className="text-[#EAB308]">Fit</span>
             </h2>
             <h3 className="text-2xl sm:text-3xl md:text-[34px] lg:text-[29px] xl:text-[35px] font-extrabold text-[#0B192C] tracking-[-0.015em] leading-[1.2] lg:whitespace-nowrap">
               A complete accounting solution
             </h3>
-            <p className="font-sans text-2xl sm:text-3xl md:text-[33px] lg:text-[28px] xl:text-[34px] font-extrabold text-[#FA5A16] tracking-[-0.022em] leading-[1.2] mt-2 sm:mt-2.5 lg:whitespace-nowrap">
+            <p className="font-sans text-2xl sm:text-3xl md:text-[33px] lg:text-[28px] xl:text-[34px] font-extrabold text-[#EAB308] tracking-[-0.022em] leading-[1.2] mt-2 sm:mt-2.5 lg:whitespace-nowrap">
               Easy. AI-Powered. Expert-Led.
             </p>
             <p className="mt-4 sm:mt-6 text-base sm:text-lg lg:text-[18px] text-slate-600 font-medium leading-relaxed max-w-xl mx-auto lg:mx-0">
               We bring the{' '}
-              <span className="font-bold text-[#FA5A16]">
+              <span className="font-bold text-[#EAB308]">
                 People, Expertise and Technology
               </span>{' '}
               to get your accounting done right,{' '}
-              <span className="font-bold text-[#FA5A16]">
+              <span className="font-bold text-[#EAB308]">
                 at a price that makes sense.
               </span>
             </p>

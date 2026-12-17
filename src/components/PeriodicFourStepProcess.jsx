@@ -36,9 +36,9 @@ export default function PeriodicFourStepProcess({ onOpenModal }) {
         'If any documents or information are missing, our team proactively follows up to ensure your books are complete and accurate.',
       highlight: null,
       icon: FileSearch,
-      lampColor: '#FFA726', // Warm Golden Amber / Orange
-      lampGlowColor: '#FFB74D',
-      glowCone: 'rgba(255, 167, 38, 0.45)',
+      lampColor: '#FACC15', // Warm Golden Amber / Orange
+      lampGlowColor: '#FDE047',
+      glowCone: 'rgba(250, 204, 21, 0.45)',
       cordHeight: 'h-20 sm:h-22 md:h-26',
     },
     {

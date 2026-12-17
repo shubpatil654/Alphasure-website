@@ -475,7 +475,7 @@ export default function FaqSection({
           isOpen ? 'sm:rotate-0 sm:translate-x-0 sm:translate-y-0' : (item.tiltClass || '')
         } hover:rotate-0 hover:scale-[1.02] hover:-translate-y-1 hover:z-30 ${
           isOpen 
-            ? 'border-[#FA5A16]/50 shadow-[0_16px_36px_rgba(250,90,22,0.12)] bg-white' 
+            ? 'border-[#EAB308]/50 shadow-[0_16px_36px_rgba(234, 179, 8,0.12)] bg-white' 
             : 'border-slate-200/90 shadow-md hover:shadow-lg hover:border-slate-300'
         }`}
       >
@@ -490,7 +490,7 @@ export default function FaqSection({
           <div className="flex-1 min-w-0 pt-0.5 sm:pt-1">
             <div className="flex items-center justify-between gap-3">
               <h3 className={`text-sm sm:text-base font-bold tracking-tight transition-colors leading-snug ${
-                isOpen ? 'text-[#FA5A16]' : 'text-[#1B2A4A] group-hover:text-[#FA5A16]'
+                isOpen ? 'text-[#EAB308]' : 'text-[#1B2A4A] group-hover:text-[#EAB308]'
               }`}>
                 {item.question}
               </h3>
@@ -500,8 +500,8 @@ export default function FaqSection({
                 aria-label={isOpen ? "Collapse answer" : "Expand answer"}
                 className={`w-7 h-7 sm:w-8 sm:h-8 rounded-full flex items-center justify-center shrink-0 transition-all duration-300 ${
                   isOpen 
-                    ? 'bg-[#FA5A16] text-white shadow-md rotate-180' 
-                    : 'bg-slate-100 text-slate-600 group-hover:bg-[#FA5A16] group-hover:text-white border border-slate-200 rotate-0'
+                    ? 'bg-[#EAB308] text-[#0B192C] shadow-md rotate-180' 
+                    : 'bg-slate-100 text-slate-600 group-hover:bg-[#EAB308] group-hover:text-white border border-slate-200 rotate-0'
                 }`}
               >
                 {isOpen ? <Minus size={15} strokeWidth={2.5} /> : <Plus size={15} strokeWidth={2.5} />}
@@ -520,7 +520,7 @@ export default function FaqSection({
                     item.answerParts.map((part, idx) => (
                       <span
                         key={idx}
-                        className={part.highlight ? "text-[#FA5A16] font-extrabold" : ""}
+                        className={part.highlight ? "text-[#EAB308] font-extrabold" : ""}
                       >
                         {part.text}
                       </span>
@@ -556,15 +556,15 @@ export default function FaqSection({
 
         {/* Section Header */}
         <div className="text-center mb-5 sm:mb-6 max-w-2xl mx-auto">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-orange-50 border border-orange-200 text-[#FA5A16] alpha-eyebrow mb-3 sm:mb-4 shadow-xs">
-            <HelpCircle size={14} className="text-[#FA5A16]" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-yellow-50 border border-yellow-200 text-[#EAB308] alpha-eyebrow mb-3 sm:mb-4 shadow-xs">
+            <HelpCircle size={14} className="text-[#EAB308]" />
             <span>Got Questions?</span>
           </div>
           <h2 className="alpha-h2 font-bold text-[#1B2A4A] tracking-tight">
             Frequently{' '}
             <span className="whitespace-nowrap">
               <span className="text-[#1B2A4A]">Asked</span>{' '}
-              <span className="relative inline-block text-[#FA5A16]">
+              <span className="relative inline-block text-[#EAB308]">
                 Questions
               </span>
             </span>
@@ -598,14 +598,14 @@ export default function FaqSection({
         <div className="mt-6 sm:mt-8 max-w-3xl mx-auto">
           <div className="w-full rounded-2xl p-4 sm:p-5 bg-white/95 backdrop-blur-md border border-slate-200/90 shadow-lg hover:shadow-xl flex flex-col sm:flex-row items-center justify-between gap-4 transition-all duration-300">
             <div className="flex items-center gap-3.5 text-center sm:text-left">
-              <div className="w-10 h-10 rounded-xl bg-orange-50 border border-orange-100 flex items-center justify-center text-[#FA5A16] shrink-0">
+              <div className="w-10 h-10 rounded-xl bg-yellow-50 border border-yellow-100 flex items-center justify-center text-[#EAB308] shrink-0">
                 <HelpCircle size={22} />
               </div>
               <h4 className="text-base sm:text-lg font-bold text-[#1B2A4A] leading-tight">Have any questions?</h4>
             </div>
             <button
               onClick={onOpenModal}
-              className="px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl bg-[#FA5A16] hover:bg-[#EA4B07] text-white font-bold text-xs sm:text-sm tracking-wider uppercase flex items-center gap-2 shadow-md hover:shadow-lg transition-all transform hover:scale-105 shrink-0 cursor-pointer"
+              className="px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] font-bold text-xs sm:text-sm tracking-wider uppercase flex items-center gap-2 shadow-md hover:shadow-lg transition-all transform hover:scale-105 shrink-0 cursor-pointer"
             >
               <span>TALK TO OUR EXPERTS</span>
               <ArrowRight size={16} />

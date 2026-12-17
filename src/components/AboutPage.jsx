@@ -9,24 +9,24 @@ export default function AboutPage({ onOpenModal }) {
   return (
     <div className="w-full min-h-screen bg-[#FAF7F2]">
       {/* ================= HERO SECTION (With Video Background) ================= */}
-      <section className="relative w-full min-h-[90vh] lg:min-h-screen flex flex-col justify-between items-center pt-24 pb-8 sm:pt-28 sm:pb-12 lg:pt-32 lg:pb-14 overflow-hidden select-none bg-[#0e1726]">
+      <section className="relative w-full min-h-screen min-h-[100dvh] flex flex-col justify-between items-center pt-[calc(var(--header-height,124px)+1rem)] pb-8 sm:pb-10 lg:pb-12 overflow-hidden select-none bg-[#0B192C]">
         
-        {/* Background Video Covering Entire Hero Section */}
-        <div className="absolute inset-0 z-0 overflow-hidden">
+        {/* Background Video Covering Hero Viewport Below Header (No Top Crop) */}
+        <div className="absolute inset-x-0 bottom-0 top-[var(--header-height,124px)] z-0 overflow-hidden pointer-events-none">
           <video
             autoPlay
             loop
             muted
             playsInline
             poster="/images/alphasure-logo-reveal-poster.png?v=2"
-            className="w-full h-full object-cover object-center filter brightness-[0.95] contrast-[1.02]"
+            className="w-full h-full object-cover object-top filter brightness-[0.95] contrast-[1.02]"
           >
             <source src="/videos/alphasure-logo-reveal.mp4?v=2" type="video/mp4" />
             {/* Fallback image */}
             <img
               src="/images/alphasure-logo-reveal-poster.png?v=2"
               alt="We are accountants, who understand business - Alphasure Team"
-              className="w-full h-full object-cover object-center filter brightness-[0.95] contrast-[1.02]"
+              className="w-full h-full object-cover object-top filter brightness-[0.95] contrast-[1.02]"
             />
           </video>
 

@@ -56,7 +56,7 @@ export default function RegistrationServicesCarousel({ onOpenModal }) {
             Everything you need{' '}
             <span className="whitespace-nowrap">
               <span className="text-slate-900">for your</span>{' '}
-              <span className="relative inline-block text-[#FA5A16]">
+              <span className="relative inline-block text-[#EAB308]">
                 business
               </span>
             </span>
@@ -106,7 +106,7 @@ export default function RegistrationServicesCarousel({ onOpenModal }) {
                 {/* Content Container */}
                 <div className="relative z-10 flex flex-col items-center justify-center">
                   {/* Quadrant Title */}
-                  <h3 className="text-lg sm:text-2xl md:text-3xl lg:text-[34px] xl:text-[36px] font-bold text-slate-900 tracking-tight leading-tight mb-2.5 sm:mb-4 group-hover:text-[#FA5A16] group-hover:scale-[1.015] transition-all duration-200">
+                  <h3 className="text-lg sm:text-2xl md:text-3xl lg:text-[34px] xl:text-[36px] font-bold text-slate-900 tracking-tight leading-tight mb-2.5 sm:mb-4 group-hover:text-[#EAB308] group-hover:scale-[1.015] transition-all duration-200">
                     {item.title}
                   </h3>
 

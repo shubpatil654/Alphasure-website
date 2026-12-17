@@ -61,7 +61,7 @@
   transform: translate(-50%, -50%);
   width: 650px;
   height: 650px;
-  background: radial-gradient(circle, rgba(250, 90, 22, 0.18) 0%, rgba(250, 90, 22, 0.05) 45%, transparent 70%);
+  background: radial-gradient(circle, rgba(234, 179, 8, 0.18) 0%, rgba(234, 179, 8, 0.05) 45%, transparent 70%);
   border-radius: 50%;
   pointer-events: none;
   filter: blur(50px);
@@ -106,10 +106,10 @@
   height: calc(var(--carousel-radius) * 2.3);
   transform: translate(-50%, -50%) rotateX(75deg);
   border-radius: 50%;
-  border: 2px dashed rgba(250, 90, 22, 0.35);
+  border: 2px dashed rgba(234, 179, 8, 0.35);
   box-shadow: 
-    0 0 45px rgba(250, 90, 22, 0.22),
-    inset 0 0 50px rgba(250, 90, 22, 0.12);
+    0 0 45px rgba(234, 179, 8, 0.22),
+    inset 0 0 50px rgba(234, 179, 8, 0.12);
   pointer-events: none;
   z-index: 2;
 }
@@ -206,20 +206,20 @@
 .cylinder-card-front {
   background: linear-gradient(160deg, #132238 0%, #0B1626 50%, #08101C 100%);
   border: 1.5px solid rgba(255, 255, 255, 0.12);
-  border-top: 3px solid #FA5A16;
+  border-top: 3px solid #EAB308;
   box-shadow: 
     0 16px 36px -10px rgba(0, 0, 0, 0.7),
-    0 2px 10px rgba(250, 90, 22, 0.15) inset;
+    0 2px 10px rgba(234, 179, 8, 0.15) inset;
   padding: 1.6rem 1.5rem;
   justify-content: space-between;
   transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .cylinder-card-slot:hover .cylinder-card-front {
-  border-color: #FA5A16;
+  border-color: #EAB308;
   box-shadow: 
-    0 24px 50px -12px rgba(250, 90, 22, 0.35),
-    0 0 25px rgba(250, 90, 22, 0.2) inset;
+    0 24px 50px -12px rgba(234, 179, 8, 0.35),
+    0 0 25px rgba(234, 179, 8, 0.2) inset;
 }
 
 /* Front Header */
@@ -234,10 +234,10 @@
   font-family: monospace;
   font-size: 0.825rem;
   font-weight: 800;
-  color: #FA5A16;
+  color: #EAB308;
   letter-spacing: 0.08em;
-  background: rgba(250, 90, 22, 0.12);
-  border: 1px solid rgba(250, 90, 22, 0.25);
+  background: rgba(234, 179, 8, 0.12);
+  border: 1px solid rgba(234, 179, 8, 0.25);
   padding: 0.2rem 0.6rem;
   border-radius: 9999px;
 }
@@ -263,13 +263,13 @@
   width: 68px;
   height: 68px;
   border-radius: 1.25rem;
-  background: linear-gradient(135deg, rgba(250, 90, 22, 0.25) 0%, rgba(250, 90, 22, 0.08) 100%);
-  border: 1.5px solid rgba(250, 90, 22, 0.4);
+  background: linear-gradient(135deg, rgba(234, 179, 8, 0.25) 0%, rgba(234, 179, 8, 0.08) 100%);
+  border: 1.5px solid rgba(234, 179, 8, 0.4);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #FA5A16;
-  box-shadow: 0 10px 24px -6px rgba(250, 90, 22, 0.35);
+  color: #EAB308;
+  box-shadow: 0 10px 24px -6px rgba(234, 179, 8, 0.35);
   margin-bottom: 1.15rem;
   transition: transform 0.3s ease;
 }
@@ -291,11 +291,11 @@
   display: inline-block;
   font-size: 0.78rem;
   font-weight: 700;
-  color: #FA5A16;
-  background: rgba(250, 90, 22, 0.1);
+  color: #EAB308;
+  background: rgba(234, 179, 8, 0.1);
   padding: 0.25rem 0.75rem;
   border-radius: 9999px;
-  border: 1px solid rgba(250, 90, 22, 0.2);
+  border: 1px solid rgba(234, 179, 8, 0.2);
 }
 
 /* Front Highlights Preview */
@@ -325,7 +325,7 @@
   width: 5px;
   height: 5px;
   border-radius: 50%;
-  background-color: #FA5A16;
+  background-color: #EAB308;
   flex-shrink: 0;
 }
 
@@ -345,16 +345,16 @@
   font-size: 0.78rem;
   font-weight: 800;
   color: #FFFFFF;
-  background: linear-gradient(135deg, rgba(250, 90, 22, 0.85) 0%, #FA5A16 100%);
+  background: linear-gradient(135deg, rgba(234, 179, 8, 0.85) 0%, #EAB308 100%);
   padding: 0.6rem 1rem;
   border-radius: 0.8rem;
-  box-shadow: 0 4px 14px rgba(250, 90, 22, 0.3);
+  box-shadow: 0 4px 14px rgba(234, 179, 8, 0.3);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .card-flip-prompt-pill:hover {
   transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(250, 90, 22, 0.45);
+  box-shadow: 0 6px 18px rgba(234, 179, 8, 0.45);
 }
 
 /* -------------------------------------------------------------------------
@@ -362,10 +362,10 @@
    ------------------------------------------------------------------------- */
 .cylinder-card-back {
   background: linear-gradient(160deg, #0e1726 0%, #0A111E 60%, #060B14 100%);
-  border: 2px solid #FA5A16;
+  border: 2px solid #EAB308;
   box-shadow: 
     0 24px 50px -10px rgba(0, 0, 0, 0.8),
-    0 0 30px rgba(250, 90, 22, 0.28);
+    0 0 30px rgba(234, 179, 8, 0.28);
   padding: 1.4rem 1.35rem 1.25rem;
   justify-content: space-between;
   transform: rotateY(180deg);
@@ -390,9 +390,9 @@
   width: 32px;
   height: 32px;
   border-radius: 0.6rem;
-  background: rgba(250, 90, 22, 0.2);
-  border: 1px solid rgba(250, 90, 22, 0.4);
-  color: #FA5A16;
+  background: rgba(234, 179, 8, 0.2);
+  border: 1px solid rgba(234, 179, 8, 0.4);
+  color: #EAB308;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -438,7 +438,7 @@
   border-radius: 4px;
 }
 .card-back-content-scroll::-webkit-scrollbar-thumb {
-  background: #FA5A16;
+  background: #EAB308;
   border-radius: 4px;
 }
 
@@ -449,7 +449,7 @@
   gap: 0.4rem;
   font-size: 0.825rem;
   font-weight: 800;
-  color: #FA5A16;
+  color: #EAB308;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   margin-top: 0.6rem;
@@ -477,7 +477,7 @@
 }
 
 .card-back-bullet-dot {
-  color: #FA5A16;
+  color: #EAB308;
   font-weight: 900;
   font-size: 1rem;
   line-height: 1;
@@ -504,7 +504,7 @@
   font-size: 0.78rem;
   font-weight: 800;
   color: #FFFFFF;
-  background: #FA5A16;
+  background: #EAB308;
   padding: 0.55rem 0.85rem;
   border-radius: 0.75rem;
   border: none;
@@ -513,7 +513,7 @@
 }
 
 .card-back-cta-btn:hover {
-  background: #E04808;
+  background: #CA8A04;
   transform: translateY(-1px);
 }
 
@@ -548,10 +548,10 @@
 }
 
 .orbit-control-btn:hover {
-  background: #FA5A16;
-  border-color: #FA5A16;
+  background: #EAB308;
+  border-color: #EAB308;
   transform: scale(1.08);
-  box-shadow: 0 0 16px rgba(250, 90, 22, 0.5);
+  box-shadow: 0 0 16px rgba(234, 179, 8, 0.5);
 }
 
 .orbit-status-pill {
@@ -572,7 +572,7 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #FA5A16;
+  background: #EAB308;
 }
 
 .orbit-status-dot.active {
@@ -622,15 +622,15 @@
 
 .practice-pill-btn:hover {
   color: #FFFFFF;
-  border-color: #FA5A16;
-  background: rgba(250, 90, 22, 0.12);
+  border-color: #EAB308;
+  background: rgba(234, 179, 8, 0.12);
 }
 
 .practice-pill-btn.active {
   color: #FFFFFF;
-  background: #FA5A16;
-  border-color: #FA5A16;
-  box-shadow: 0 4px 16px rgba(250, 90, 22, 0.4);
+  background: #EAB308;
+  border-color: #EAB308;
+  box-shadow: 0 4px 16px rgba(234, 179, 8, 0.4);
 }
 
 @media (max-width: 1024px) {

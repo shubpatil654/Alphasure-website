@@ -122,7 +122,7 @@ export default function IndustriesCarouselSection() {
         {/* ================= HEADING ONLY ================= */}
         <div className="text-center w-full max-w-5xl mx-auto mb-4 sm:mb-6 flex flex-col items-center px-2">
           <h2 className="alpha-h2 font-extrabold text-[#0B192C] tracking-tight">
-            <span className="relative inline-block text-[#FA5A16]">
+            <span className="relative inline-block text-[#EAB308]">
               Industries
               {/* Signature Animated Curved Underline SVG */}
             </span>
@@ -137,7 +137,7 @@ export default function IndustriesCarouselSection() {
           <button
             onClick={prevSlide}
             aria-label="Previous Industry"
-            className="absolute left-1 sm:left-3 lg:left-6 top-1/2 -translate-y-1/2 z-40 w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-white/95 hover:bg-white text-[#0B192C] hover:text-[#FA5A16] shadow-md hover:shadow-xl border border-slate-200/90 hover:border-[#FA5A16]/50 flex items-center justify-center transition-all duration-300 transform hover:scale-110 active:scale-95 cursor-pointer backdrop-blur-xs group"
+            className="absolute left-1 sm:left-3 lg:left-6 top-1/2 -translate-y-1/2 z-40 w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-white/95 hover:bg-white text-[#0B192C] hover:text-[#EAB308] shadow-md hover:shadow-xl border border-slate-200/90 hover:border-[#EAB308]/50 flex items-center justify-center transition-all duration-300 transform hover:scale-110 active:scale-95 cursor-pointer backdrop-blur-xs group"
           >
             <ChevronLeft className="w-5 h-5 sm:w-6 sm:h-6 transition-transform duration-200 group-hover:-translate-x-0.5" />
           </button>
@@ -146,7 +146,7 @@ export default function IndustriesCarouselSection() {
           <button
             onClick={nextSlide}
             aria-label="Next Industry"
-            className="absolute right-1 sm:right-3 lg:right-6 top-1/2 -translate-y-1/2 z-40 w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-white/95 hover:bg-white text-[#0B192C] hover:text-[#FA5A16] shadow-md hover:shadow-xl border border-slate-200/90 hover:border-[#FA5A16]/50 flex items-center justify-center transition-all duration-300 transform hover:scale-110 active:scale-95 cursor-pointer backdrop-blur-xs group"
+            className="absolute right-1 sm:right-3 lg:right-6 top-1/2 -translate-y-1/2 z-40 w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-white/95 hover:bg-white text-[#0B192C] hover:text-[#EAB308] shadow-md hover:shadow-xl border border-slate-200/90 hover:border-[#EAB308]/50 flex items-center justify-center transition-all duration-300 transform hover:scale-110 active:scale-95 cursor-pointer backdrop-blur-xs group"
           >
             <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6 transition-transform duration-200 group-hover:translate-x-0.5" />
           </button>

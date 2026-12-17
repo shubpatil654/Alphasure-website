@@ -7,7 +7,7 @@ export default function ManagementTeamSection() {
       id="management-team"
     >
       {/* Background Subtle Warm Orange Ambient Glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[850px] h-[550px] bg-[#FA5A16]/[0.03] rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[850px] h-[550px] bg-[#EAB308]/[0.03] rounded-full blur-[140px] pointer-events-none" />
 
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
@@ -15,7 +15,7 @@ export default function ManagementTeamSection() {
         <div className="flex items-center justify-center mb-12 sm:mb-16 lg:mb-20">
           <h2 className="alpha-h2 font-bold text-white tracking-tight flex items-center gap-2.5 sm:gap-3.5">
             <span>Management</span>
-            <span className="relative inline-block text-[#FA5A16]">
+            <span className="relative inline-block text-[#EAB308]">
               Team
             </span>
           </h2>
@@ -26,11 +26,11 @@ export default function ManagementTeamSection() {
           
           {/* ================= LEFT COLUMN: ONKAR MARATHE ================= */}
           <div className="order-2 lg:order-1 lg:col-span-3 xl:col-span-3 flex flex-col justify-center text-left">
-            <h3 className="alpha-h3 font-bold text-[#FA5A16] tracking-tight leading-tight mb-1">
+            <h3 className="alpha-h3 font-bold text-[#EAB308] tracking-tight leading-tight mb-1">
               Onkar Marathe
             </h3>
             
-            <div className="text-[#FA5A16] font-medium text-sm sm:text-base mb-4 sm:mb-5 tracking-wide">
+            <div className="text-[#EAB308] font-medium text-sm sm:text-base mb-4 sm:mb-5 tracking-wide">
               Co-Founder
             </div>
             
@@ -66,11 +66,11 @@ export default function ManagementTeamSection() {
 
           {/* ================= RIGHT COLUMN: ABHIJIT ATRE ================= */}
           <div className="order-3 lg:order-3 lg:col-span-3 xl:col-span-3 flex flex-col justify-center text-left">
-            <h3 className="alpha-h3 font-bold text-[#FA5A16] tracking-tight leading-tight mb-1">
+            <h3 className="alpha-h3 font-bold text-[#EAB308] tracking-tight leading-tight mb-1">
               Abhijit Atre
             </h3>
             
-            <div className="text-[#FA5A16] font-medium text-sm sm:text-base mb-4 sm:mb-5 tracking-wide">
+            <div className="text-[#EAB308] font-medium text-sm sm:text-base mb-4 sm:mb-5 tracking-wide">
               Co-Founder
             </div>
             

@@ -415,7 +415,7 @@ export default function UploadCvModal({
         {/* Modal Header */}
         <div className="mb-4 pr-10">
           <div className="flex items-center gap-2">
-            <span className="text-[11px] font-extrabold uppercase tracking-wider text-[#FA5A16] px-2.5 py-0.5 rounded-full bg-orange-50 border border-orange-200/60 inline-flex items-center gap-1">
+            <span className="text-[11px] font-extrabold uppercase tracking-wider text-[#EAB308] px-2.5 py-0.5 rounded-full bg-yellow-50 border border-yellow-200/60 inline-flex items-center gap-1">
               <FileUp className="w-3 h-3" />
               <span>Admin Talent Center</span>
             </span>
@@ -447,7 +447,7 @@ export default function UploadCvModal({
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
-              <User className="w-3.5 h-3.5 text-[#FA5A16]" />
+              <User className="w-3.5 h-3.5 text-[#EAB308]" />
               <span>Single Candidate + CV</span>
             </button>
             <button
@@ -459,7 +459,7 @@ export default function UploadCvModal({
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
-              <Layers className="w-3.5 h-3.5 text-[#FA5A16]" />
+              <Layers className="w-3.5 h-3.5 text-[#EAB308]" />
               <span>Quick Batch CV Upload</span>
             </button>
           </div>
@@ -486,8 +486,8 @@ export default function UploadCvModal({
                     onClick={() => fileInputRef.current?.click()}
                     className={`border-2 border-dashed rounded-2xl p-6 text-center cursor-pointer transition-all ${
                       isDragOver
-                        ? 'border-[#FA5A16] bg-orange-50/70 scale-[1.01]'
-                        : 'border-slate-300 hover:border-[#FA5A16] hover:bg-orange-50/30'
+                        ? 'border-[#EAB308] bg-yellow-50/70 scale-[1.01]'
+                        : 'border-slate-300 hover:border-[#EAB308] hover:bg-yellow-50/30'
                     }`}
                   >
                     <input
@@ -501,11 +501,11 @@ export default function UploadCvModal({
                         }
                       }}
                     />
-                    <div className="w-12 h-12 rounded-2xl bg-orange-100 text-[#FA5A16] flex items-center justify-center mx-auto mb-2 shadow-xs">
+                    <div className="w-12 h-12 rounded-2xl bg-yellow-100 text-[#EAB308] flex items-center justify-center mx-auto mb-2 shadow-xs">
                       <UploadCloud className="w-6 h-6" />
                     </div>
                     <p className="text-xs sm:text-sm font-bold text-[#0B192C]">
-                      Drag & Drop CV file here, or <span className="text-[#FA5A16] underline">browse</span>
+                      Drag & Drop CV file here, or <span className="text-[#EAB308] underline">browse</span>
                     </p>
                     <p className="text-[11px] text-slate-400 mt-1">
                       Supports PDF, DOC, DOCX, PNG, JPG (up to 15MB)
@@ -514,7 +514,7 @@ export default function UploadCvModal({
                 ) : (
                   <div className="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 flex items-center justify-between gap-3">
                     <div className="flex items-center gap-3 overflow-hidden">
-                      <div className="w-10 h-10 rounded-xl bg-orange-100 text-[#FA5A16] flex items-center justify-center shrink-0">
+                      <div className="w-10 h-10 rounded-xl bg-yellow-100 text-[#EAB308] flex items-center justify-center shrink-0">
                         <FileText className="w-5 h-5" />
                       </div>
                       <div className="min-w-0">
@@ -581,7 +581,7 @@ export default function UploadCvModal({
                     value={candidateForm.firstName}
                     onChange={(e) => setCandidateForm({ ...candidateForm, firstName: e.target.value })}
                     placeholder="e.g. Rahul"
-                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
                 <div>
@@ -592,7 +592,7 @@ export default function UploadCvModal({
                     value={candidateForm.lastName}
                     onChange={(e) => setCandidateForm({ ...candidateForm, lastName: e.target.value })}
                     placeholder="e.g. Verma"
-                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
               </div>
@@ -603,7 +603,7 @@ export default function UploadCvModal({
                   <select
                     value={candidateForm.jobTitle}
                     onChange={(e) => setCandidateForm({ ...candidateForm, jobTitle: e.target.value })}
-                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] bg-white focus:ring-2 focus:ring-[#FA5A16] outline-none cursor-pointer"
+                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] bg-white focus:ring-2 focus:ring-[#EAB308] outline-none cursor-pointer"
                   >
                     {availablePositions.map(pos => (
                       <option key={pos} value={pos}>{pos}</option>
@@ -616,7 +616,7 @@ export default function UploadCvModal({
                   <select
                     value={candidateForm.stage}
                     onChange={(e) => setCandidateForm({ ...candidateForm, stage: e.target.value })}
-                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] bg-white focus:ring-2 focus:ring-[#FA5A16] outline-none cursor-pointer"
+                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] bg-white focus:ring-2 focus:ring-[#EAB308] outline-none cursor-pointer"
                   >
                     {PIPELINE_STAGES.map(s => (
                       <option key={s} value={s}>{s}</option>
@@ -634,7 +634,7 @@ export default function UploadCvModal({
                     value={candidateForm.customJobTitle}
                     onChange={(e) => setCandidateForm({ ...candidateForm, customJobTitle: e.target.value })}
                     placeholder="e.g. International Tax Manager"
-                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
               )}
@@ -647,7 +647,7 @@ export default function UploadCvModal({
                     value={candidateForm.email}
                     onChange={(e) => setCandidateForm({ ...candidateForm, email: e.target.value })}
                     placeholder="e.g. rahul@example.com"
-                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
                 <div>
@@ -657,7 +657,7 @@ export default function UploadCvModal({
                     value={candidateForm.phone}
                     onChange={(e) => setCandidateForm({ ...candidateForm, phone: e.target.value })}
                     placeholder="e.g. +91 98765 43210"
-                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
               </div>
@@ -670,7 +670,7 @@ export default function UploadCvModal({
                     value={candidateForm.city}
                     onChange={(e) => setCandidateForm({ ...candidateForm, city: e.target.value })}
                     placeholder="Mumbai"
-                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
                 <div>
@@ -682,7 +682,7 @@ export default function UploadCvModal({
                     value={candidateForm.experienceYears}
                     onChange={(e) => setCandidateForm({ ...candidateForm, experienceYears: e.target.value })}
                     placeholder="3.0"
-                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
                 <div>
@@ -694,7 +694,7 @@ export default function UploadCvModal({
                     value={candidateForm.currentCtc}
                     onChange={(e) => setCandidateForm({ ...candidateForm, currentCtc: e.target.value })}
                     placeholder="7.5"
-                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
               </div>
@@ -705,7 +705,7 @@ export default function UploadCvModal({
                   <select
                     value={candidateForm.source}
                     onChange={(e) => setCandidateForm({ ...candidateForm, source: e.target.value })}
-                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] bg-white focus:ring-2 focus:ring-[#FA5A16] outline-none cursor-pointer"
+                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] bg-white focus:ring-2 focus:ring-[#EAB308] outline-none cursor-pointer"
                   >
                     <option value="Admin Upload">Admin Upload (Direct)</option>
                     <option value="Referral">Referral</option>
@@ -719,8 +719,8 @@ export default function UploadCvModal({
 
                 {isReferralOrWhatsapp ? (
                   <div className="animate-fadeIn">
-                    <label className="block text-xs font-bold text-[#FA5A16] mb-1 flex items-center gap-1.5">
-                      <UserCheck className="w-3.5 h-3.5 text-[#FA5A16]" />
+                    <label className="block text-xs font-bold text-[#EAB308] mb-1 flex items-center gap-1.5">
+                      <UserCheck className="w-3.5 h-3.5 text-[#EAB308]" />
                       <span>By Whom *</span>
                     </label>
                     <input
@@ -729,7 +729,7 @@ export default function UploadCvModal({
                       value={candidateForm.referredBy}
                       onChange={(e) => setCandidateForm({ ...candidateForm, referredBy: e.target.value })}
                       placeholder={(candidateForm.source || '').toLowerCase().includes('whatsapp') ? "Person who sent via WhatsApp (e.g. Ramesh Patel)" : "Person who referred (e.g. Anand Sharma - Director)"}
-                      className="w-full px-3.5 py-2 rounded-xl border-2 border-orange-400 bg-orange-50/60 text-xs sm:text-sm text-[#0B192C] font-semibold focus:ring-2 focus:ring-[#FA5A16] focus:bg-white outline-none transition-all shadow-xs"
+                      className="w-full px-3.5 py-2 rounded-xl border-2 border-yellow-400 bg-yellow-50/60 text-xs sm:text-sm text-[#0B192C] font-semibold focus:ring-2 focus:ring-[#EAB308] focus:bg-white outline-none transition-all shadow-xs"
                     />
                   </div>
                 ) : (
@@ -740,7 +740,7 @@ export default function UploadCvModal({
                       value={candidateForm.currentEmployer}
                       onChange={(e) => setCandidateForm({ ...candidateForm, currentEmployer: e.target.value })}
                       placeholder="e.g. KPMG, Local CA Firm"
-                      className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                      className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                     />
                   </div>
                 )}
@@ -754,7 +754,7 @@ export default function UploadCvModal({
                     value={candidateForm.currentEmployer}
                     onChange={(e) => setCandidateForm({ ...candidateForm, currentEmployer: e.target.value })}
                     placeholder="e.g. KPMG, Local CA Firm"
-                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none"
                   />
                 </div>
               )}
@@ -766,7 +766,7 @@ export default function UploadCvModal({
                   value={candidateForm.coverNote}
                   onChange={(e) => setCandidateForm({ ...candidateForm, coverNote: e.target.value })}
                   placeholder="e.g. Strong in GST filings, recommended by senior partner, available for immediate interview..."
-                  className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs text-[#0B192C] focus:ring-2 focus:ring-[#FA5A16] outline-none resize-none"
+                  className="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs text-[#0B192C] focus:ring-2 focus:ring-[#EAB308] outline-none resize-none"
                 />
               </div>
 
@@ -775,7 +775,7 @@ export default function UploadCvModal({
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full py-3 rounded-xl bg-gradient-to-r from-[#FA5A16] to-[#FF7A3D] hover:from-[#E04808] hover:to-[#FA5A16] text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-orange-500/25 transition-all cursor-pointer flex items-center justify-center gap-2 disabled:opacity-60"
+                  className="w-full py-3 rounded-xl bg-gradient-to-r from-[#EAB308] to-[#FACC15] hover:from-[#CA8A04] hover:to-[#EAB308] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/25 transition-all cursor-pointer flex items-center justify-center gap-2 disabled:opacity-60"
                 >
                   {isSubmitting ? (
                     <>
@@ -815,7 +815,7 @@ export default function UploadCvModal({
                   <select
                     value={batchJobTitle}
                     onChange={(e) => setBatchJobTitle(e.target.value)}
-                    className="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold text-[#0B192C] bg-white focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold text-[#0B192C] bg-white focus:ring-2 focus:ring-[#EAB308] outline-none"
                   >
                     {availablePositions.filter(p => p !== 'Other (Specify Custom)').map(p => (
                       <option key={p} value={p}>{p}</option>
@@ -828,7 +828,7 @@ export default function UploadCvModal({
                   <select
                     value={batchStage}
                     onChange={(e) => setBatchStage(e.target.value)}
-                    className="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold text-[#0B192C] bg-white focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold text-[#0B192C] bg-white focus:ring-2 focus:ring-[#EAB308] outline-none"
                   >
                     {PIPELINE_STAGES.map(s => (
                       <option key={s} value={s}>{s}</option>
@@ -841,7 +841,7 @@ export default function UploadCvModal({
                   <select
                     value={batchSource}
                     onChange={(e) => setBatchSource(e.target.value)}
-                    className="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold text-[#0B192C] bg-white focus:ring-2 focus:ring-[#FA5A16] outline-none"
+                    className="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs font-bold text-[#0B192C] bg-white focus:ring-2 focus:ring-[#EAB308] outline-none"
                   >
                     <option value="Admin Upload">Admin Upload</option>
                     <option value="Referral">Referral</option>
@@ -855,8 +855,8 @@ export default function UploadCvModal({
               {/* If batch source is Referral or WhatsApp */}
               {isBatchReferralOrWhatsapp && (
                 <div className="animate-fadeIn">
-                  <label className="block text-xs font-bold text-[#FA5A16] mb-1 flex items-center gap-1.5">
-                    <UserCheck className="w-3.5 h-3.5 text-[#FA5A16]" />
+                  <label className="block text-xs font-bold text-[#EAB308] mb-1 flex items-center gap-1.5">
+                    <UserCheck className="w-3.5 h-3.5 text-[#EAB308]" />
                     <span>By Whom (Referred By / Sent By) *</span>
                   </label>
                   <input
@@ -865,7 +865,7 @@ export default function UploadCvModal({
                     value={batchReferredBy}
                     onChange={(e) => setBatchReferredBy(e.target.value)}
                     placeholder={(batchSource || '').toLowerCase().includes('whatsapp') ? "Name of person who sent via WhatsApp (e.g. Ramesh Patel)" : "Name of person who referred (e.g. Anand Sharma - Director)"}
-                    className="w-full px-3.5 py-2 rounded-xl border-2 border-orange-400 bg-orange-50/60 text-xs sm:text-sm text-[#0B192C] font-semibold focus:ring-2 focus:ring-[#FA5A16] focus:bg-white outline-none"
+                    className="w-full px-3.5 py-2 rounded-xl border-2 border-yellow-400 bg-yellow-50/60 text-xs sm:text-sm text-[#0B192C] font-semibold focus:ring-2 focus:ring-[#EAB308] focus:bg-white outline-none"
                   />
                 </div>
               )}
@@ -878,8 +878,8 @@ export default function UploadCvModal({
                 onClick={() => multiFileInputRef.current?.click()}
                 className={`border-2 border-dashed rounded-2xl p-6 text-center cursor-pointer transition-all ${
                   isDragOver
-                    ? 'border-[#FA5A16] bg-orange-50/70 scale-[1.01]'
-                    : 'border-slate-300 hover:border-[#FA5A16] hover:bg-orange-50/30'
+                    ? 'border-[#EAB308] bg-yellow-50/70 scale-[1.01]'
+                    : 'border-slate-300 hover:border-[#EAB308] hover:bg-yellow-50/30'
                 }`}
               >
                 <input
@@ -894,11 +894,11 @@ export default function UploadCvModal({
                     }
                   }}
                 />
-                <div className="w-12 h-12 rounded-2xl bg-orange-100 text-[#FA5A16] flex items-center justify-center mx-auto mb-2 shadow-xs">
+                <div className="w-12 h-12 rounded-2xl bg-yellow-100 text-[#EAB308] flex items-center justify-center mx-auto mb-2 shadow-xs">
                   <Layers className="w-6 h-6" />
                 </div>
                 <p className="text-xs sm:text-sm font-bold text-[#0B192C]">
-                  Drop multiple CV files here, or <span className="text-[#FA5A16] underline">browse files</span>
+                  Drop multiple CV files here, or <span className="text-[#EAB308] underline">browse files</span>
                 </p>
                 <p className="text-[11px] text-slate-400 mt-1">
                   Supports multiple PDFs, Word documents at once
@@ -923,7 +923,7 @@ export default function UploadCvModal({
                     {batchFiles.map((item, idx) => (
                       <div key={item.id} className="pt-1.5 first:pt-0 flex items-center justify-between gap-2 text-xs">
                         <div className="flex items-center gap-2 min-w-0">
-                          <FileText className="w-4 h-4 text-[#FA5A16] shrink-0" />
+                          <FileText className="w-4 h-4 text-[#EAB308] shrink-0" />
                           <span className="font-semibold text-slate-800 truncate" title={item.name}>
                             {item.name}
                           </span>
@@ -949,7 +949,7 @@ export default function UploadCvModal({
                     type="button"
                     disabled={isSubmitting}
                     onClick={handleBatchSubmit}
-                    className="w-full py-3 rounded-xl bg-[#FA5A16] hover:bg-[#E04808] text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-orange-500/25 transition-all cursor-pointer flex items-center justify-center gap-2 disabled:opacity-60"
+                    className="w-full py-3 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/25 transition-all cursor-pointer flex items-center justify-center gap-2 disabled:opacity-60"
                   >
                     {isSubmitting ? (
                       <>

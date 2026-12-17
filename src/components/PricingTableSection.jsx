@@ -78,7 +78,7 @@ export default function PricingTableSection({ onOpenModal }) {
                 }}
                 className={`w-full rounded-2xl border overflow-hidden shadow-sm transition-all duration-200 cursor-pointer ${
                   isCurrent
-                    ? 'bg-[#FAF5ED] border-[#FA5A16]/50 shadow-md'
+                    ? 'bg-[#FAF5ED] border-[#EAB308]/50 shadow-md'
                     : 'bg-white border-[#E8DEC8]'
                 }`}
               >
@@ -87,7 +87,7 @@ export default function PricingTableSection({ onOpenModal }) {
                   <div className="flex items-center gap-2">
                     <span
                       className={`w-2 h-2 rounded-full ${
-                        isCurrent ? 'bg-[#FA5A16]' : 'bg-[#A67C52]/40'
+                        isCurrent ? 'bg-[#EAB308]' : 'bg-[#A67C52]/40'
                       }`}
                     />
                     <span className="font-bold text-base text-[#0B192C]">
@@ -180,7 +180,7 @@ export default function PricingTableSection({ onOpenModal }) {
                     {/* Structure Name */}
                     <td className={`py-4 sm:py-5 px-5 sm:px-7 font-medium text-base sm:text-[17px] tracking-tight transition-colors duration-200 ${isCurrent ? 'text-[#8C6239] font-semibold' : 'text-slate-900 group-hover:text-[#8C6239]'}`}>
                       <div className="flex items-center gap-2.5">
-                        <span className={`w-2 h-2 rounded-full transition-all duration-200 ${isCurrent ? 'bg-[#FA5A16] scale-100 opacity-100' : 'bg-transparent scale-50 opacity-0'}`} />
+                        <span className={`w-2 h-2 rounded-full transition-all duration-200 ${isCurrent ? 'bg-[#EAB308] scale-100 opacity-100' : 'bg-transparent scale-50 opacity-0'}`} />
                         <span>{row.name}</span>
                       </div>
                     </td>
@@ -215,7 +215,7 @@ export default function PricingTableSection({ onOpenModal }) {
         <div className="mt-8 sm:mt-10 text-center w-full sm:w-auto">
           <button
             onClick={onOpenModal}
-            className="w-full sm:w-auto px-7 py-3 sm:px-9 sm:py-3.5 rounded-xl bg-gradient-to-r from-[#FF8A00] to-[#E66B00] hover:from-[#FF9500] hover:to-[#FF7A00] text-white font-bold text-sm sm:text-base tracking-wide shadow-lg shadow-orange-500/25 hover:shadow-orange-500/35 transition-all duration-200 transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer"
+            className="w-full sm:w-auto px-7 py-3 sm:px-9 sm:py-3.5 rounded-xl bg-gradient-to-r from-[#FACC15] to-[#CA8A04] hover:from-[#FDE047] hover:to-[#EAB308] text-[#0B192C] font-bold text-sm sm:text-base tracking-wide shadow-lg shadow-yellow-500/25 hover:shadow-yellow-500/35 transition-all duration-200 transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer"
           >
             Get Started with Your Package
           </button>

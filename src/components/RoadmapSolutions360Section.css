@@ -39,7 +39,7 @@
   transform: translate(-50%, -50%);
   width: 750px;
   height: 550px;
-  background: radial-gradient(circle, rgba(250, 90, 22, 0.16) 0%, rgba(250, 90, 22, 0.03) 50%, transparent 70%);
+  background: radial-gradient(circle, rgba(234, 179, 8, 0.16) 0%, rgba(234, 179, 8, 0.03) 50%, transparent 70%);
   border-radius: 50%;
   filter: blur(60px);
   pointer-events: none;
@@ -166,31 +166,31 @@
   transform: translateY(-3px) scale(1.03);
   box-shadow: 
     0 12px 28px rgba(0, 0, 0, 0.45),
-    0 0 0 3px #FA5A16;
+    0 0 0 3px #EAB308;
   color: #000000;
 }
 
 .branding-pill-white.is-active {
   transform: translateY(-2px) scale(1.04);
   box-shadow: 
-    0 0 0 4px #FA5A16,
-    0 12px 30px rgba(250, 90, 22, 0.45);
+    0 0 0 4px #EAB308,
+    0 12px 30px rgba(234, 179, 8, 0.45);
 }
 
 /* Orange Pill (Reference: Brochure Design, Flyer, Package Design, Ad Campaign) */
 .branding-pill-orange {
-  background: #FA5A16;
+  background: #EAB308;
   color: #FFFFFF;
   box-shadow: 
-    0 8px 24px -4px rgba(250, 90, 22, 0.5),
-    0 0 0 1px rgba(250, 90, 22, 0.6);
+    0 8px 24px -4px rgba(234, 179, 8, 0.5),
+    0 0 0 1px rgba(234, 179, 8, 0.6);
 }
 
 .branding-pill-orange:hover {
   transform: translateY(-3px) scale(1.03);
-  background: #E04808;
+  background: #CA8A04;
   box-shadow: 
-    0 14px 32px -4px rgba(250, 90, 22, 0.65),
+    0 14px 32px -4px rgba(234, 179, 8, 0.65),
     0 0 0 3px #FFFFFF;
 }
 
@@ -198,22 +198,22 @@
   transform: translateY(-2px) scale(1.04);
   box-shadow: 
     0 0 0 4px #FFFFFF,
-    0 14px 35px rgba(250, 90, 22, 0.7);
+    0 14px 35px rgba(234, 179, 8, 0.7);
 }
 
 /* Bottom Center Action Pill (Reference: Ad Campaign) */
 .branding-pill-center {
   max-width: 420px;
-  background: linear-gradient(135deg, #FF7033 0%, #FA5A16 100%);
+  background: linear-gradient(135deg, #EAB308 0%, #EAB308 100%);
   box-shadow: 
-    0 10px 28px -4px rgba(250, 90, 22, 0.55),
+    0 10px 28px -4px rgba(234, 179, 8, 0.55),
     0 0 0 2px rgba(255, 255, 255, 0.25);
 }
 
 .branding-pill-center:hover {
   transform: translateY(-3px) scale(1.03);
   box-shadow: 
-    0 16px 36px -4px rgba(250, 90, 22, 0.7),
+    0 16px 36px -4px rgba(234, 179, 8, 0.7),
     0 0 0 3px #FFFFFF;
 }
 
@@ -249,11 +249,11 @@
   max-width: 840px;
   max-height: 88vh;
   background: linear-gradient(165deg, #131F32 0%, #0E1726 55%, #080E18 100%);
-  border: 2px solid #FA5A16;
+  border: 2px solid #EAB308;
   border-radius: 1.5rem;
   box-shadow: 
     0 25px 60px -15px rgba(0, 0, 0, 0.95),
-    0 0 40px rgba(250, 90, 22, 0.35);
+    0 0 40px rgba(234, 179, 8, 0.35);
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -296,9 +296,9 @@
   width: 44px;
   height: 44px;
   border-radius: 0.85rem;
-  background: rgba(250, 90, 22, 0.18);
-  border: 1.5px solid rgba(250, 90, 22, 0.4);
-  color: #FA5A16;
+  background: rgba(234, 179, 8, 0.18);
+  border: 1.5px solid rgba(234, 179, 8, 0.4);
+  color: #EAB308;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -321,7 +321,7 @@
 .roadmap-modal-badge {
   font-size: 0.72rem;
   font-weight: 700;
-  color: #FA5A16;
+  color: #EAB308;
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }
@@ -341,8 +341,8 @@
 }
 
 .roadmap-modal-close-btn:hover {
-  background: #FA5A16;
-  border-color: #FA5A16;
+  background: #EAB308;
+  border-color: #EAB308;
   transform: scale(1.08);
 }
 
@@ -377,14 +377,14 @@
 
 .roadmap-modal-nav-btn:hover {
   color: #FFFFFF;
-  border-color: #FA5A16;
+  border-color: #EAB308;
 }
 
 .roadmap-modal-nav-btn.active {
   color: #FFFFFF;
-  background: #FA5A16;
-  border-color: #FA5A16;
-  box-shadow: 0 2px 10px rgba(250, 90, 22, 0.4);
+  background: #EAB308;
+  border-color: #EAB308;
+  box-shadow: 0 2px 10px rgba(234, 179, 8, 0.4);
 }
 
 .roadmap-modal-body {
@@ -407,7 +407,7 @@
   background: rgba(255, 255, 255, 0.04);
 }
 .roadmap-modal-body::-webkit-scrollbar-thumb {
-  background: #FA5A16;
+  background: #EAB308;
   border-radius: 6px;
 }
 
@@ -424,7 +424,7 @@
 }
 
 .roadmap-bullet-dot {
-  color: #FA5A16;
+  color: #EAB308;
   font-size: 1.15rem;
   font-weight: 900;
   line-height: 1;
@@ -439,7 +439,7 @@
   gap: 0.5rem;
   font-size: 0.95rem;
   font-weight: 900;
-  color: #FA5A16;
+  color: #EAB308;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   margin-bottom: 0.65rem;
@@ -468,7 +468,7 @@
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background: #FA5A16;
+  background: #EAB308;
   color: #FFFFFF;
   font-size: 0.875rem;
   font-weight: 800;
@@ -476,12 +476,12 @@
   border-radius: 9999px;
   cursor: pointer;
   border: none;
-  box-shadow: 0 4px 16px rgba(250, 90, 22, 0.4);
+  box-shadow: 0 4px 16px rgba(234, 179, 8, 0.4);
   transition: all 0.25s ease;
 }
 
 .roadmap-cta-btn:hover {
-  background: #E04808;
+  background: #CA8A04;
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(250, 90, 22, 0.55);
+  box-shadow: 0 8px 24px rgba(234, 179, 8, 0.55);
 }

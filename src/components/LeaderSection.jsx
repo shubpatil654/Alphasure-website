@@ -103,7 +103,7 @@ function LeaderCard({ leader }) {
               : 'lg:-translate-x-12 translate-y-4 opacity-0'
           }`}
         >
-          <h3 className="alpha-h3 font-semibold text-[#FA5A16] tracking-tight mb-1">
+          <h3 className="alpha-h3 font-semibold text-[#EAB308] tracking-tight mb-1">
             {leader.name}
           </h3>
           <div className="text-slate-500 font-semibold text-sm sm:text-base tracking-wide">
@@ -187,7 +187,7 @@ export default function LeaderSection() {
         <div ref={headerRef} className="text-center mb-10 sm:mb-12 lg:mb-14">
           <h2 className="alpha-h2 font-bold text-[#1B2A4A] tracking-tight">
             Hear from{' '}
-            <span className="relative inline-block text-[#FA5A16]">
+            <span className="relative inline-block text-[#EAB308]">
               Our Leaders
             </span>
           </h2>

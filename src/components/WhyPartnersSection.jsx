@@ -14,10 +14,10 @@ export default function WhyPartnersSection() {
       badgeX: '75.1%',
       badgeY: '17.6%',
       hitbox: { top: '2%', left: '71%', width: '28%', height: '23%' },
-      iconBg: 'bg-[#FFF0E6]',
-      iconBorder: 'border-[#FED7AA]',
-      iconColor: 'text-[#FA5A16]',
-      glowColor: 'bg-orange-500/20 ring-4 ring-orange-500/35 shadow-[0_0_24px_rgba(250,90,22,0.4)]',
+      iconBg: 'bg-[#FEF9C3]',
+      iconBorder: 'border-[#FEF08A]',
+      iconColor: 'text-[#EAB308]',
+      glowColor: 'bg-yellow-500/20 ring-4 ring-yellow-500/35 shadow-[0_0_24px_rgba(234, 179, 8,0.4)]',
     },
     {
       id: 'reliability',
@@ -53,10 +53,10 @@ export default function WhyPartnersSection() {
       badgeX: '75.2%',
       badgeY: '85.2%',
       hitbox: { top: '74%', left: '71%', width: '28%', height: '24%' },
-      iconBg: 'bg-[#FFF5ED]',
-      iconBorder: 'border-[#FDBA74]',
-      iconColor: 'text-[#EA580C]',
-      glowColor: 'bg-amber-500/20 ring-4 ring-amber-500/35 shadow-[0_0_24px_rgba(234,88,12,0.4)]',
+      iconBg: 'bg-[#FEFCE8]',
+      iconBorder: 'border-[#FDE047]',
+      iconColor: 'text-[#CA8A04]',
+      glowColor: 'bg-amber-500/20 ring-4 ring-amber-500/35 shadow-[0_0_24px_rgba(202, 138, 4,0.4)]',
     }
   ];
 

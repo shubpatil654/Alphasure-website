@@ -80,7 +80,7 @@ export default function ControllerProvidesSection({ onOpenModal }) {
             What a{' '}
             <span className="whitespace-nowrap">
               <span className="text-slate-900">Controller</span>{' '}
-              <span className="relative inline-block text-[#FA5A16]">
+              <span className="relative inline-block text-[#EAB308]">
                 Provides
               </span>
             </span>
@@ -140,7 +140,7 @@ export default function ControllerProvidesSection({ onOpenModal }) {
                 {/* Content Container */}
                 <div className="relative z-10 flex flex-col items-center justify-center max-w-[320px] lg:max-w-[340px]">
                   {/* Item Title - 2 Line Display */}
-                  <h3 className="text-xl sm:text-2xl md:text-[22px] lg:text-[25px] font-black text-slate-950 tracking-tight leading-snug group-hover:text-[#FA5A16] group-hover:scale-[1.02] transition-all duration-200 drop-shadow-[0_1px_2px_rgba(255,255,255,0.9)]">
+                  <h3 className="text-xl sm:text-2xl md:text-[22px] lg:text-[25px] font-black text-slate-950 tracking-tight leading-snug group-hover:text-[#EAB308] group-hover:scale-[1.02] transition-all duration-200 drop-shadow-[0_1px_2px_rgba(255,255,255,0.9)]">
                     <span>{item.titleLine1}</span>
                     <br />
                     <span>{item.titleLine2}</span>
@@ -196,7 +196,7 @@ export default function ControllerProvidesSection({ onOpenModal }) {
                 {/* Content Container */}
                 <div className="relative z-10 flex flex-col items-center justify-center max-w-[340px] lg:max-w-[360px]">
                   {/* Item Title - 2 Line Display */}
-                  <h3 className="text-xl sm:text-2xl md:text-[22px] lg:text-[25px] font-black text-slate-950 tracking-tight leading-snug group-hover:text-[#FA5A16] group-hover:scale-[1.02] transition-all duration-200 drop-shadow-[0_1px_2px_rgba(255,255,255,0.9)]">
+                  <h3 className="text-xl sm:text-2xl md:text-[22px] lg:text-[25px] font-black text-slate-950 tracking-tight leading-snug group-hover:text-[#EAB308] group-hover:scale-[1.02] transition-all duration-200 drop-shadow-[0_1px_2px_rgba(255,255,255,0.9)]">
                     <span>{item.titleLine1}</span>
                     <br />
                     <span>{item.titleLine2}</span>

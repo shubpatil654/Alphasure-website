@@ -56,7 +56,7 @@ export default function GstTdsWhyMattersSection({ onOpenModal }) {
             Why Timely{' '}
             <span className="whitespace-nowrap">
               <span className="text-slate-900">Compliance</span>{' '}
-              <span className="relative inline-block text-[#FA5A16]">
+              <span className="relative inline-block text-[#EAB308]">
                 Matters
               </span>
             </span>
@@ -93,7 +93,7 @@ export default function GstTdsWhyMattersSection({ onOpenModal }) {
               >
                 <div className="relative z-10 flex flex-col items-center justify-center max-w-[340px]">
                   {/* Point Title */}
-                  <h3 className="text-xl sm:text-2xl md:text-[23px] lg:text-[25px] font-bold text-slate-900 tracking-tight leading-snug group-hover:text-[#FA5A16] group-hover:scale-[1.015] transition-all duration-200">
+                  <h3 className="text-xl sm:text-2xl md:text-[23px] lg:text-[25px] font-bold text-slate-900 tracking-tight leading-snug group-hover:text-[#EAB308] group-hover:scale-[1.015] transition-all duration-200">
                     {item.title}
                   </h3>
                 </div>
@@ -127,7 +127,7 @@ export default function GstTdsWhyMattersSection({ onOpenModal }) {
               >
                 <div className="relative z-10 flex flex-col items-center justify-center max-w-[360px]">
                   {/* Point Title */}
-                  <h3 className="text-xl sm:text-2xl md:text-[23px] lg:text-[25px] font-bold text-slate-900 tracking-tight leading-snug group-hover:text-[#FA5A16] group-hover:scale-[1.015] transition-all duration-200">
+                  <h3 className="text-xl sm:text-2xl md:text-[23px] lg:text-[25px] font-bold text-slate-900 tracking-tight leading-snug group-hover:text-[#EAB308] group-hover:scale-[1.015] transition-all duration-200">
                     {item.title}
                   </h3>
                 </div>

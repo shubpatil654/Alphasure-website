@@ -49,7 +49,7 @@ export default function FaqPage({ onOpenModal }) {
       case 'General & Security':
         return 'bg-sky-50 text-sky-800 border-sky-200/80';
       default:
-        return 'bg-orange-50 text-[#FA5A16] border-orange-200/80';
+        return 'bg-yellow-50 text-[#EAB308] border-yellow-200/80';
     }
   };
 
@@ -111,7 +111,7 @@ export default function FaqPage({ onOpenModal }) {
                     onClick={() => setSelectedCategory(cat)}
                     className={`px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-xl text-xs sm:text-sm font-bold tracking-wide whitespace-nowrap transition-all duration-200 cursor-pointer flex items-center gap-2 shrink-0 ${
                       isActive
-                        ? 'bg-[#FA5A16] text-white shadow-lg shadow-orange-500/25 scale-[1.02]'
+                        ? 'bg-[#EAB308] text-[#0B192C] shadow-lg shadow-yellow-500/25 scale-[1.02]'
                         : 'bg-white/10 text-white/80 hover:bg-white/20 hover:text-white border border-white/10'
                     }`}
                   >
@@ -134,7 +134,7 @@ export default function FaqPage({ onOpenModal }) {
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="Search questions or keywords..."
-                className="w-full pl-10 pr-8 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#FA5A16] focus:border-transparent transition-all"
+                className="w-full pl-10 pr-8 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-[#EAB308] focus:border-transparent transition-all"
               />
               {searchQuery && (
                 <button
@@ -176,7 +176,7 @@ export default function FaqPage({ onOpenModal }) {
               {filteredFaqs.length > 0 && (
                 <button
                   onClick={toggleAll}
-                  className="text-xs font-bold text-[#FA5A16] hover:text-[#E04808] px-3 py-1.5 rounded-lg bg-orange-50 hover:bg-orange-100/80 transition-colors cursor-pointer flex items-center gap-1.5"
+                  className="text-xs font-bold text-[#EAB308] hover:text-[#CA8A04] px-3 py-1.5 rounded-lg bg-yellow-50 hover:bg-yellow-100/80 transition-colors cursor-pointer flex items-center gap-1.5"
                 >
                   {allFilteredOpen ? (
                     <>
@@ -197,7 +197,7 @@ export default function FaqPage({ onOpenModal }) {
           {/* Empty Search State */}
           {filteredFaqs.length === 0 ? (
             <div className="text-center py-16 px-4 bg-white rounded-3xl border border-slate-200/80 max-w-lg mx-auto shadow-sm">
-              <div className="w-14 h-14 mx-auto rounded-full bg-orange-50 flex items-center justify-center text-[#FA5A16] mb-4">
+              <div className="w-14 h-14 mx-auto rounded-full bg-yellow-50 flex items-center justify-center text-[#EAB308] mb-4">
                 <Search className="w-7 h-7" />
               </div>
               <h3 className="text-lg font-bold text-[#0B192C]">No questions found</h3>
@@ -209,7 +209,7 @@ export default function FaqPage({ onOpenModal }) {
                   setSearchQuery('');
                   setSelectedCategory('All');
                 }}
-                className="px-5 py-2.5 rounded-xl bg-[#0B192C] text-white text-xs font-bold hover:bg-[#FA5A16] transition-colors cursor-pointer"
+                className="px-5 py-2.5 rounded-xl bg-[#0B192C] text-white text-xs font-bold hover:bg-[#EAB308] hover:text-[#0B192C] transition-colors cursor-pointer"
               >
                 Reset Filters
               </button>
@@ -228,7 +228,7 @@ export default function FaqPage({ onOpenModal }) {
                     onClick={() => toggleFaq(item.id)}
                     className={`group relative w-full bg-white/95 hover:bg-white rounded-2xl p-4 sm:p-5 border transition-all duration-300 ease-out cursor-pointer hover:shadow-lg hover:-translate-y-0.5 ${
                       isOpen
-                        ? 'border-[#FA5A16]/50 shadow-[0_12px_32px_rgba(250,90,22,0.10)] bg-white'
+                        ? 'border-[#EAB308]/50 shadow-[0_12px_32px_rgba(234, 179, 8,0.10)] bg-white'
                         : 'border-slate-200/90 shadow-sm hover:border-slate-300'
                     }`}
                   >
@@ -257,7 +257,7 @@ export default function FaqPage({ onOpenModal }) {
                         {/* Question Title & Expand Icon */}
                         <div className="flex items-start justify-between gap-3">
                           <h3 className={`text-sm sm:text-base font-bold tracking-tight transition-colors leading-snug ${
-                            isOpen ? 'text-[#FA5A16]' : 'text-[#1B2A4A] group-hover:text-[#FA5A16]'
+                            isOpen ? 'text-[#EAB308]' : 'text-[#1B2A4A] group-hover:text-[#EAB308]'
                           }`}>
                             {item.question}
                           </h3>
@@ -267,8 +267,8 @@ export default function FaqPage({ onOpenModal }) {
                             aria-label={isOpen ? "Collapse answer" : "Expand answer"}
                             className={`w-7 h-7 sm:w-8 sm:h-8 rounded-full flex items-center justify-center shrink-0 transition-all duration-300 ${
                               isOpen 
-                                ? 'bg-[#FA5A16] text-white shadow-md rotate-180' 
-                                : 'bg-slate-100 text-slate-600 group-hover:bg-[#FA5A16] group-hover:text-white border border-slate-200 rotate-0'
+                                ? 'bg-[#EAB308] text-[#0B192C] shadow-md rotate-180' 
+                                : 'bg-slate-100 text-slate-600 group-hover:bg-[#EAB308] group-hover:text-white border border-slate-200 rotate-0'
                             }`}
                           >
                             {isOpen ? <Minus size={15} strokeWidth={2.5} /> : <Plus size={15} strokeWidth={2.5} />}
@@ -287,7 +287,7 @@ export default function FaqPage({ onOpenModal }) {
                                 item.answerParts.map((part, idx) => (
                                   <span
                                     key={idx}
-                                    className={part.highlight ? "text-[#FA5A16] font-extrabold" : ""}
+                                    className={part.highlight ? "text-[#EAB308] font-extrabold" : ""}
                                   >
                                     {part.text}
                                   </span>
@@ -330,7 +330,7 @@ export default function FaqPage({ onOpenModal }) {
             <div className="z-10 shrink-0">
               <button
                 onClick={onOpenModal}
-                className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-8 py-3.5 rounded-xl bg-[#FA5A16] hover:bg-[#E04808] text-white font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-orange-500/25 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
+                className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-8 py-3.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/25 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
               >
                 Ask an Expert
               </button>

@@ -749,7 +749,7 @@ export default function PricingSection({ onOpenModal, structureType = 'pvt-ltd',
             Transparent Pricing.{' '}
             <span className="whitespace-nowrap">
               <span className="text-[#0F172A]">No</span>{' '}
-              <span className="relative inline-block text-[#FA5A16]">
+              <span className="relative inline-block text-[#EAB308]">
                 Surprises
               </span>
             </span>

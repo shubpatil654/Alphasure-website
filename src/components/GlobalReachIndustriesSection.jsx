@@ -173,7 +173,7 @@ export default function GlobalReachIndustriesSection() {
     >
       {/* Subtle deep ambient glow */}
       <div
-        className="pointer-events-none absolute -top-28 left-1/4 w-[420px] h-[420px] rounded-full bg-[#FA5A16]/[0.06] blur-[120px]"
+        className="pointer-events-none absolute -top-28 left-1/4 w-[420px] h-[420px] rounded-full bg-[#EAB308]/[0.06] blur-[120px]"
         aria-hidden="true"
       />
       <div
@@ -208,7 +208,7 @@ export default function GlobalReachIndustriesSection() {
                     <path
                       key={country.code}
                       d={getArcPath(country)}
-                      stroke="#FA5A16"
+                      stroke="#EAB308"
                       strokeWidth={activeCode === country.code ? '2' : '1.15'}
                       strokeDasharray="4 4"
                       strokeOpacity={isHighlighted ? (activeCode === country.code ? 0.9 : 0.35) : 0.14}
@@ -247,7 +247,7 @@ export default function GlobalReachIndustriesSection() {
                   >
                     {/* Pulsing Orange Radar Ring */}
                     <span
-                      className={`absolute inset-0 m-auto rounded-full bg-[#FA5A16] pointer-events-none ${
+                      className={`absolute inset-0 m-auto rounded-full bg-[#EAB308] pointer-events-none ${
                         isActive
                           ? 'w-7 h-7 opacity-40 animate-ping'
                           : 'w-5 h-5 opacity-25'
@@ -256,10 +256,10 @@ export default function GlobalReachIndustriesSection() {
 
                     {/* Pin Marker */}
                     <span
-                      className={`relative flex items-center justify-center rounded-full border-2 border-[#0C1424] shadow-[0_0_14px_rgba(250,90,22,0.75)] transition-all duration-200 ${
+                      className={`relative flex items-center justify-center rounded-full border-2 border-[#0C1424] shadow-[0_0_14px_rgba(234, 179, 8,0.75)] transition-all duration-200 ${
                         isActive
-                          ? 'w-5 h-5 bg-[#FA5A16] ring-2 ring-white/80'
-                          : 'w-3.5 h-3.5 bg-[#FA5A16] group-hover:w-4 group-hover:h-4'
+                          ? 'w-5 h-5 bg-[#EAB308] ring-2 ring-white/80'
+                          : 'w-3.5 h-3.5 bg-[#EAB308] group-hover:w-4 group-hover:h-4'
                       }`}
                     >
                       <MapPin
@@ -297,7 +297,7 @@ export default function GlobalReachIndustriesSection() {
               <span className="block lg:whitespace-nowrap">
                 Across Industries. Across Borders.
               </span>
-              <span className="block text-[#FA5A16] mt-0.5">
+              <span className="block text-[#EAB308] mt-0.5">
                 One Trusted Partner.
               </span>
             </h2>
@@ -325,24 +325,24 @@ export default function GlobalReachIndustriesSection() {
 
             {/* Bottom Key Metrics Styled Directly After Reference Theme (Orange Top Bar + Bold White Stat) */}
             <div className="flex flex-wrap items-start justify-center lg:justify-start gap-12 sm:gap-16 lg:gap-20 mt-6 sm:mt-7 pt-5 sm:pt-6 border-t border-white/[0.08]">
-              {/* Stat 1: 100+ Team */}
+              {/* Stat 1: 100+ People */}
               <div className="flex flex-col items-center lg:items-start">
                 <span
-                  className="w-12 h-[3.5px] rounded-full bg-[#FA5A16] mb-2.5"
+                  className="w-12 h-[3.5px] rounded-full bg-[#EAB308] mb-2.5"
                   aria-hidden="true"
                 />
                 <div className="text-4xl sm:text-5xl xl:text-[52px] font-extrabold text-white tracking-tight leading-none">
                   100+
                 </div>
                 <div className="text-sm sm:text-base lg:text-[17px] font-bold text-slate-200 mt-2">
-                  Team
+                  People
                 </div>
               </div>
 
               {/* Stat 2: 11+ Years in Business */}
               <div className="flex flex-col items-center lg:items-start">
                 <span
-                  className="w-12 h-[3.5px] rounded-full bg-[#FA5A16] mb-2.5"
+                  className="w-12 h-[3.5px] rounded-full bg-[#EAB308] mb-2.5"
                   aria-hidden="true"
                 />
                 <div className="text-4xl sm:text-5xl xl:text-[52px] font-extrabold text-white tracking-tight leading-none">

@@ -92,7 +92,7 @@ export default function PricingCalculatorSection({ onOpenModal }) {
       id="periodic-accounting-pricing"
     >
       {/* Background Decorative Ambient Radial Glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] bg-orange-500/10 rounded-full blur-3xl pointer-events-none"></div>
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] bg-yellow-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
       {/* Dark Grid Background Photo Layer */}
       <div className="absolute inset-0 z-0 pointer-events-none opacity-40">
@@ -107,8 +107,8 @@ export default function PricingCalculatorSection({ onOpenModal }) {
         
         {/* ================= SECTION HEADING: "Periodic accounting" ================= */}
         <div className="text-center max-w-4xl mx-auto mb-10 sm:mb-12 lg:mb-14">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-orange-500/15 border border-orange-500/30 text-[#FA5A16] alpha-eyebrow mb-3 sm:mb-4 shadow-xs">
-            <Calculator className="w-4 h-4 text-[#FA5A16]" />
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-yellow-500/15 border border-yellow-500/30 text-[#EAB308] alpha-eyebrow mb-3 sm:mb-4 shadow-xs">
+            <Calculator className="w-4 h-4 text-[#EAB308]" />
             <span>PRICING CALCULATOR</span>
           </div>
           <h2 className="alpha-h2 font-bold text-white tracking-tight capitalize">
@@ -128,14 +128,14 @@ export default function PricingCalculatorSection({ onOpenModal }) {
               {/* Dropdown 1: Choose Frequency */}
               <div className="flex flex-col space-y-3">
                 <label className="text-sm sm:text-base font-black text-white uppercase tracking-wider flex items-center gap-2 h-7">
-                  <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#FA5A16] text-white flex items-center justify-center text-xs font-bold shrink-0">1</span>
+                  <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#EAB308] text-[#0B192C] flex items-center justify-center text-xs font-bold shrink-0">1</span>
                   <span>Choose Frequency</span>
                 </label>
                 <div className="relative">
                   <select
                     value={billingCycle}
                     onChange={(e) => handleBillingCycleChange(e.target.value)}
-                    className="w-full bg-[#0D1527] hover:bg-[#111C35] text-white font-bold text-sm sm:text-base md:text-lg py-3.5 sm:py-4 pl-4 pr-10 rounded-2xl border-2 border-slate-700 hover:border-slate-500 focus:border-[#FA5A16] focus:ring-2 focus:ring-[#FA5A16]/20 outline-none transition-all cursor-pointer appearance-none shadow-xs"
+                    className="w-full bg-[#0D1527] hover:bg-[#111C35] text-white font-bold text-sm sm:text-base md:text-lg py-3.5 sm:py-4 pl-4 pr-10 rounded-2xl border-2 border-slate-700 hover:border-slate-500 focus:border-[#EAB308] focus:ring-2 focus:ring-[#EAB308]/20 outline-none transition-all cursor-pointer appearance-none shadow-xs"
                   >
                     <option value="monthly" className="bg-[#0D1527] text-white">Monthly</option>
                     <option value="annually" className="bg-[#0D1527] text-white">Annually</option>
@@ -152,14 +152,14 @@ export default function PricingCalculatorSection({ onOpenModal }) {
               {/* Dropdown 2: Choose City Type */}
               <div className="flex flex-col space-y-3">
                 <label className="text-sm sm:text-base font-black text-white uppercase tracking-wider flex items-center gap-2 h-7">
-                  <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#FA5A16] text-white flex items-center justify-center text-xs font-bold shrink-0">2</span>
+                  <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#EAB308] text-[#0B192C] flex items-center justify-center text-xs font-bold shrink-0">2</span>
                   <span>Choose City Type</span>
                 </label>
                 <div className="relative">
                   <select
                     value={cityTier}
                     onChange={(e) => setCityTier(e.target.value)}
-                    className="w-full bg-[#0D1527] hover:bg-[#111C35] text-white font-bold text-sm sm:text-base md:text-lg py-3.5 sm:py-4 pl-4 pr-10 rounded-2xl border-2 border-slate-700 hover:border-slate-500 focus:border-[#FA5A16] focus:ring-2 focus:ring-[#FA5A16]/20 outline-none transition-all cursor-pointer appearance-none shadow-xs"
+                    className="w-full bg-[#0D1527] hover:bg-[#111C35] text-white font-bold text-sm sm:text-base md:text-lg py-3.5 sm:py-4 pl-4 pr-10 rounded-2xl border-2 border-slate-700 hover:border-slate-500 focus:border-[#EAB308] focus:ring-2 focus:ring-[#EAB308]/20 outline-none transition-all cursor-pointer appearance-none shadow-xs"
                   >
                     <option value="tier1" className="bg-[#0D1527] text-white">Tier 1</option>
                     <option value="tier2" className="bg-[#0D1527] text-white">Tier 2</option>
@@ -176,14 +176,14 @@ export default function PricingCalculatorSection({ onOpenModal }) {
               {/* Dropdown 3: No. of transactions per month/year */}
               <div className="flex flex-col space-y-3">
                 <label className="text-sm sm:text-base font-black text-white tracking-wider flex items-center gap-2 h-7">
-                  <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#FA5A16] text-white flex items-center justify-center text-xs font-bold shrink-0">3</span>
+                  <span className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#EAB308] text-[#0B192C] flex items-center justify-center text-xs font-bold shrink-0">3</span>
                   <span className="uppercase">No. of transactions per month/year</span>
                 </label>
                 <div className="relative">
                   <select
                     value={transactions}
                     onChange={(e) => setTransactions(e.target.value)}
-                    className="w-full bg-[#0D1527] hover:bg-[#111C35] text-white font-bold text-sm sm:text-base md:text-lg py-3.5 sm:py-4 pl-4 pr-10 rounded-2xl border-2 border-slate-700 hover:border-slate-500 focus:border-[#FA5A16] focus:ring-2 focus:ring-[#FA5A16]/20 outline-none transition-all cursor-pointer appearance-none shadow-xs"
+                    className="w-full bg-[#0D1527] hover:bg-[#111C35] text-white font-bold text-sm sm:text-base md:text-lg py-3.5 sm:py-4 pl-4 pr-10 rounded-2xl border-2 border-slate-700 hover:border-slate-500 focus:border-[#EAB308] focus:ring-2 focus:ring-[#EAB308]/20 outline-none transition-all cursor-pointer appearance-none shadow-xs"
                   >
                     {billingCycle === 'annually' ? (
                       <>
@@ -217,7 +217,7 @@ export default function PricingCalculatorSection({ onOpenModal }) {
             <div className="pt-3 sm:pt-4 flex flex-col sm:flex-row items-center justify-center gap-4 border-t border-slate-700/70">
               <button
                 type="submit"
-                className="w-full sm:w-auto px-10 py-4 sm:px-12 sm:py-4.5 rounded-2xl bg-gradient-to-r from-[#FF8A00] via-[#FF7A00] to-[#E66B00] hover:from-[#FF9500] hover:to-[#FF6B00] text-white font-black text-base sm:text-lg tracking-wide shadow-xl hover:shadow-[#FF8A00]/40 transition-all duration-300 transform hover:scale-[1.02] active:scale-95 cursor-pointer flex items-center justify-center gap-2.5"
+                className="w-full sm:w-auto px-10 py-4 sm:px-12 sm:py-4.5 rounded-2xl bg-gradient-to-r from-[#FACC15] via-[#EAB308] to-[#CA8A04] hover:from-[#FDE047] hover:to-[#EAB308] text-[#0B192C] font-black text-base sm:text-lg tracking-wide shadow-xl hover:shadow-[#FACC15]/40 transition-all duration-300 transform hover:scale-[1.02] active:scale-95 cursor-pointer flex items-center justify-center gap-2.5"
               >
                 <span>Show Pricing</span>
                 <ArrowRight className="w-5 h-5" />
@@ -248,11 +248,11 @@ export default function PricingCalculatorSection({ onOpenModal }) {
               {/* Top Banner: Selected Filter Summary Pills (In new order: Frequency -> City -> Transactions) */}
               <div className="bg-[#0D1527] px-6 sm:px-8 py-4.5 border-b border-slate-700/80 flex flex-wrap items-center justify-between gap-3">
                 <div className="flex items-center gap-2.5">
-                  <div className="w-7 h-7 rounded-full bg-[#FA5A16]/20 text-[#FA5A16] flex items-center justify-center">
+                  <div className="w-7 h-7 rounded-full bg-[#EAB308]/20 text-[#EAB308] flex items-center justify-center">
                     <Sparkles className="w-4 h-4" />
                   </div>
                   <div>
-                    <span className="text-xs font-extrabold uppercase tracking-wider text-orange-400 block">
+                    <span className="text-xs font-extrabold uppercase tracking-wider text-yellow-400 block">
                       Customized Pricing Summary
                     </span>
                     <span className="text-base sm:text-lg font-black text-white">
@@ -263,16 +263,16 @@ export default function PricingCalculatorSection({ onOpenModal }) {
 
                 {/* Filter Badges in new order */}
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#FA5A16]/15 border border-[#FA5A16]/40 text-xs sm:text-sm font-bold text-[#FA5A16] shadow-2xs">
-                    <CalendarCheck className="w-3.5 h-3.5 text-[#FA5A16]" />
+                  <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#EAB308]/15 border border-[#EAB308]/40 text-xs sm:text-sm font-bold text-[#EAB308] shadow-2xs">
+                    <CalendarCheck className="w-3.5 h-3.5 text-[#EAB308]" />
                     {frequencyLabel}
                   </span>
                   <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs sm:text-sm font-bold text-slate-200 shadow-2xs">
-                    <MapPin className="w-3.5 h-3.5 text-[#FA5A16]" />
+                    <MapPin className="w-3.5 h-3.5 text-[#EAB308]" />
                     {cityTier === 'tier1' ? 'Tier 1' : 'Tier 2'}
                   </span>
                   <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs sm:text-sm font-bold text-slate-200 shadow-2xs">
-                    <Layers className="w-3.5 h-3.5 text-[#FA5A16]" />
+                    <Layers className="w-3.5 h-3.5 text-[#EAB308]" />
                     {txnLabel}
                   </span>
                 </div>
@@ -313,7 +313,7 @@ export default function PricingCalculatorSection({ onOpenModal }) {
                     <div className="pt-2">
                       <button
                         onClick={onOpenModal}
-                        className="w-full py-4 sm:py-4.5 rounded-2xl bg-gradient-to-r from-[#FF8A00] via-[#FF7A00] to-[#E66B00] hover:from-[#FF9500] hover:to-[#FF6B00] text-white font-extrabold text-base sm:text-lg tracking-wide shadow-xl hover:shadow-[#FF8A00]/40 transition-all duration-300 transform hover:scale-[1.02] active:scale-95 cursor-pointer flex items-center justify-center gap-2.5"
+                        className="w-full py-4 sm:py-4.5 rounded-2xl bg-gradient-to-r from-[#FACC15] via-[#EAB308] to-[#CA8A04] hover:from-[#FDE047] hover:to-[#EAB308] text-[#0B192C] font-extrabold text-base sm:text-lg tracking-wide shadow-xl hover:shadow-[#FACC15]/40 transition-all duration-300 transform hover:scale-[1.02] active:scale-95 cursor-pointer flex items-center justify-center gap-2.5"
                       >
                         <span>{isCustomPlan ? 'Talk to an Expert for Custom Quote' : 'Get Started with this Plan'}</span>
                         <ArrowRight className="w-5 h-5" />
@@ -325,22 +325,22 @@ export default function PricingCalculatorSection({ onOpenModal }) {
                   <div className="lg:col-span-7 bg-[#0D1527] rounded-2xl p-6 sm:p-8 md:p-9 border border-slate-700/90 flex flex-col justify-between">
                     <div>
                       <h4 className="font-black text-white text-sm sm:text-base uppercase tracking-wider mb-4 sm:mb-5 flex items-center gap-2.5">
-                        <Sparkles className="w-5 h-5 text-[#FA5A16]" />
+                        <Sparkles className="w-5 h-5 text-[#EAB308]" />
                         <span>What's Included In Your Plan:</span>
                       </h4>
 
                       <ul className="space-y-3 sm:space-y-3.5">
                         {includedFeatures.map((feat, idx) => (
                           <li key={idx} className="flex items-start gap-3 text-sm sm:text-base text-slate-200 font-medium leading-relaxed">
-                            <div className="w-5 h-5 rounded-full bg-[#FA5A16]/20 text-[#FA5A16] flex items-center justify-center shrink-0 mt-0.5">
-                              <Check className="w-3.5 h-3.5 text-[#FA5A16] stroke-[3]" />
+                            <div className="w-5 h-5 rounded-full bg-[#EAB308]/20 text-[#EAB308] flex items-center justify-center shrink-0 mt-0.5">
+                              <Check className="w-3.5 h-3.5 text-[#EAB308] stroke-[3]" />
                             </div>
                             <span>{feat}</span>
                           </li>
                         ))}
                         {isCustomPlan && (
-                          <li className="flex items-start gap-3 text-sm sm:text-base text-orange-400 font-bold leading-relaxed">
-                            <div className="w-5 h-5 rounded-full bg-[#FA5A16] text-white flex items-center justify-center shrink-0 mt-0.5">
+                          <li className="flex items-start gap-3 text-sm sm:text-base text-yellow-400 font-bold leading-relaxed">
+                            <div className="w-5 h-5 rounded-full bg-[#EAB308] text-[#0B192C] flex items-center justify-center shrink-0 mt-0.5">
                               <Check className="w-3.5 h-3.5 stroke-[3]" />
                             </div>
                             <span>Dedicated CA team & customized reporting cadence</span>
@@ -353,7 +353,7 @@ export default function PricingCalculatorSection({ onOpenModal }) {
                       <span>*Prices exclude statutory taxes</span>
                       <button
                         onClick={onOpenModal}
-                        className="text-[#FA5A16] font-bold hover:underline cursor-pointer"
+                        className="text-[#EAB308] font-bold hover:underline cursor-pointer"
                       >
                         Request consultation &rarr;
                       </button>

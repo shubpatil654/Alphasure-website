@@ -66,7 +66,7 @@ export default function OurValues() {
         <div className="our-values-header">
           <h2 className="our-values-main-title">
             <span>Our </span>
-            <span className="relative inline-block text-[#FA5A16]">
+            <span className="relative inline-block text-[#EAB308]">
               Values
             </span>
           </h2>
