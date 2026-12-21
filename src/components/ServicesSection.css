@@ -11,9 +11,9 @@
 /* Desktop Scroll Runway: pins the 70vh container smoothly while stepping through all 4 services */
 @media (min-width: 1024px) {
   .services-scroll-section {
-    height: 240vh;
-    padding-top: 40px;
-    padding-bottom: 48px;
+    height: 225vh;
+    padding-top: 12px;
+    padding-bottom: 16px;
     overflow: visible;
   }
 

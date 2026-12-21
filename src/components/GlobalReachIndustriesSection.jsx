@@ -169,7 +169,7 @@ export default function GlobalReachIndustriesSection() {
   return (
     <section
       id="industries"
-      className="relative w-full min-h-[70vh] min-h-[70dvh] flex items-center bg-[#081426] text-white border-t border-b border-white/[0.08] py-14 sm:py-16 lg:py-20 overflow-hidden select-none"
+      className="relative w-full min-h-[70vh] min-h-[70dvh] flex items-center bg-[#081426] text-white border-t border-b border-white/[0.08] py-10 sm:py-12 lg:py-14 overflow-hidden select-none"
     >
       {/* Subtle deep ambient glow & bottom-left luminous Earth horizon arc */}
       <div

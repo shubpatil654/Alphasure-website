@@ -9,8 +9,8 @@
 :root {
   /* Fixed header height synced dynamically by Navbar.jsx so hero videos start cleanly below the navbar */
   --header-height: 124px;
-  /* Generous responsive vertical breathing space between sections */
-  --section-py: 56px;
+  /* Balanced responsive vertical breathing space between sections */
+  --section-py: 36px;
 
   /* Mobile Defaults (< 640px) - Perfectly proportioned for 360px-414px mobile devices */
   --font-display: 34px;
@@ -73,7 +73,7 @@
 /* Small Tablet / Phablet: 640px - 767px (sm) */
 @media (min-width: 640px) {
   :root {
-    --section-py: 72px;
+    --section-py: 44px;
     --font-display: 46px;
     --lh-display: 1.12;
     --font-h1: 38px;
@@ -102,7 +102,7 @@
 /* Tablet: 768px - 1023px (md) - Scaled with elegant proportion */
 @media (min-width: 768px) {
   :root {
-    --section-py: 80px;
+    --section-py: 48px;
     --font-display: 60px;
     --lh-display: 1.08;
     --font-h1: 48px;
@@ -130,7 +130,7 @@
 /* Desktop: 1024px and above — Stable, uniform placement across all desktop monitors & aspect ratios */
 @media (min-width: 1024px) {
   :root {
-    --section-py: 92px;
+    --section-py: 56px;
     --font-display: 68px;
     --lh-display: 1.06;
     --font-h1: 52px;
@@ -162,7 +162,7 @@
 /* Wide Desktop: 1280px and above (xl) */
 @media (min-width: 1280px) {
   :root {
-    --section-py: 100px;
+    --section-py: 60px;
     --font-h2: 56px;
     --lh-h2: 1.1;
   }
