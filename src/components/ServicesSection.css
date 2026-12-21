@@ -8,32 +8,31 @@
   background: #FFFFFF;
 }
 
-/* Desktop Scroll Runway: pins the 70vh container smoothly while stepping through all 4 services */
+/* Desktop Scroll Runway: pins the container smoothly while stepping through all 4 services */
 @media (min-width: 1024px) {
   .services-scroll-section {
-    height: 225vh;
-    padding-top: 12px;
-    padding-bottom: 16px;
+    height: 190vh;
     overflow: visible;
   }
 
   .services-sticky-viewport {
     position: sticky;
     top: 116px;
-    height: 70vh;
-    height: 70dvh;
-    min-height: 480px;
+    height: auto;
+    padding-top: var(--section-py);
+    padding-bottom: var(--section-py);
     display: flex;
     align-items: center;
   }
 }
 
-/* Mobile & Tablet: clean 70vh minimum height with tap-to-switch headings */
+/* Mobile & Tablet: natural compact height with tap-to-switch headings */
 @media (max-width: 1023px) {
   .services-sticky-viewport {
     position: relative;
-    min-height: 70vh;
-    min-height: 70dvh;
+    height: auto;
+    padding-top: var(--section-py);
+    padding-bottom: var(--section-py);
     display: flex;
     align-items: center;
   }

@@ -9,33 +9,32 @@
   overflow: visible;
 }
 
-/* Desktop Scroll Runway: pins the 70vh section cleanly below the navbar while the yellow bar fills 0% -> 100% */
+/* Desktop Scroll Runway: pins the section cleanly below the navbar while the yellow bar fills 0% -> 100% */
 @media (min-width: 1024px) {
   .getting-started-scroll-section {
-    height: 210vh;
+    height: 180vh;
     overflow: visible;
   }
 
   .getting-started-sticky-viewport {
     position: sticky;
     top: var(--header-height, 124px);
-    height: 70vh;
-    height: 70dvh;
-    min-height: 480px;
+    height: auto;
+    padding-top: var(--section-py);
+    padding-bottom: var(--section-py);
     display: flex;
     align-items: center;
   }
 }
 
-/* Mobile & Tablet: clean 70vh vertical rhythm without tall scroll pinning */
+/* Mobile & Tablet: compact natural vertical rhythm without tall scroll pinning */
 @media (max-width: 1023px) {
   .getting-started-sticky-viewport {
     position: relative;
-    min-height: 70vh;
-    min-height: 70dvh;
+    height: auto;
     display: flex;
     align-items: center;
-    padding-top: 56px;
-    padding-bottom: 56px;
+    padding-top: var(--section-py);
+    padding-bottom: var(--section-py);
   }
 }

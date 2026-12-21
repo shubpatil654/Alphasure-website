@@ -10,7 +10,7 @@
   /* Fixed header height synced dynamically by Navbar.jsx so hero videos start cleanly below the navbar */
   --header-height: 124px;
   /* Balanced responsive vertical breathing space between sections */
-  --section-py: 36px;
+  --section-py: 24px;
 
   /* Mobile Defaults (< 640px) - Perfectly proportioned for 360px-414px mobile devices */
   --font-display: 34px;
@@ -73,7 +73,7 @@
 /* Small Tablet / Phablet: 640px - 767px (sm) */
 @media (min-width: 640px) {
   :root {
-    --section-py: 44px;
+    --section-py: 28px;
     --font-display: 46px;
     --lh-display: 1.12;
     --font-h1: 38px;
@@ -102,7 +102,7 @@
 /* Tablet: 768px - 1023px (md) - Scaled with elegant proportion */
 @media (min-width: 768px) {
   :root {
-    --section-py: 48px;
+    --section-py: 32px;
     --font-display: 60px;
     --lh-display: 1.08;
     --font-h1: 48px;
@@ -130,7 +130,7 @@
 /* Desktop: 1024px and above — Stable, uniform placement across all desktop monitors & aspect ratios */
 @media (min-width: 1024px) {
   :root {
-    --section-py: 56px;
+    --section-py: 36px;
     --font-display: 68px;
     --lh-display: 1.06;
     --font-h1: 52px;
@@ -162,7 +162,7 @@
 /* Wide Desktop: 1280px and above (xl) */
 @media (min-width: 1280px) {
   :root {
-    --section-py: 60px;
+    --section-py: 40px;
     --font-h2: 56px;
     --lh-h2: 1.1;
   }
@@ -562,10 +562,8 @@ p, li, blockquote,
    Generous, responsive vertical breathing space across all sections
    ========================================================================== */
 
-/* Standard content sections across the entire website: 70vh canvas + responsive vertical padding */
+/* Standard content sections across the entire website: compact, natural height with tight responsive vertical padding */
 section:not([class*="min-h-screen"]):not([class*="min-h-[100"]):not(#hero):not(#services):not(#getting-started) {
-  min-height: 70vh;
-  min-height: 70dvh;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -607,13 +605,13 @@ section:not([class*="min-h-"]):not([class*="min-h-[8"]):not([class*="min-h-[9"])
 
 /* Container cards vertical padding */
 .services-accordion-card {
-  padding-top: 36px !important;
-  padding-bottom: 36px !important;
+  padding-top: 24px !important;
+  padding-bottom: 24px !important;
 }
 
 /* Universal Section Header Block Spacing to Content Below */
 .section-header-spacing {
-  margin-bottom: clamp(32px, 3.5vw, 48px) !important;
+  margin-bottom: clamp(22px, 2.5vw, 34px) !important;
 }
 
 /* Universal Eyebrow / Pill Badge Spacing to Headline */

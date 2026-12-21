@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 
 const softwareList = [
   {
@@ -68,8 +68,6 @@ const softwareList = [
 ];
 
 export default function SoftwareNetworkSection() {
-  const [hoveredSoftware, setHoveredSoftware] = useState(null);
-
   // Geometry settings for radial network in SVG space (800x800)
   const center = 400;
   const radius = 290;
@@ -155,7 +153,6 @@ export default function SoftwareNetworkSection() {
                   const angleRad = (item.angle * Math.PI) / 180;
                   const targetX = center + radius * Math.cos(angleRad);
                   const targetY = center + radius * Math.sin(angleRad);
-                  const isHovered = hoveredSoftware === item.id;
 
                   return (
                     <g key={item.id}>
@@ -165,36 +162,35 @@ export default function SoftwareNetworkSection() {
                         y1={center}
                         x2={targetX}
                         y2={targetY}
-                        stroke={isHovered ? '#2563EB' : '#94A3B8'}
-                        strokeWidth={isHovered ? '3.5' : '1.8'}
-                        strokeDasharray={isHovered ? '8 4' : '5 5'}
-                        strokeOpacity={isHovered ? '1' : '0.45'}
-                        className="transition-all duration-300"
+                        stroke="#94A3B8"
+                        strokeWidth="1.8"
+                        strokeDasharray="5 5"
+                        strokeOpacity="0.45"
                       />
 
                       {/* Primary Moving Blue Data Node */}
                       <circle
-                        r={isHovered ? '7' : '5'}
-                        fill={isHovered ? '#2563EB' : '#3B82F6'}
+                        r="5"
+                        fill="#3B82F6"
                         filter="url(#glow-neon-light)"
                       >
                         <animate
                           attributeName="cx"
                           values={`${targetX};${center}`}
-                          dur={isHovered ? '1.2s' : item.speed}
+                          dur={item.speed}
                           repeatCount="indefinite"
                         />
                         <animate
                           attributeName="cy"
                           values={`${targetY};${center}`}
-                          dur={isHovered ? '1.2s' : item.speed}
+                          dur={item.speed}
                           repeatCount="indefinite"
                         />
                       </circle>
 
                       {/* Secondary Staggered Moving Blue Data Node */}
                       <circle
-                        r={isHovered ? '5' : '3.5'}
+                        r="3.5"
                         fill="#60A5FA"
                         filter="url(#glow-neon-light)"
                         opacity="0.8"
@@ -202,14 +198,14 @@ export default function SoftwareNetworkSection() {
                         <animate
                           attributeName="cx"
                           values={`${targetX};${center}`}
-                          dur={isHovered ? '1.2s' : item.speed}
+                          dur={item.speed}
                           begin="1.1s"
                           repeatCount="indefinite"
                         />
                         <animate
                           attributeName="cy"
                           values={`${targetY};${center}`}
-                          dur={isHovered ? '1.2s' : item.speed}
+                          dur={item.speed}
                           begin="1.1s"
                           repeatCount="indefinite"
                         />
@@ -220,7 +216,7 @@ export default function SoftwareNetworkSection() {
               </svg>
 
               {/* Central Hub Component: Alphasure */}
-              <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-[180px] h-[180px] sm:w-[200px] sm:h-[200px] rounded-full bg-white border-4 border-blue-500/30 shadow-[0_16px_50px_rgba(37,99,235,0.18)] flex flex-col items-center justify-center p-5 transition-all duration-300 hover:scale-105 hover:shadow-[0_20px_60px_rgba(37,99,235,0.3)]">
+              <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-[180px] h-[180px] sm:w-[200px] sm:h-[200px] rounded-full bg-white border-4 border-blue-500/30 shadow-[0_16px_50px_rgba(37,99,235,0.18)] flex flex-col items-center justify-center p-5">
                 <div className="w-12 h-12 sm:w-14 sm:h-14 mb-1 flex items-center justify-center">
                   <img
                     src="/images/alphasure-logo-v3.png"
@@ -238,29 +234,22 @@ export default function SoftwareNetworkSection() {
                 const angleRad = (item.angle * Math.PI) / 180;
                 const leftPct = 50 + (radius / 400) * 50 * Math.cos(angleRad);
                 const topPct = 50 + (radius / 400) * 50 * Math.sin(angleRad);
-                const isHovered = hoveredSoftware === item.id;
 
                 return (
                   <div
                     key={item.id}
                     title={item.name}
-                    onMouseEnter={() => setHoveredSoftware(item.id)}
-                    onMouseLeave={() => setHoveredSoftware(null)}
                     style={{
                       left: `${leftPct}%`,
                       top: `${topPct}%`
                     }}
-                    className={`group absolute z-10 -translate-x-1/2 -translate-y-1/2 w-[112px] h-[112px] sm:w-[126px] sm:h-[126px] rounded-full bg-white border-2 transition-all duration-300 cursor-pointer flex items-center justify-center p-2.5 ${
-                      isHovered
-                        ? 'border-blue-500 shadow-[0_12px_35px_rgba(37,99,235,0.25)] scale-125 -translate-y-3 z-30 ring-4 ring-blue-500/20'
-                        : 'border-slate-200/90 shadow-md hover:shadow-xl hover:border-blue-400'
-                    }`}
+                    className="absolute z-10 -translate-x-1/2 -translate-y-1/2 w-[112px] h-[112px] sm:w-[126px] sm:h-[126px] rounded-full bg-white border-2 border-slate-200/90 shadow-md flex items-center justify-center p-2.5"
                   >
                     <img
                       src={item.logo}
                       alt={item.name}
                       loading="lazy"
-                      className={`${item.imgClass} transition-transform duration-300 group-hover:scale-105 select-none pointer-events-none`}
+                      className={`${item.imgClass} select-none pointer-events-none`}
                     />
                   </div>
                 );

@@ -149,7 +149,7 @@ export default function ServicesSection({ onOpenModal, onNavigate }) {
     >
       {/* Sticky Pinned Container on Desktop */}
       <div ref={stickyRef} className="services-sticky-viewport">
-        <div className="max-w-[1320px] mx-auto w-full px-4 sm:px-6 lg:px-8 py-14 sm:py-16 lg:py-0">
+        <div className="max-w-[1320px] mx-auto w-full px-4 sm:px-6 lg:px-8 py-0">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 xl:gap-16 items-center">
             {/* ================= LEFT COLUMN: HEADING + SUBTITLE + 4 ICON TABS ================= */}
             <div className="lg:col-span-5 flex flex-col">

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { ArrowRight, ShieldCheck, Star } from 'lucide-react';
+import { ArrowRight, Star } from 'lucide-react';
 
 const ROTATING_WORDS = ['Accounting.', 'Compliance.', 'Incorporation.'];
 
@@ -162,8 +162,12 @@ export default function Hero({ onOpenModal }) {
 
             {/* ISO 27001 Badge */}
             <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-lg bg-white/10 border border-white/20 flex items-center justify-center text-white shrink-0">
-                <ShieldCheck className="w-5 h-5 stroke-[1.8]" />
+              <div className="w-10 h-9 sm:w-11 sm:h-9 rounded-lg bg-white p-1 flex items-center justify-center shrink-0 shadow-sm">
+                <img
+                  src="/images/iso-logo.png"
+                  alt="ISO 27001"
+                  className="w-full h-full object-contain"
+                />
               </div>
               <div className="flex flex-col text-left leading-tight">
                 <span className="text-white font-extrabold text-sm tracking-wide whitespace-nowrap">
