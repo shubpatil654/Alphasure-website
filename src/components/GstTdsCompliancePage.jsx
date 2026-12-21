@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import GstTdsWhyMattersSection from './GstTdsWhyMattersSection';
 import GstTdsProcessSection from './GstTdsProcessSection';
 import GstTdsWhyChooseUsSection from './GstTdsWhyChooseUsSection';
@@ -6,31 +6,49 @@ import GstTdsServicesDiagramSection from './GstTdsServicesDiagramSection';
 import ReviewsSection from './ReviewsSection';
 
 export default function GstTdsCompliancePage({ onOpenModal }) {
+  const heroVideoRef = useRef(null);
+
+  useEffect(() => {
+    const video = heroVideoRef.current;
+    if (!video) return;
+    video.muted = true;
+    const playPromise = video.play();
+    if (playPromise && typeof playPromise.catch === 'function') {
+      playPromise.catch(() => {});
+    }
+  }, []);
+
   return (
     <div className="w-full min-h-screen">
       {/* ================= HERO SECTION (Exact Reference Mockup Match) ================= */}
-      <section className="relative w-full min-h-screen min-h-[100dvh] bg-[#0B192C] flex items-center pt-[calc(var(--header-height,124px)+1.5rem)] pb-10 sm:pb-14 overflow-hidden select-none">
+      <section className="relative w-full min-h-screen min-h-[100dvh] bg-[#F7F7F7] flex items-center pt-[calc(var(--header-height,124px)+1.5rem)] pb-10 sm:pb-14 overflow-hidden select-none">
         
-        {/* Background Video & Photo Fallback (Full clock height uncropped, seamless #F7F7F7 canvas) */}
+        {/* Background Video & Photo Fallback (Full clock height uncropped, positioned on the right side over seamless #F7F7F7 canvas) */}
         <div className="absolute inset-x-0 bottom-0 top-[var(--header-height,124px)] z-0 overflow-hidden pointer-events-none bg-[#F7F7F7]">
-          <video
-            autoPlay
-            loop
-            muted
-            playsInline
-            poster="/images/gst-tds-compliance-hero.jpg"
-            className="w-full h-full object-contain object-center"
-          >
-            <source src="/videos/gst-tds-compliance-hero.mp4" type="video/mp4" />
-            <img
-              src="/images/gst-tds-compliance-hero.jpg"
-              alt="GST and TDS compliance - File on Time. Stay Compliant. Avoid Penalties."
-              className="w-full h-full object-contain object-center"
-            />
-          </video>
+          <div className="absolute inset-y-0 right-0 sm:right-2 lg:right-4 xl:right-8 flex items-center justify-end w-full pointer-events-none">
+            <div className="h-[68%] sm:h-[80%] lg:h-[88%] xl:h-[92%] aspect-[1.12/1] max-w-full overflow-hidden">
+              <video
+                ref={heroVideoRef}
+                autoPlay
+                loop
+                muted
+                playsInline
+                preload="auto"
+                poster="/images/gst-clock-poster.jpg"
+                className="w-full h-full object-cover object-center"
+              >
+                <source src="/videos/gst-tds-compliance-hero.mp4" type="video/mp4" />
+                <img
+                  src="/images/gst-clock-poster.jpg"
+                  alt="GST and TAX compliance - File on Time. Stay Compliant. Avoid Penalties."
+                  className="w-full h-full object-cover object-center"
+                />
+              </video>
+            </div>
+          </div>
 
-          {/* Soft directional gradient to keep text crisp while keeping the video bright and vivid */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black/40 via-black/15 to-transparent pointer-events-none" />
+          {/* Soft directional gradient on the left so white text stays crisp while the right-side clock stays bright and clear */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black/50 via-black/25 via-50% to-transparent pointer-events-none" />
         </div>
 
         <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
@@ -39,7 +57,7 @@ export default function GstTdsCompliancePage({ onOpenModal }) {
             {/* Top Outline Pill / Rectangle Badge (Exact Match) */}
             <div className="inline-flex items-center px-6 sm:px-8 py-2.5 sm:py-3 rounded-2xl border-2 border-white/70 bg-black/40 backdrop-blur-md shadow-2xl">
               <span className="text-base sm:text-xl md:text-2xl lg:text-[24px] font-bold text-white tracking-wide drop-shadow-md">
-                GST and TDS compliance
+                GST and TAX compliance
               </span>
             </div>
 
@@ -58,9 +76,9 @@ export default function GstTdsCompliancePage({ onOpenModal }) {
               </h1>
             </div>
 
-            {/* Subtitle Paragraph (Exact Copy from Screenshot) */}
+            {/* Subtitle Paragraph */}
             <p className="alpha-large-body text-slate-100 font-normal leading-relaxed max-w-2xl drop-shadow-md">
-              Whether you're registering for GST, filing monthly or quarterly GST returns, or managing TDS compliance, our experts ensure your statutory obligations are completed accurately <span className="whitespace-nowrap">and on time.</span>
+              Whether you're registering for GST, filing monthly or quarterly GST returns, or managing TAX compliance, our experts ensure your statutory obligations are completed accurately <span className="whitespace-nowrap">and on time.</span>
             </p>
 
             {/* Orange Action Button: "See Pricing" */}

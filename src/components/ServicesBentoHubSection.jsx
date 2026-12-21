@@ -175,7 +175,7 @@ export default function ServicesBentoHubSection({ onOpenModal, onNavigate }) {
             />
             <div className="relative z-10 w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-white shadow-[0_12px_30px_rgba(0,0,0,0.35)] border border-white/80 flex items-center justify-center p-4 mb-3.5">
               <img
-                src="/images/alphasure-logo-v3.png"
+                src="/images/alphasure-logo-v3.png?v=4"
                 alt="Alphasure Logo"
                 className="w-full h-full object-contain select-none"
                 loading="eager"

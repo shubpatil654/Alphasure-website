@@ -219,7 +219,7 @@ export default function SoftwareNetworkSection() {
               <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-[180px] h-[180px] sm:w-[200px] sm:h-[200px] rounded-full bg-white border-4 border-blue-500/30 shadow-[0_16px_50px_rgba(37,99,235,0.18)] flex flex-col items-center justify-center p-5">
                 <div className="w-12 h-12 sm:w-14 sm:h-14 mb-1 flex items-center justify-center">
                   <img
-                    src="/images/alphasure-logo-v3.png"
+                    src="/images/alphasure-logo-v3.png?v=4"
                     alt="Alphasure Logo"
                     className="w-full h-full object-contain filter drop-shadow-md"
                   />
@@ -262,7 +262,7 @@ export default function SoftwareNetworkSection() {
               <div className="w-[160px] h-[160px] rounded-full bg-white border-4 border-blue-400/40 shadow-xl flex flex-col items-center justify-center p-4">
                 <div className="w-12 h-12 mb-1 flex items-center justify-center">
                   <img
-                    src="/images/alphasure-logo-v3.png"
+                    src="/images/alphasure-logo-v3.png?v=4"
                     alt="Alphasure Logo"
                     className="w-full h-full object-contain"
                   />
