@@ -1,7 +1,26 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { ArrowRight, ShieldCheck, Star } from 'lucide-react';
 
+const ROTATING_WORDS = ['Compliance', 'Accounting', 'Incorporation'];
+
 export default function Hero({ onOpenModal }) {
+  const [{ active: wordIndex, prev: prevIndex }, setWordState] = useState({
+    active: 0,
+    prev: -1
+  });
+
+  // Smooth continuous USP word rotation
+  useEffect(() => {
+    const wordInterval = setInterval(() => {
+      setWordState((state) => ({
+        prev: state.active,
+        active: (state.active + 1) % ROTATING_WORDS.length
+      }));
+    }, 3200);
+
+    return () => clearInterval(wordInterval);
+  }, []);
+
   return (
     <section
       id="hero"
@@ -28,29 +47,70 @@ export default function Hero({ onOpenModal }) {
 
       {/* ================= HERO CONTENT (LEFT-ALIGNED EDITORIAL LAYOUT) ================= */}
       <div className="relative z-10 w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 flex-1 flex flex-col justify-end">
-        <div className="w-full max-w-3xl text-left mb-7 sm:mb-9 lg:mb-10">
-          {/* Main Two-Line Headline */}
-          <h1 className="font-extrabold tracking-tight leading-[1.08] text-4xl xs:text-5xl sm:text-5xl md:text-6xl lg:text-[62px] xl:text-[68px] drop-shadow-[0_4px_20px_rgba(0,0,0,0.4)]">
-            <span className="block text-white">Beyond Compliance.</span>
-            <span className="block mt-1">
-              <span className="text-white">Towards </span>
-              <span className="text-[#FACC15]">Growth.</span>
+        <div className="w-full max-w-4xl text-left mb-7 sm:mb-9 lg:mb-10">
+          {/* Main Two-Line USP Headline: Rotating Golden Yellow Word + Fixed White "Simplified" */}
+          <h1 className="font-extrabold tracking-tight leading-[1.08] text-4xl sm:text-5xl md:text-6xl lg:text-[64px] xl:text-[70px]">
+            <span
+              className="relative inline-grid overflow-hidden py-3 -my-3 px-1 -mx-1 align-bottom"
+              style={{
+                maskImage:
+                  'linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%)',
+                WebkitMaskImage:
+                  'linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%)'
+              }}
+            >
+              {/* Invisible width/height sizer locking slot geometry permanently */}
+              <span
+                className="col-start-1 row-start-1 invisible select-none pointer-events-none whitespace-nowrap font-black"
+                aria-hidden="true"
+              >
+                Incorporation
+              </span>
+
+              {ROTATING_WORDS.map((word, idx) => {
+                const isActive = idx === wordIndex;
+                const isExiting = idx === prevIndex;
+
+                return (
+                  <span
+                    key={word}
+                    aria-hidden={!isActive}
+                    className={`col-start-1 row-start-1 text-left bg-gradient-to-b from-[#FEF08A] via-[#FACC15] to-[#EAB308] bg-clip-text text-transparent py-1 -my-1 font-black whitespace-nowrap will-change-transform ${
+                      isActive || isExiting
+                        ? 'transition-[transform,opacity] duration-[900ms] ease-[cubic-bezier(0.16,1,0.3,1)]'
+                        : 'transition-none'
+                    } ${
+                      isActive
+                        ? 'translate-y-0 opacity-100'
+                        : isExiting
+                          ? '-translate-y-[115%] opacity-0'
+                          : 'translate-y-[115%] opacity-0'
+                    }`}
+                  >
+                    {word}
+                  </span>
+                );
+              })}
+            </span>
+
+            <span className="block mt-1 text-white font-extrabold drop-shadow-[0_4px_20px_rgba(0,0,0,0.4)]">
+              Simplified
             </span>
           </h1>
 
-          {/* Subheading */}
-          <p className="mt-3.5 sm:mt-4 text-base sm:text-lg md:text-xl lg:text-[21px] font-medium text-white/90 tracking-tight leading-snug drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)]">
+          {/* Enlarged Subheading */}
+          <p className="mt-4 sm:mt-5 text-xl sm:text-2xl md:text-[28px] lg:text-[32px] xl:text-[34px] font-semibold text-white/95 tracking-tight leading-snug drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]">
             Helping Businesses Scale New Heights!
           </p>
         </div>
 
         {/* ================= BOTTOM DOCK: CTAs (LEFT) + HAIRLINE + TRUST METRICS (RIGHT) ================= */}
         <div className="w-full pt-4 sm:pt-5 border-t border-white/15 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 lg:gap-8">
-          {/* Left: Primary & Secondary CTA Buttons */}
-          <div className="flex flex-col xs:flex-row items-stretch xs:items-center gap-3 sm:gap-4">
+          {/* Left: Primary & Secondary CTA Buttons (Side by Side) */}
+          <div className="flex flex-row flex-wrap items-center gap-3 sm:gap-4">
             <a
               href="#services"
-              className="alpha-btn group inline-flex items-center justify-center gap-2 bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] font-extrabold text-sm sm:text-[15px] px-6 sm:px-7 py-3 rounded-lg shadow-lg transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 min-h-[46px] whitespace-nowrap"
+              className="alpha-btn group inline-flex items-center justify-center gap-2 bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] font-extrabold text-sm sm:text-[15px] px-5 sm:px-7 py-3 rounded-lg shadow-lg transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 min-h-[46px] whitespace-nowrap"
             >
               <span>Explore Services</span>
               <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
@@ -59,7 +119,7 @@ export default function Hero({ onOpenModal }) {
             <button
               onClick={onOpenModal}
               type="button"
-              className="alpha-btn inline-flex items-center justify-center bg-[#0B192C]/60 hover:bg-[#0B192C]/90 border border-white/40 hover:border-[#FACC15] text-white font-semibold text-sm sm:text-[15px] px-6 sm:px-7 py-3 rounded-lg backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 min-h-[46px] whitespace-nowrap cursor-pointer"
+              className="alpha-btn inline-flex items-center justify-center bg-[#0B192C]/60 hover:bg-[#0B192C]/90 border border-white/40 hover:border-[#FACC15] text-white font-semibold text-sm sm:text-[15px] px-5 sm:px-7 py-3 rounded-lg backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 min-h-[46px] whitespace-nowrap cursor-pointer"
             >
               Talk to Our Team
             </button>
@@ -97,7 +157,7 @@ export default function Hero({ onOpenModal }) {
             </div>
 
             {/* Vertical Hairline */}
-            <div className="hidden xs:block w-px h-8 bg-white/20" aria-hidden="true" />
+            <div className="hidden sm:block w-px h-8 bg-white/20" aria-hidden="true" />
 
             {/* ISO 27001 Badge */}
             <div className="flex items-center gap-2.5">

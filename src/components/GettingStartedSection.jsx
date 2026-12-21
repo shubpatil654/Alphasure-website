@@ -1,21 +1,24 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { ArrowRight, MessageCircleMore, FileText, Users } from 'lucide-react';
 
 const STEPS = [
   {
     number: 1,
+    threshold: 10,
     title: "Let's Talk",
     description: 'We understand your business and recommend the right solution.',
     icon: MessageCircleMore
   },
   {
     number: 2,
+    threshold: 48,
     title: 'We Set Everything Up',
     description: 'From documents to software, we handle the onboarding.',
     icon: FileText
   },
   {
     number: 3,
+    threshold: 86,
     title: "You're Ready to Go",
     description: 'Meet your dedicated team and focus on growing your business.',
     icon: Users
@@ -23,14 +26,53 @@ const STEPS = [
 ];
 
 export default function GettingStartedSection({ onOpenModal }) {
-  const [activeStep, setActiveStep] = useState(1);
+  const sectionRef = useRef(null);
+  const [scrollProgress, setScrollProgress] = useState(0.14);
 
-  // Smooth golden bar width across the 3-column stepper track
-  const progressWidth =
-    activeStep === 1 ? '34%' : activeStep === 2 ? '68%' : '100%';
+  useEffect(() => {
+    let rafId = null;
+
+    const updateProgress = () => {
+      rafId = null;
+      const el = sectionRef.current;
+      if (!el) return;
+
+      const rect = el.getBoundingClientRect();
+      const vh = window.innerHeight || 800;
+
+      // Begins filling as section enters lower viewport (85%) and reaches 100% near upper viewport (22%)
+      const startY = vh * 0.85;
+      const endY = vh * 0.22;
+      const raw = (startY - rect.top) / (startY - endY);
+      const clamped = Math.min(1, Math.max(0.14, raw));
+
+      setScrollProgress(clamped);
+    };
+
+    const handleScroll = () => {
+      if (rafId === null) {
+        rafId = window.requestAnimationFrame(updateProgress);
+      }
+    };
+
+    updateProgress();
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    window.addEventListener('resize', handleScroll, { passive: true });
+
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener('resize', handleScroll);
+      if (rafId !== null) window.cancelAnimationFrame(rafId);
+    };
+  }, []);
+
+  const fillPercent = scrollProgress * 100;
 
   return (
-    <section className="getting-started-section relative w-full bg-[#F8FAFC] text-[#0B192C] border-t border-slate-100 overflow-hidden select-none">
+    <section
+      ref={sectionRef}
+      className="getting-started-section relative w-full bg-[#F8FAFC] text-[#0B192C] border-t border-slate-100 overflow-hidden select-none"
+    >
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* ================= SECTION HEADER ================= */}
         <div className="text-center mb-12 sm:mb-14">
@@ -42,45 +84,46 @@ export default function GettingStartedSection({ onOpenModal }) {
           </p>
         </div>
 
-        {/* ================= HORIZONTAL 3-STEP PROGRESS STEPPER ================= */}
+        {/* ================= SCROLL-DRIVEN 3-STEP HORIZONTAL PROGRESS STEPPER ================= */}
         <div className="relative max-w-5xl mx-auto">
-          {/* Desktop Continuous Track + Animated Golden Fill Bar */}
+          {/* Desktop Continuous Track + Smooth Scroll-Driven Golden Fill Bar */}
           <div
             className="hidden md:block absolute top-6 left-[6%] right-[6%] h-2 rounded-full bg-slate-200/90 overflow-hidden z-0"
             aria-hidden="true"
           >
             <div
-              className="h-full bg-[#FACC15] rounded-full transition-all duration-500 ease-out"
-              style={{ width: progressWidth }}
+              className="h-full w-full origin-left bg-[#FACC15] rounded-full will-change-transform transition-transform duration-150 ease-out"
+              style={{ transform: `scaleX(${scrollProgress})` }}
             />
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-8 relative z-10">
             {STEPS.map((step) => {
               const IconComp = step.icon;
-              const isHighlighted = step.number <= activeStep;
-              const isCurrent = step.number === activeStep;
+              const isReached = fillPercent >= step.threshold;
 
               return (
                 <div
                   key={step.number}
-                  onMouseEnter={() => setActiveStep(step.number)}
-                  onClick={() => setActiveStep(step.number)}
-                  className="group flex flex-col items-center text-center cursor-pointer"
+                  className="flex flex-col items-center text-center"
                 >
-                  {/* Step Number Circle */}
+                  {/* Step Number Circle (Lights Up Smoothly on Scroll) */}
                   <div
-                    className={`w-12 h-12 sm:w-14 sm:h-14 rounded-full flex items-center justify-center font-extrabold text-lg sm:text-xl transition-all duration-300 shadow-sm ${
-                      isHighlighted
-                        ? 'bg-[#FACC15] text-[#0B192C] ring-4 ring-[#FEF9C3] shadow-md'
-                        : 'bg-slate-200 text-[#0B192C]/80 ring-4 ring-[#F8FAFC] group-hover:bg-[#FDE047]'
-                    } ${isCurrent ? 'scale-105' : ''}`}
+                    className={`w-12 h-12 sm:w-14 sm:h-14 rounded-full flex items-center justify-center font-extrabold text-lg sm:text-xl transition-all duration-300 ${
+                      isReached
+                        ? 'bg-[#FACC15] text-[#0B192C] ring-4 ring-[#FEF9C3] shadow-md scale-105'
+                        : 'bg-slate-200 text-[#0B192C]/80 ring-4 ring-[#F8FAFC] shadow-sm scale-100'
+                    }`}
                   >
                     {step.number}
                   </div>
 
                   {/* Step Icon */}
-                  <div className="mt-6 mb-3 text-[#0B192C] transition-transform duration-300 group-hover:-translate-y-1">
+                  <div
+                    className={`mt-6 mb-3 transition-all duration-300 ${
+                      isReached ? 'text-[#0B192C] -translate-y-0.5' : 'text-slate-500'
+                    }`}
+                  >
                     <IconComp
                       className="w-9 h-9 sm:w-10 sm:h-10 stroke-[1.75]"
                       aria-hidden="true"
