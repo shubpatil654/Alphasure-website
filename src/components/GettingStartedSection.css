@@ -1,0 +1,36 @@
+/* ==========================================================================
+   GETTING STARTED SECTION - PINNED SCROLL-DRIVEN 3-STEP JOURNEY
+   ========================================================================== */
+
+.getting-started-scroll-section {
+  position: relative;
+  width: 100%;
+  background: #F8FAFC;
+  overflow: visible;
+}
+
+/* Desktop Scroll Runway: pins the section cleanly below the navbar while the yellow bar fills 0% -> 100% */
+@media (min-width: 1024px) {
+  .getting-started-scroll-section {
+    height: 210vh;
+    overflow: visible;
+  }
+
+  .getting-started-sticky-viewport {
+    position: sticky;
+    top: var(--header-height, 124px);
+    height: calc(100vh - var(--header-height, 124px));
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+  }
+}
+
+/* Mobile & Tablet: clean natural vertical rhythm without tall scroll pinning */
+@media (max-width: 1023px) {
+  .getting-started-sticky-viewport {
+    position: relative;
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+}

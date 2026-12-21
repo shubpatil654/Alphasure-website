@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { ArrowRight, ShieldCheck, Star } from 'lucide-react';
 
-const ROTATING_WORDS = ['Compliance', 'Accounting', 'Incorporation'];
+const ROTATING_WORDS = ['Accounting.', 'Compliance.', 'Incorporation.'];
 
 export default function Hero({ onOpenModal }) {
   const [{ active: wordIndex, prev: prevIndex }, setWordState] = useState({
@@ -47,54 +47,61 @@ export default function Hero({ onOpenModal }) {
 
       {/* ================= HERO CONTENT (LEFT-ALIGNED EDITORIAL LAYOUT) ================= */}
       <div className="relative z-10 w-full max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 flex-1 flex flex-col justify-end">
-        <div className="w-full max-w-4xl text-left mb-7 sm:mb-9 lg:mb-10">
-          {/* Main Two-Line USP Headline: Rotating Golden Yellow Word + Fixed White "Simplified" */}
-          <h1 className="font-extrabold tracking-tight leading-[1.08] text-4xl sm:text-5xl md:text-6xl lg:text-[64px] xl:text-[70px]">
-            <span
-              className="relative inline-grid overflow-hidden py-3 -my-3 px-1 -mx-1 align-bottom"
-              style={{
-                maskImage:
-                  'linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%)',
-                WebkitMaskImage:
-                  'linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%)'
-              }}
-            >
-              {/* Invisible width/height sizer locking slot geometry permanently */}
-              <span
-                className="col-start-1 row-start-1 invisible select-none pointer-events-none whitespace-nowrap font-black"
-                aria-hidden="true"
-              >
-                Incorporation
+        <div className="w-full max-w-5xl text-left mb-7 sm:mb-9 lg:mb-10">
+          {/* Main Two-Line USP Headline: "Beyond [Accounting. / Compliance. / Incorporation.]" + "Towards Growth." */}
+          <h1 className="font-extrabold tracking-tight leading-[1.08] text-3xl sm:text-5xl md:text-6xl lg:text-[62px] xl:text-[68px] drop-shadow-[0_4px_20px_rgba(0,0,0,0.4)]">
+            <span className="flex flex-wrap items-baseline gap-x-2.5 sm:gap-x-3.5 md:gap-x-4">
+              <span className="text-white font-extrabold shrink-0">
+                Beyond
               </span>
 
-              {ROTATING_WORDS.map((word, idx) => {
-                const isActive = idx === wordIndex;
-                const isExiting = idx === prevIndex;
+              <span
+                className="relative inline-grid overflow-hidden py-3 -my-3 px-1 -mx-1 align-baseline"
+                style={{
+                  maskImage:
+                    'linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%)',
+                  WebkitMaskImage:
+                    'linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%)'
+                }}
+              >
+                {/* Invisible width/height sizer locking slot geometry permanently */}
+                <span
+                  className="col-start-1 row-start-1 invisible select-none pointer-events-none whitespace-nowrap font-extrabold"
+                  aria-hidden="true"
+                >
+                  Incorporation.
+                </span>
 
-                return (
-                  <span
-                    key={word}
-                    aria-hidden={!isActive}
-                    className={`col-start-1 row-start-1 text-left bg-gradient-to-b from-[#FEF08A] via-[#FACC15] to-[#EAB308] bg-clip-text text-transparent py-1 -my-1 font-black whitespace-nowrap will-change-transform ${
-                      isActive || isExiting
-                        ? 'transition-[transform,opacity] duration-[900ms] ease-[cubic-bezier(0.16,1,0.3,1)]'
-                        : 'transition-none'
-                    } ${
-                      isActive
-                        ? 'translate-y-0 opacity-100'
-                        : isExiting
-                          ? '-translate-y-[115%] opacity-0'
-                          : 'translate-y-[115%] opacity-0'
-                    }`}
-                  >
-                    {word}
-                  </span>
-                );
-              })}
+                {ROTATING_WORDS.map((word, idx) => {
+                  const isActive = idx === wordIndex;
+                  const isExiting = idx === prevIndex;
+
+                  return (
+                    <span
+                      key={word}
+                      aria-hidden={!isActive}
+                      className={`col-start-1 row-start-1 text-left text-white font-extrabold whitespace-nowrap will-change-transform ${
+                        isActive || isExiting
+                          ? 'transition-[transform,opacity] duration-[900ms] ease-[cubic-bezier(0.16,1,0.3,1)]'
+                          : 'transition-none'
+                      } ${
+                        isActive
+                          ? 'translate-y-0 opacity-100'
+                          : isExiting
+                            ? '-translate-y-[115%] opacity-0'
+                            : 'translate-y-[115%] opacity-0'
+                      }`}
+                    >
+                      {word}
+                    </span>
+                  );
+                })}
+              </span>
             </span>
 
-            <span className="block mt-1 text-white font-extrabold drop-shadow-[0_4px_20px_rgba(0,0,0,0.4)]">
-              Simplified
+            <span className="block mt-1">
+              <span className="text-white font-extrabold">Towards </span>
+              <span className="text-[#FACC15] font-extrabold">Growth.</span>
             </span>
           </h1>
 

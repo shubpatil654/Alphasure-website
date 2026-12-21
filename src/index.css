@@ -563,7 +563,7 @@ p, li, blockquote,
    ========================================================================== */
 
 /* Standard content sections across the entire website */
-section:not([class*="min-h-"]):not([class*="min-h-[8"]):not([class*="min-h-[9"]):not([class*="min-h-screen"]):not(#hero):not(#services):not(#industries) {
+section:not([class*="min-h-"]):not([class*="min-h-[8"]):not([class*="min-h-[9"]):not([class*="min-h-screen"]):not(#hero):not(#services):not(#getting-started):not(#industries) {
   padding-top: var(--section-py) !important;
   padding-bottom: var(--section-py) !important;
 }
