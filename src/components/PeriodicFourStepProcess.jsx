@@ -15,7 +15,7 @@ export default function PeriodicFourStepProcess({ onOpenModal }) {
       lampColor: '#7A8F9E', // Steel slate blue-grey
       lampGlowColor: '#A3B8C8',
       glowCone: 'rgba(163, 184, 200, 0.40)',
-      cordHeight: 'h-24 sm:h-28 md:h-32',
+      cordHeight: 'h-16 sm:h-20 md:h-24',
     },
     {
       stepNumber: '02',
@@ -27,7 +27,7 @@ export default function PeriodicFourStepProcess({ onOpenModal }) {
       lampColor: '#FF6B55', // Vibrant Coral / Salmon Red-Orange
       lampGlowColor: '#FF8A75',
       glowCone: 'rgba(255, 107, 85, 0.45)',
-      cordHeight: 'h-14 sm:h-16 md:h-18',
+      cordHeight: 'h-16 sm:h-20 md:h-24',
     },
     {
       stepNumber: '03',
@@ -39,7 +39,7 @@ export default function PeriodicFourStepProcess({ onOpenModal }) {
       lampColor: '#FACC15', // Warm Golden Amber / Orange
       lampGlowColor: '#FDE047',
       glowCone: 'rgba(250, 204, 21, 0.45)',
-      cordHeight: 'h-20 sm:h-22 md:h-26',
+      cordHeight: 'h-16 sm:h-20 md:h-24',
     },
     {
       stepNumber: '04',
@@ -51,7 +51,7 @@ export default function PeriodicFourStepProcess({ onOpenModal }) {
       lampColor: '#00D2B4', // Vibrant Cyan / Turquoise Teal
       lampGlowColor: '#34E8CD',
       glowCone: 'rgba(0, 210, 180, 0.48)',
-      cordHeight: 'h-10 sm:h-12 md:h-14',
+      cordHeight: 'h-16 sm:h-20 md:h-24',
     },
   ];
 
@@ -69,8 +69,8 @@ export default function PeriodicFourStepProcess({ onOpenModal }) {
 
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
-        {/* ================= Header Area (Exact Reference Style) ================= */}
-        <div className="text-left mb-10 sm:mb-12 lg:mb-14 max-w-xl">
+        {/* ================= Header Area (Single-Line Heading) ================= */}
+        <div className="text-left mb-10 sm:mb-12 lg:mb-14">
           {/* Eyebrow with connected accent horizontal line */}
           <div className="flex items-center gap-3 mb-2">
             <span className="text-[#38BDF8] font-semibold text-sm sm:text-base md:text-lg tracking-wide">
@@ -80,13 +80,13 @@ export default function PeriodicFourStepProcess({ onOpenModal }) {
           </div>
 
           {/* Main Title */}
-          <h2 className="alpha-h2 font-black text-white tracking-wide uppercase drop-shadow-lg">
+          <h2 className="alpha-h2 font-black text-white tracking-wide uppercase drop-shadow-lg sm:whitespace-nowrap">
             FOUR STEP PROCESS
           </h2>
         </div>
 
-        {/* ================= 4 Columns with Tight, Cohesive Vertical Spacing ================= */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 sm:gap-8 lg:gap-6 items-start relative">
+        {/* ================= 4 Columns with Uniform Lamp & Pedestal Alignment ================= */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 sm:gap-8 lg:gap-6 items-stretch relative">
           {steps.map((step, idx) => {
             const Icon = step.icon;
             const isHovered = activeStep === idx;
@@ -179,8 +179,8 @@ export default function PeriodicFourStepProcess({ onOpenModal }) {
                   />
                 </div>
 
-                {/* ----------------- MIDDLE: Icon, Title & Description (Reduced Vertical Padding) ----------------- */}
-                <div className="relative z-10 flex flex-col items-center justify-start px-2 sm:px-3 pt-3 sm:pt-4 pb-2 transition-all duration-500 min-h-[220px] sm:min-h-[230px]">
+                {/* ----------------- MIDDLE: Icon, Title & Description ----------------- */}
+                <div className="relative z-10 flex-1 flex flex-col items-center justify-start px-2 sm:px-3 pt-3 sm:pt-4 pb-2 transition-all duration-500 min-h-[220px] sm:min-h-[230px]">
                   {/* Feature Icon (Directly under the lamp bulb with minimal gap) */}
                   <div
                     className={`w-12 h-12 sm:w-14 sm:h-14 rounded-2xl flex items-center justify-center mb-3 transition-all duration-500 transform ${

@@ -107,10 +107,6 @@ export default function PricingCalculatorSection({ onOpenModal }) {
         
         {/* ================= SECTION HEADING: "Periodic accounting" ================= */}
         <div className="text-center max-w-4xl mx-auto mb-10 sm:mb-12 lg:mb-14">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-yellow-500/15 border border-yellow-500/30 text-[#EAB308] alpha-eyebrow mb-3 sm:mb-4 shadow-xs">
-            <Calculator className="w-4 h-4 text-[#EAB308]" />
-            <span>PRICING CALCULATOR</span>
-          </div>
           <h2 className="alpha-h2 font-bold text-white tracking-tight capitalize">
             Periodic accounting
           </h2>

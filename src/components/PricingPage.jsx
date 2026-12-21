@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import PricingTableSection from './PricingTableSection';
 import PricingCalculatorSection from './PricingCalculatorSection';
 import CompliancePricingCardsSection from './CompliancePricingCardsSection';
@@ -6,26 +6,41 @@ import OtherServicesPricingSection from './OtherServicesPricingSection';
 import ReviewsSection from './ReviewsSection';
 
 export default function PricingPage({ onOpenModal }) {
+  const videoRef = useRef(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    video.muted = true;
+    video.defaultMuted = true;
+    const playPromise = video.play();
+    if (playPromise && typeof playPromise.catch === 'function') {
+      playPromise.catch(() => {});
+    }
+  }, []);
+
   return (
     <div className="w-full min-h-screen">
       {/* ================= HERO SECTION (Exact Reference Mockup Match) ================= */}
       <section className="relative w-full min-h-screen min-h-[100dvh] bg-[#0B192C] flex items-center pt-[calc(var(--header-height,124px)+1.5rem)] pb-12 sm:pb-16 overflow-hidden select-none">
         
-        {/* Background Video & Photo Fallback */}
+        {/* Background Video & Matching Poster Fallback (Center-aligned for portrait 9:16 water video) */}
         <div className="absolute inset-x-0 bottom-0 top-[var(--header-height,124px)] z-0 overflow-hidden pointer-events-none">
           <video
+            ref={videoRef}
             autoPlay
             loop
             muted
             playsInline
-            poster="/images/pricing-hero.jpg"
-            className="w-full h-full object-cover object-top filter brightness-[1.10] contrast-[1.02]"
+            preload="auto"
+            poster="/images/pricing-water-poster.jpg"
+            className="w-full h-full object-cover object-center filter brightness-[1.04] contrast-[1.02]"
           >
             <source src="/videos/pricing-hero.mp4" type="video/mp4" />
             <img
-              src="/images/pricing-hero.jpg"
+              src="/images/pricing-water-poster.jpg"
               alt="What You See Is What You Pay - Transparent Pricing"
-              className="w-full h-full object-cover object-top filter brightness-[1.10] contrast-[1.02]"
+              className="w-full h-full object-cover object-center filter brightness-[1.04] contrast-[1.02]"
             />
           </video>
 

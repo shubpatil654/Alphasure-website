@@ -556,10 +556,6 @@ export default function FaqSection({
 
         {/* Section Header */}
         <div className="text-center mb-5 sm:mb-6 max-w-2xl mx-auto">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-yellow-50 border border-yellow-200 text-[#EAB308] alpha-eyebrow mb-3 sm:mb-4 shadow-xs">
-            <HelpCircle size={14} className="text-[#EAB308]" />
-            <span>Got Questions?</span>
-          </div>
           <h2 className="alpha-h2 font-bold text-[#1B2A4A] tracking-tight">
             Frequently{' '}
             <span className="whitespace-nowrap">

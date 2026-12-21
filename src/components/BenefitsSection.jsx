@@ -172,11 +172,6 @@ export default function BenefitsSection({
           
           {/* ================= LEFT COLUMN: Light Headline Panel (Neat & Clean Left Alignment) ================= */}
           <div className="w-full lg:w-[31%] xl:w-[30%] bg-gradient-to-br from-white via-[#F8FAFC] to-[#EFF6FF] px-8 sm:px-10 lg:px-10 xl:px-12 py-10 sm:py-12 lg:py-14 flex flex-col justify-center items-start text-left relative overflow-hidden shrink-0 border-b lg:border-b-0 lg:border-r border-slate-200/80">
-            {/* Subtle Eyebrow Badge */}
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-bold uppercase tracking-wider mb-5 border border-slate-200/60 shadow-xs">
-              KEY ADVANTAGES
-            </div>
-
             <h2 className="alpha-h2 w-full font-black text-[#0F172A] tracking-tight text-left flex flex-col gap-2 sm:gap-3">
               <span className="text-slate-900 leading-tight">{titlePrefix}</span>
               {Array.isArray(titleHighlight) ? (

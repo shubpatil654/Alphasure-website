@@ -17,14 +17,14 @@ export default function CareersPage({ onOpenModal }) {
             muted
             playsInline
             poster="/images/careers-hero-poster.jpg"
-            className="w-full h-full object-cover object-top filter brightness-[1.10] contrast-[1.02]"
+            className="w-full h-full object-cover object-center filter brightness-[1.10] contrast-[1.02]"
           >
             <source src="/videos/careers-hero-video.mp4" type="video/mp4" />
             {/* Fallback image */}
             <img
               src="/images/careers-hero-poster.jpg"
               alt="Be part of something bigger than Yourself - Alphasure Careers"
-              className="w-full h-full object-cover object-top filter brightness-[1.10] contrast-[1.02]"
+              className="w-full h-full object-cover object-center filter brightness-[1.10] contrast-[1.02]"
             />
           </video>
 

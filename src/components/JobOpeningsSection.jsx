@@ -173,11 +173,6 @@ export default function JobOpeningsSection({ onOpenModal }) {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-yellow-50 border border-yellow-200 text-[#EAB308] alpha-eyebrow mb-3 sm:mb-4 shadow-xs">
-            <Briefcase size={14} className="text-[#EAB308]" />
-            <span className="tracking-wider uppercase font-extrabold text-xs">Join Our Growing Team</span>
-          </div>
-
           <h2 className="alpha-h2 font-bold text-[#1B2A4A] tracking-tight">
             Current{' '}
             <span className="relative inline-block text-[#EAB308]">

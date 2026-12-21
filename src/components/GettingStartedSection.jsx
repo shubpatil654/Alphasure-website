@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { ArrowRight, MessageCircleMore, FileText, Users } from 'lucide-react';
 import './GettingStartedSection.css';
 
-const STEPS = [
+const DEFAULT_STEPS = [
   {
     number: 1,
     threshold: 12,
@@ -26,7 +26,7 @@ const STEPS = [
   }
 ];
 
-export default function GettingStartedSection({ onOpenModal }) {
+export default function GettingStartedSection({ onOpenModal, steps = DEFAULT_STEPS }) {
   const sectionRef = useRef(null);
   const stickyRef = useRef(null);
   const [scrollProgress, setScrollProgress] = useState(0);
@@ -119,13 +119,15 @@ export default function GettingStartedSection({ onOpenModal }) {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-8 relative z-10">
-              {STEPS.map((step) => {
-                const IconComp = step.icon;
-                const isReached = fillPercent >= step.threshold;
+              {steps.map((step, idx) => {
+                const IconComp = step.icon || DEFAULT_STEPS[idx]?.icon || MessageCircleMore;
+                const threshold = step.threshold ?? DEFAULT_STEPS[idx]?.threshold ?? 50;
+                const stepNum = step.number ?? idx + 1;
+                const isReached = fillPercent >= threshold;
 
                 return (
                   <div
-                    key={step.number}
+                    key={stepNum}
                     className="flex flex-col items-center text-center"
                   >
                     {/* Step Number Circle (Lights Up Smoothly as Bar Reaches It) */}
@@ -136,7 +138,7 @@ export default function GettingStartedSection({ onOpenModal }) {
                           : 'bg-slate-200 text-[#0B192C]/80 ring-4 ring-[#F8FAFC] shadow-sm scale-100'
                       }`}
                     >
-                      {step.number}
+                      {stepNum}
                     </div>
 
                     {/* Step Icon */}

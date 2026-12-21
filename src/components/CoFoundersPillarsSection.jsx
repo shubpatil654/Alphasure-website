@@ -58,10 +58,6 @@ export default function CoFoundersPillarsSection() {
         
         {/* ================= SECTION HEADER ================= */}
         <div className="flex flex-col items-center justify-center text-center mb-10 sm:mb-14">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#EAB308]/10 border border-[#EAB308]/20 text-[#EAB308] font-semibold text-xs uppercase tracking-wider mb-3">
-            The Visionaries Behind Alphasure
-          </div>
-
           <h2 className="alpha-h2 font-bold text-white tracking-tight flex items-center gap-2.5 sm:gap-3.5">
             <span>Management</span>
             <span className="relative inline-block text-[#EAB308]">

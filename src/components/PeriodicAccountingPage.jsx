@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import PeriodicIncludedSection from './PeriodicIncludedSection';
 import PeriodicFourStepProcess from './PeriodicFourStepProcess';
 import PeriodicGettingStartedSection from './PeriodicGettingStartedSection';
@@ -6,7 +6,25 @@ import PeriodicPricingSection from './PeriodicPricingSection';
 import ReviewsSection from './ReviewsSection';
 import FaqSection, { periodicAccountingFaqList } from './FaqSection';
 
+// 4-slot repeating cycle guarantees every word smoothly enters from below and exits upward without ever snapping
+const PERIOD_WORDS = ['month?', 'year?', 'month?', 'year?'];
+
 export default function PeriodicAccountingPage({ onOpenModal }) {
+  const [{ active: wordIndex, prev: prevIndex }, setWordState] = useState({
+    active: 0,
+    prev: -1
+  });
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setWordState((state) => ({
+        prev: state.active,
+        active: (state.active + 1) % PERIOD_WORDS.length
+      }));
+    }, 2800);
+
+    return () => clearInterval(interval);
+  }, []);
   return (
     <div className="w-full min-h-screen">
       {/* ================= HERO SECTION (Exact Reference Mockup Match) ================= */}
@@ -47,10 +65,52 @@ export default function PeriodicAccountingPage({ onOpenModal }) {
                 </span>
               </div>
 
-              {/* Main Headline Title */}
+              {/* Main Headline Title: "Once a [month? / year?]" with smooth Home-style vertical roll */}
               <div className="space-y-1 sm:space-y-2">
-                <h2 className="alpha-h2 font-bold text-white tracking-tight drop-shadow-xl whitespace-normal sm:whitespace-nowrap">
-                  Once a <span className="text-[#EAB308]">month</span> or <span className="text-[#EAB308]">year</span>?
+                <h2 className="alpha-h2 font-bold text-white tracking-tight drop-shadow-xl flex flex-wrap items-baseline gap-x-2.5 sm:gap-x-3.5">
+                  <span className="shrink-0">Once a</span>
+                  <span
+                    className="relative inline-grid overflow-hidden py-3 -my-3 px-1 -mx-1 align-baseline"
+                    style={{
+                      maskImage:
+                        'linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%)',
+                      WebkitMaskImage:
+                        'linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%)'
+                    }}
+                  >
+                    {/* Invisible sizer locking slot width permanently to widest word */}
+                    <span
+                      className="col-start-1 row-start-1 invisible select-none pointer-events-none whitespace-nowrap font-extrabold"
+                      aria-hidden="true"
+                    >
+                      month?
+                    </span>
+
+                    {PERIOD_WORDS.map((word, idx) => {
+                      const isActive = idx === wordIndex;
+                      const isExiting = idx === prevIndex;
+
+                      return (
+                        <span
+                          key={`${word}-${idx}`}
+                          aria-hidden={!isActive}
+                          className={`col-start-1 row-start-1 text-left text-[#FACC15] font-extrabold whitespace-nowrap will-change-transform ${
+                            isActive || isExiting
+                              ? 'transition-[transform,opacity] duration-[900ms] ease-[cubic-bezier(0.16,1,0.3,1)]'
+                              : 'transition-none'
+                          } ${
+                            isActive
+                              ? 'translate-y-0 opacity-100'
+                              : isExiting
+                                ? '-translate-y-[115%] opacity-0'
+                                : 'translate-y-[115%] opacity-0'
+                          }`}
+                        >
+                          {word}
+                        </span>
+                      );
+                    })}
+                  </span>
                 </h2>
                 <h1 className="alpha-h1 font-bold text-white tracking-tight drop-shadow-2xl whitespace-normal sm:whitespace-nowrap">
                   We’re ready <span className="whitespace-nowrap">when you are</span>

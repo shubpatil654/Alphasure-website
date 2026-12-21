@@ -741,10 +741,6 @@ export default function PricingSection({ onOpenModal, structureType = 'pvt-ltd',
         
         {/* Section Heading Header (Clean without extra subtitle text) */}
         <div className="text-center max-w-4xl mx-auto mb-10 sm:mb-12 lg:mb-14">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#EAB308]/15 text-[#A16207] text-xs sm:text-sm font-bold uppercase tracking-wider mb-3 border border-[#EAB308]/30">
-            ALL-INCLUSIVE PRICING
-          </div>
-
           <h2 className="alpha-h2 font-black text-[#0F172A] tracking-tight whitespace-normal sm:whitespace-nowrap">
             Transparent Pricing.{' '}
             <span className="whitespace-nowrap">

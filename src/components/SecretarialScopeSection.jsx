@@ -76,10 +76,6 @@ export default function SecretarialScopeSection({ onOpenModal }) {
         
         {/* Section Header */}
         <div className="text-center max-w-4xl mx-auto mb-10 sm:mb-12 lg:mb-14">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-yellow-50 border border-yellow-200/80 text-[#EAB308] text-xs sm:text-sm font-bold uppercase tracking-wider mb-4 shadow-xs">
-            ANNUAL SECRETARIAL DELIVERABLES
-          </div>
-
           <h2 className="alpha-h2 font-black text-[#0F172A] tracking-tight">
             One Package. Complete{' '}
             <span className="relative inline-block text-[#EAB308]">

@@ -95,10 +95,6 @@ export default function AccountingCompliancePricingSection({ onOpenModal }) {
         
         {/* ================= SECTION HEADING: "accounting and compliance" ================= */}
         <div className="text-center max-w-4xl mx-auto mb-10 sm:mb-12 lg:mb-14">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#A67C52]/10 border border-[#A67C52]/30 text-[#A67C52] text-xs sm:text-sm font-bold uppercase tracking-wider mb-3 sm:mb-4">
-            <Calculator className="w-4 h-4 text-[#A67C52]" />
-            CUSTOM PRICING & PACKAGES
-          </div>
           <h2 className="alpha-h2 font-black text-slate-950 tracking-tight capitalize">
             Accounting and compliance
           </h2>

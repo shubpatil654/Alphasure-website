@@ -51,8 +51,8 @@ export default function RealTimeAccountingPage({ onOpenModal }) {
                 <h2 className="alpha-h2 font-bold text-white tracking-tight drop-shadow-xl whitespace-normal sm:whitespace-nowrap">
                   Know where your <span className="whitespace-nowrap">business stands</span>
                 </h2>
-                <h1 className="alpha-h1 font-bold text-white tracking-tight drop-shadow-2xl whitespace-normal sm:whitespace-nowrap">
-                  -<span className="text-[#EAB308]">Every day.</span>
+                <h1 className="text-5xl sm:text-6xl md:text-[68px] lg:text-[74px] xl:text-[82px] font-extrabold text-white tracking-tight leading-[1.06] drop-shadow-2xl whitespace-normal sm:whitespace-nowrap">
+                  -<span className="text-[#FACC15]">Every day.</span>
                 </h1>
               </div>
 
