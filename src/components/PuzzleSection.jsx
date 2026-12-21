@@ -37,7 +37,7 @@ export default function PuzzleSection() {
             {/* 3D Navy & Golden Yellow Interlocking Puzzle Image */}
             <div className="w-full max-w-[540px] lg:max-w-[580px] rounded-2xl overflow-hidden transition-transform duration-500 hover:scale-[1.02]">
               <img
-                src="/images/puzzle-alphasure-gold.jpg"
+                src="/images/puzzle-alphasure-gold.jpg?v=2"
                 alt="Smart Technology and Accounting Expertise interlocking with Alphasure"
                 className="w-full h-auto object-contain block"
                 loading="eager"

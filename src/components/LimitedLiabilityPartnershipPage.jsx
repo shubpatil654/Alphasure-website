@@ -69,15 +69,15 @@ export default function LimitedLiabilityPartnershipPage({ onOpenModal }) {
             <div className="lg:col-span-7 flex flex-col items-start text-left text-white space-y-6">
               
               {/* Top Outline Pill / Rectangle Badge */}
-              <div className="inline-flex items-center px-4 sm:px-8 md:px-9 py-2.5 sm:py-3.5 md:py-4 rounded-xl sm:rounded-2xl border border-white/60 sm:border-2 sm:border-white/70 bg-black/40 backdrop-blur-md shadow-2xl max-w-full">
-                <span className="text-xs xs:text-sm sm:text-xl md:text-2xl lg:text-[25px] font-bold text-white tracking-wide drop-shadow-md text-center">
+              <div className="inline-flex items-center px-4 sm:px-7 md:px-8 py-2.5 sm:py-3.5 md:py-4 rounded-xl sm:rounded-2xl border border-white/60 sm:border-2 sm:border-white/70 bg-black/40 backdrop-blur-md shadow-2xl max-w-full">
+                <span className="text-xs sm:text-xl md:text-2xl lg:text-[25px] font-bold text-white tracking-wide drop-shadow-md text-left">
                   Limited Liability Partnership - Shared Vision. Shared Success
                 </span>
               </div>
 
               {/* Main Headline Title */}
               <div className="space-y-1.5 sm:space-y-2">
-                <h1 className="text-5xl sm:text-6xl md:text-[64px] lg:text-[68px] xl:text-[74px] font-extrabold text-white tracking-tight leading-[1.06] drop-shadow-2xl">
+                <h1 className="text-4xl sm:text-5xl md:text-[54px] lg:text-[58px] xl:text-[62px] font-extrabold text-white tracking-tight leading-[1.08] drop-shadow-2xl">
                   Fly Together.
                 </h1>
                 <h2 className="text-2xl sm:text-3xl md:text-[34px] lg:text-[34px] xl:text-[40px] font-bold text-white tracking-tight leading-tight drop-shadow-xl whitespace-normal lg:whitespace-nowrap">
