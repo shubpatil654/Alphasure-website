@@ -562,10 +562,10 @@ p, li, blockquote,
    Generous, responsive vertical breathing space across all sections
    ========================================================================== */
 
-/* Standard content sections across the entire website: 80vh canvas + responsive vertical padding */
+/* Standard content sections across the entire website: 70vh canvas + responsive vertical padding */
 section:not([class*="min-h-screen"]):not([class*="min-h-[100"]):not(#hero):not(#services):not(#getting-started) {
-  min-height: 80vh;
-  min-height: 80dvh;
+  min-height: 70vh;
+  min-height: 70dvh;
   display: flex;
   flex-direction: column;
   justify-content: center;

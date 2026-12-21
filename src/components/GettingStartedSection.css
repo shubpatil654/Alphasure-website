@@ -9,7 +9,7 @@
   overflow: visible;
 }
 
-/* Desktop Scroll Runway: pins the 80vh section cleanly below the navbar while the yellow bar fills 0% -> 100% */
+/* Desktop Scroll Runway: pins the 70vh section cleanly below the navbar while the yellow bar fills 0% -> 100% */
 @media (min-width: 1024px) {
   .getting-started-scroll-section {
     height: 210vh;
@@ -19,23 +19,23 @@
   .getting-started-sticky-viewport {
     position: sticky;
     top: var(--header-height, 124px);
-    height: 80vh;
-    height: 80dvh;
-    min-height: 520px;
+    height: 70vh;
+    height: 70dvh;
+    min-height: 480px;
     display: flex;
     align-items: center;
   }
 }
 
-/* Mobile & Tablet: clean 80vh vertical rhythm without tall scroll pinning */
+/* Mobile & Tablet: clean 70vh vertical rhythm without tall scroll pinning */
 @media (max-width: 1023px) {
   .getting-started-sticky-viewport {
     position: relative;
-    min-height: 80vh;
-    min-height: 80dvh;
+    min-height: 70vh;
+    min-height: 70dvh;
     display: flex;
     align-items: center;
-    padding-top: 64px;
-    padding-bottom: 64px;
+    padding-top: 56px;
+    padding-bottom: 56px;
   }
 }
