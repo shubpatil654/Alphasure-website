@@ -111,8 +111,8 @@ export default function Hero({ onOpenModal }) {
           </p>
         </div>
 
-        {/* ================= BOTTOM DOCK: CTAs (LEFT) + HAIRLINE + TRUST METRICS (RIGHT) ================= */}
-        <div className="w-full pt-4 sm:pt-5 border-t border-white/15 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 lg:gap-8">
+        {/* ================= BOTTOM DOCK: CTAs (LEFT) + TRUST METRICS (RIGHT) ================= */}
+        <div className="w-full pt-2 sm:pt-3 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6 lg:gap-8">
           {/* Left: Primary & Secondary CTA Buttons (Side by Side) */}
           <div className="flex flex-row flex-wrap items-center gap-3 sm:gap-4">
             <a
@@ -128,15 +128,9 @@ export default function Hero({ onOpenModal }) {
               type="button"
               className="alpha-btn inline-flex items-center justify-center bg-[#0B192C]/60 hover:bg-[#0B192C]/90 border border-white/40 hover:border-[#FACC15] text-white font-semibold text-sm sm:text-[15px] px-5 sm:px-7 py-3 rounded-lg backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 min-h-[46px] whitespace-nowrap cursor-pointer"
             >
-              Talk to Our Team
+              Talk to an Expert
             </button>
           </div>
-
-          {/* Center Subtle Hairline Divider */}
-          <div
-            className="hidden xl:block flex-1 max-w-[160px] h-px bg-white/25 mx-2"
-            aria-hidden="true"
-          />
 
           {/* Right: Inline Google Reviews & ISO 27001 Trust Indicators */}
           <div className="flex flex-wrap items-center gap-5 sm:gap-7">

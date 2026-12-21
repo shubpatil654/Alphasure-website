@@ -8,7 +8,7 @@
   background: #FFFFFF;
 }
 
-/* Desktop Scroll Runway: pins the 75vh container smoothly while stepping through all 4 services */
+/* Desktop Scroll Runway: pins the 80vh container smoothly while stepping through all 4 services */
 @media (min-width: 1024px) {
   .services-scroll-section {
     height: 240vh;
@@ -20,18 +20,20 @@
   .services-sticky-viewport {
     position: sticky;
     top: 116px;
-    height: 75vh;
-    min-height: 480px;
+    height: 80vh;
+    height: 80dvh;
+    min-height: 520px;
     display: flex;
     align-items: center;
   }
 }
 
-/* Mobile & Tablet: clean 75vh minimum height with tap-to-switch headings */
+/* Mobile & Tablet: clean 80vh minimum height with tap-to-switch headings */
 @media (max-width: 1023px) {
   .services-sticky-viewport {
     position: relative;
-    min-height: 75vh;
+    min-height: 80vh;
+    min-height: 80dvh;
     display: flex;
     align-items: center;
   }

@@ -1,111 +1,70 @@
 import React, { useState } from 'react';
 
-// SVG Vector Logos for 8 Accounting & ERP Platforms
-const NetSuiteLogo = () => (
-  <div className="flex flex-col items-center justify-center">
-    <span className="font-extrabold text-xs sm:text-sm tracking-widest text-[#E1251B] leading-none">
-      ORACLE
-    </span>
-    <span className="font-semibold text-xs sm:text-xs text-[#231F20] tracking-tight mt-0.5">
-      NetSuite
-    </span>
-  </div>
-);
-
-const QuickBooksLogo = () => (
-  <div className="flex items-center gap-1.5 sm:gap-2">
-    <div className="w-6 h-6 sm:w-7 sm:h-7 rounded-full bg-[#2CA01C] flex items-center justify-center text-white font-extrabold text-xs sm:text-sm shrink-0 shadow-xs">
-      qb
-    </div>
-    <div className="flex flex-col text-left">
-      <span className="text-[9px] font-bold text-slate-500 uppercase tracking-wider leading-none">
-        intuit
-      </span>
-      <span className="font-extrabold text-xs sm:text-xs text-slate-900 leading-tight">
-        quickbooks
-      </span>
-    </div>
-  </div>
-);
-
-const XeroLogo = () => (
-  <div className="flex items-center justify-center">
-    <span className="font-extrabold text-xl sm:text-2xl text-[#00B5E2] tracking-tighter lowercase font-sans">
-      xero
-    </span>
-  </div>
-);
-
-const ZohoBooksLogo = () => (
-  <div className="flex items-center gap-1.5 sm:gap-2">
-    <div className="w-6 h-6 sm:w-7 sm:h-7 rounded-lg border-2 border-[#1E88E5] flex items-center justify-center text-[#1E88E5] font-black text-xs shrink-0">
-      z
-    </div>
-    <div className="flex flex-col text-left">
-      <span className="font-extrabold text-xs sm:text-xs text-slate-800 leading-none">
-        Zoho
-      </span>
-      <span className="font-bold text-[10px] sm:text-xs text-[#1E88E5]">
-        Books
-      </span>
-    </div>
-  </div>
-);
-
-const SAPLogo = () => (
-  <div className="flex items-center justify-center">
-    <div className="bg-gradient-to-r from-[#008FD3] to-[#005A9C] px-3 py-1 sm:px-4 sm:py-1 rounded-xs shadow-xs">
-      <span className="font-black text-xs sm:text-sm text-white tracking-wider italic">
-        SAP
-      </span>
-    </div>
-  </div>
-);
-
-const TallyLogo = () => (
-  <div className="flex flex-col items-center justify-center">
-    <span className="font-black text-base sm:text-lg text-[#9B0000] tracking-tight font-serif italic">
-      Tally
-    </span>
-  </div>
-);
-
-const DynamicsLogo = () => (
-  <div className="flex items-center gap-1.5 sm:gap-2">
-    <svg className="w-5 h-5 sm:w-5 sm:h-5 shrink-0" viewBox="0 0 24 24" fill="none">
-      <path d="M4 4H10V10H4V4Z" fill="#0078D4" />
-      <path d="M14 4H20V10H14V4Z" fill="#5B5FC7" />
-      <path d="M4 14H10V20H4V14Z" fill="#00B7C3" />
-      <path d="M14 14H20V20H14V14Z" fill="#0078D4" />
-    </svg>
-    <div className="flex flex-col text-left">
-      <span className="text-[8px] font-bold text-slate-500 uppercase tracking-tight leading-none">
-        Microsoft
-      </span>
-      <span className="font-extrabold text-[10px] sm:text-[11px] text-slate-900 leading-tight">
-        Dynamics 365
-      </span>
-    </div>
-  </div>
-);
-
-const OdooLogo = () => (
-  <div className="flex items-center justify-center">
-    <span className="font-black text-lg sm:text-xl text-[#714B67] tracking-tight lowercase">
-      odoo
-    </span>
-  </div>
-);
-
 const softwareList = [
-  { id: 'netsuite', name: 'Oracle NetSuite', component: NetSuiteLogo, angle: -90, speed: '2.4s' },
-  { id: 'quickbooks', name: 'Intuit QuickBooks', component: QuickBooksLogo, angle: -45, speed: '2.8s' },
-  { id: 'xero', name: 'Xero', component: XeroLogo, angle: 0, speed: '2.2s' },
-  { id: 'zohobooks', name: 'Zoho Books', component: ZohoBooksLogo, angle: 45, speed: '3.0s' },
-  { id: 'sap', name: 'SAP', component: SAPLogo, angle: 90, speed: '2.5s' },
-  { id: 'tally', name: 'Tally', component: TallyLogo, angle: 135, speed: '2.7s' },
-  { id: 'dynamics', name: 'Microsoft Dynamics 365', component: DynamicsLogo, angle: 180, speed: '2.3s' },
-  { id: 'odoo', name: 'Odoo', component: OdooLogo, angle: 225, speed: '2.9s' },
+  {
+    id: 'netsuite',
+    name: 'Oracle NetSuite',
+    logo: '/images/software/netsuite.png',
+    imgClass: 'w-[84%] max-h-[54px] object-contain',
+    angle: -90,
+    speed: '2.4s'
+  },
+  {
+    id: 'quickbooks',
+    name: 'Intuit QuickBooks',
+    logo: '/images/software/quickbooks.svg',
+    imgClass: 'w-[88%] max-h-[46px] object-contain',
+    angle: -45,
+    speed: '2.8s'
+  },
+  {
+    id: 'xero',
+    name: 'Xero',
+    logo: '/images/software/xero.svg',
+    imgClass: 'w-[58%] max-h-[68px] object-contain',
+    angle: 0,
+    speed: '2.2s'
+  },
+  {
+    id: 'zohobooks',
+    name: 'Zoho Books',
+    logo: '/images/software/zoho-books.svg',
+    imgClass: 'w-[84%] max-h-[48px] object-contain',
+    angle: 45,
+    speed: '3.0s'
+  },
+  {
+    id: 'sap',
+    name: 'SAP',
+    logo: '/images/software/sap.svg',
+    imgClass: 'w-[68%] max-h-[42px] object-contain',
+    angle: 90,
+    speed: '2.5s'
+  },
+  {
+    id: 'tally',
+    name: 'Tally',
+    logo: '/images/software/tally.png',
+    imgClass: 'w-[84%] max-h-[54px] object-contain',
+    angle: 135,
+    speed: '2.7s'
+  },
+  {
+    id: 'dynamics',
+    name: 'Microsoft Dynamics 365',
+    logo: '/images/software/dynamics365.svg',
+    imgClass: 'w-[88%] max-h-[48px] object-contain',
+    angle: 180,
+    speed: '2.3s'
+  },
+  {
+    id: 'odoo',
+    name: 'Odoo',
+    logo: '/images/software/odoo.svg',
+    imgClass: 'w-[74%] max-h-[36px] object-contain',
+    angle: 225,
+    speed: '2.9s'
+  }
 ];
 
 export default function SoftwareNetworkSection() {
@@ -117,15 +76,12 @@ export default function SoftwareNetworkSection() {
 
   return (
     <section className="software-network-section relative w-full bg-white overflow-hidden select-none border-t border-slate-100">
-
       {/* Subtle Light Ambient Radial Glow Behind Software Network */}
-      <div className="absolute top-1/2 left-1/4 -translate-x-1/2 -translate-y-1/2 w-[520px] h-[520px] bg-blue-400/[0.08] rounded-full blur-3xl pointer-events-none"></div>
+      <div className="absolute top-1/2 left-1/4 -translate-x-1/2 -translate-y-1/2 w-[520px] h-[520px] bg-blue-400/[0.08] rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-
         {/* 2-Column Split: Left Side Logos Network Diagram | Right Side Heading & Content */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center w-full">
-
           {/* ================= RIGHT COLUMN (Desktop): Heading & Description ================= */}
           <div className="order-1 lg:order-2 lg:col-span-7 flex flex-col justify-center text-center lg:text-left lg:pl-6">
             <h2 className="text-[clamp(1.45rem,6vw,2.75rem)] lg:text-[clamp(2.1rem,3.35vw,3.35rem)] leading-[1.12] font-extrabold text-[#1B2A4A] tracking-[-0.02em]">
@@ -138,7 +94,8 @@ export default function SoftwareNetworkSection() {
               </span>
             </h2>
             <p className="alpha-large-body text-slate-600 font-normal mt-4 sm:mt-6 leading-relaxed">
-              Because your accounting solution should adapt to you, not the <span className="whitespace-nowrap">other way around.</span>
+              Because your accounting solution should adapt to you, not the{' '}
+              <span className="whitespace-nowrap">other way around.</span>
             </p>
 
             {/* Feature Highlights */}
@@ -146,43 +103,45 @@ export default function SoftwareNetworkSection() {
               <div className="flex items-center gap-3">
                 <div className="w-7 h-7 rounded-full bg-yellow-50 text-[#EAB308] flex items-center justify-center shrink-0">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
-                    <polyline points="20 6 9 17 4 12"></polyline>
+                    <polyline points="20 6 9 17 4 12" />
                   </svg>
                 </div>
-                <span className="text-slate-700 font-bold text-sm sm:text-base">Any Software. No Restrictions.</span>
+                <span className="text-slate-700 font-bold text-sm sm:text-base">
+                  Any Software. No Restrictions.
+                </span>
               </div>
 
               <div className="flex items-center gap-3">
                 <div className="w-7 h-7 rounded-full bg-yellow-50 text-[#EAB308] flex items-center justify-center shrink-0">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
-                    <polyline points="20 6 9 17 4 12"></polyline>
+                    <polyline points="20 6 9 17 4 12" />
                   </svg>
                 </div>
-                <span className="text-slate-700 font-bold text-sm sm:text-base">Seamless Integration With Your Processes.</span>
+                <span className="text-slate-700 font-bold text-sm sm:text-base">
+                  Seamless Integration With Your Processes.
+                </span>
               </div>
 
               <div className="flex items-center gap-3">
                 <div className="w-7 h-7 rounded-full bg-yellow-50 text-[#EAB308] flex items-center justify-center shrink-0">
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
-                    <polyline points="20 6 9 17 4 12"></polyline>
+                    <polyline points="20 6 9 17 4 12" />
                   </svg>
                 </div>
-                <span className="text-slate-700 font-bold text-sm sm:text-base">Expert People Behind the Technology</span>
+                <span className="text-slate-700 font-bold text-sm sm:text-base">
+                  Expert People Behind the Technology
+                </span>
               </div>
             </div>
-
           </div>
 
           {/* ================= LEFT COLUMN (Desktop): Circular Software Integration Network Diagram ================= */}
           <div className="order-2 lg:order-1 lg:col-span-5 flex justify-center items-center w-full">
-
             {/* Desktop & Tablet Circular Network Diagram (800x800 scaling viewBox) */}
             <div className="relative w-full max-w-[480px] lg:max-w-[530px] aspect-square mx-auto hidden sm:block">
-
               {/* SVG Vector Connections Layer */}
               <svg className="absolute inset-0 w-full h-full pointer-events-none z-0" viewBox="0 0 800 800">
                 <defs>
-                  {/* Neon Blue Glow Filter for Data Nodes on Light Background */}
                   <filter id="glow-neon-light" x="-100%" y="-100%" width="300%" height="300%">
                     <feGaussianBlur stdDeviation="3" result="blur" />
                     <feMerge>
@@ -196,7 +155,6 @@ export default function SoftwareNetworkSection() {
                   const angleRad = (item.angle * Math.PI) / 180;
                   const targetX = center + radius * Math.cos(angleRad);
                   const targetY = center + radius * Math.sin(angleRad);
-
                   const isHovered = hoveredSoftware === item.id;
 
                   return (
@@ -262,10 +220,7 @@ export default function SoftwareNetworkSection() {
               </svg>
 
               {/* Central Hub Component: Alphasure */}
-              <div
-                className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-[180px] h-[180px] sm:w-[200px] sm:h-[200px] rounded-full bg-white border-4 border-blue-500/30 shadow-[0_16px_50px_rgba(37,99,235,0.18)] flex flex-col items-center justify-center p-5 transition-all duration-300 hover:scale-105 hover:shadow-[0_20px_60px_rgba(37,99,235,0.3)]"
-              >
-                {/* Alphasure Brand Logo Icon */}
+              <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 w-[180px] h-[180px] sm:w-[200px] sm:h-[200px] rounded-full bg-white border-4 border-blue-500/30 shadow-[0_16px_50px_rgba(37,99,235,0.18)] flex flex-col items-center justify-center p-5 transition-all duration-300 hover:scale-105 hover:shadow-[0_20px_60px_rgba(37,99,235,0.3)]">
                 <div className="w-12 h-12 sm:w-14 sm:h-14 mb-1 flex items-center justify-center">
                   <img
                     src="/images/alphasure-logo-v3.png"
@@ -273,53 +228,55 @@ export default function SoftwareNetworkSection() {
                     className="w-full h-full object-contain filter drop-shadow-md"
                   />
                 </div>
-
                 <span className="text-xl sm:text-2xl font-black text-[#1B2A4A] tracking-tight">
                   Alphasure
                 </span>
               </div>
 
-              {/* 8 Surrounding Software Nodes */}
+              {/* 8 Surrounding Official Software Logo Nodes */}
               {softwareList.map((item) => {
                 const angleRad = (item.angle * Math.PI) / 180;
                 const leftPct = 50 + (radius / 400) * 50 * Math.cos(angleRad);
                 const topPct = 50 + (radius / 400) * 50 * Math.sin(angleRad);
-
-                const LogoComponent = item.component;
                 const isHovered = hoveredSoftware === item.id;
 
                 return (
                   <div
                     key={item.id}
+                    title={item.name}
                     onMouseEnter={() => setHoveredSoftware(item.id)}
                     onMouseLeave={() => setHoveredSoftware(null)}
                     style={{
                       left: `${leftPct}%`,
-                      top: `${topPct}%`,
+                      top: `${topPct}%`
                     }}
-                    className={`group absolute z-10 -translate-x-1/2 -translate-y-1/2 w-[110px] h-[110px] sm:w-[125px] sm:h-[125px] rounded-full bg-white border-2 transition-all duration-300 cursor-pointer flex items-center justify-center p-3 ${isHovered
-                      ? 'border-blue-500 shadow-[0_12px_35px_rgba(37,99,235,0.25)] scale-125 -translate-y-3 z-30 ring-4 ring-blue-500/20'
-                      : 'border-slate-200/90 shadow-md hover:shadow-xl hover:border-blue-400'
-                      }`}
+                    className={`group absolute z-10 -translate-x-1/2 -translate-y-1/2 w-[112px] h-[112px] sm:w-[126px] sm:h-[126px] rounded-full bg-white border-2 transition-all duration-300 cursor-pointer flex items-center justify-center p-2.5 ${
+                      isHovered
+                        ? 'border-blue-500 shadow-[0_12px_35px_rgba(37,99,235,0.25)] scale-125 -translate-y-3 z-30 ring-4 ring-blue-500/20'
+                        : 'border-slate-200/90 shadow-md hover:shadow-xl hover:border-blue-400'
+                    }`}
                   >
-                    <div className="transform transition-transform duration-300 group-hover:scale-110">
-                      <LogoComponent />
-                    </div>
+                    <img
+                      src={item.logo}
+                      alt={item.name}
+                      loading="lazy"
+                      className={`${item.imgClass} transition-transform duration-300 group-hover:scale-105 select-none pointer-events-none`}
+                    />
                   </div>
                 );
               })}
-
             </div>
 
             {/* Mobile Adaptive Layout */}
             <div className="sm:hidden flex flex-col items-center gap-6 w-full">
               {/* Mobile Central Hub */}
               <div className="w-[160px] h-[160px] rounded-full bg-white border-4 border-blue-400/40 shadow-xl flex flex-col items-center justify-center p-4">
-                <div className="w-12 h-12 mb-1">
-                  <svg className="w-full h-full" viewBox="0 0 100 100" fill="none">
-                    <path d="M50 10 L88 82 H12 Z" fill="#1D70F5" />
-                    <path d="M32 82 C42 62, 58 52, 74 42" stroke="white" strokeWidth="6" strokeLinecap="round" />
-                  </svg>
+                <div className="w-12 h-12 mb-1 flex items-center justify-center">
+                  <img
+                    src="/images/alphasure-logo-v3.png"
+                    alt="Alphasure Logo"
+                    className="w-full h-full object-contain"
+                  />
                 </div>
                 <span className="text-xl font-black text-[#1B2A4A]">
                   Alphasure
@@ -328,26 +285,24 @@ export default function SoftwareNetworkSection() {
 
               {/* Mobile Software Grid */}
               <div className="grid grid-cols-2 gap-3 w-full">
-                {softwareList.map((item) => {
-                  const LogoComponent = item.component;
-                  return (
-                    <div
-                      key={item.id}
-                      className="bg-white border border-slate-200 rounded-2xl p-4 flex items-center justify-center h-20 shadow-md"
-                    >
-                      <LogoComponent />
-                    </div>
-                  );
-                })}
+                {softwareList.map((item) => (
+                  <div
+                    key={item.id}
+                    className="bg-white border border-slate-200 rounded-2xl p-4 flex items-center justify-center h-20 shadow-md"
+                  >
+                    <img
+                      src={item.logo}
+                      alt={item.name}
+                      loading="lazy"
+                      className="max-w-[82%] max-h-[42px] object-contain"
+                    />
+                  </div>
+                ))}
               </div>
             </div>
-
           </div>
-
         </div>
-
       </div>
     </section>
   );
 }
-

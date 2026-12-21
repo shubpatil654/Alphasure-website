@@ -421,7 +421,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                     style={{ minHeight: 'unset' }}
                     className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-yellow-50 hover:bg-yellow-100 border border-yellow-200/80 text-[#EAB308] font-bold text-xs sm:text-sm transition-all cursor-pointer"
                   >
-                    <span>Talk to an Expert Advisor</span>
+                    <span>Talk to an Expert</span>
                     <ArrowRight className="w-3.5 h-3.5" />
                   </button>
                 </div>
@@ -742,7 +742,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
             onClick={onOpenModal}
             className="bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-[11px] xl:text-xs uppercase font-extrabold tracking-wider px-3.5 py-2.5 xl:px-6 xl:py-3 rounded-xl shadow-lg shadow-yellow-500/25 hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 whitespace-nowrap cursor-pointer"
           >
-            TALK TO OUR TEAM
+            TALK TO AN EXPERT
           </button>
         </div>
 
@@ -752,7 +752,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
             onClick={onOpenModal}
             className="bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-[10px] sm:text-xs uppercase font-extrabold px-2.5 py-1.5 sm:px-4 sm:py-2 rounded-lg sm:rounded-xl shadow-md shadow-yellow-500/25 active:scale-95 transition-all whitespace-nowrap cursor-pointer flex-shrink-0"
           >
-            TALK TO TEAM
+            TALK TO AN EXPERT
           </button>
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -979,7 +979,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                 className="w-full bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-xs uppercase font-bold tracking-wider py-3 rounded-xl shadow-md shadow-yellow-500/25 text-center flex items-center justify-center gap-2 transition-colors cursor-pointer"
               >
                 <PhoneCall size={14} />
-                TALK TO OUR TEAM
+                TALK TO AN EXPERT
               </button>
             </div>
           </nav>
