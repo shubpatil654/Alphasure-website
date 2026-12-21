@@ -191,7 +191,7 @@ export default function PeriodicPricingSection({ onOpenModal }) {
               className={`w-full py-3.5 sm:py-4 rounded-2xl font-extrabold text-base tracking-wide flex items-center justify-center gap-2 transition-all duration-300 transform hover:scale-[1.02] active:scale-98 shadow-md cursor-pointer ${
                 billingCycle === 'monthly'
                   ? 'bg-white/20 hover:bg-white/30 text-white backdrop-blur-md border border-white/40 shadow-blue-900/25'
-                  : 'bg-gradient-to-r from-[#EAB308] to-[#CA8A04] hover:from-[#CA8A04] hover:to-[#A16207] text-[#0B192C] shadow-yellow-500/25'
+                  : 'bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] shadow-yellow-500/25'
               }`}
             >
               <span>Get Started</span>
@@ -332,7 +332,7 @@ export default function PeriodicPricingSection({ onOpenModal }) {
               className={`w-full py-3.5 sm:py-4 rounded-2xl font-extrabold text-base tracking-wide flex items-center justify-center gap-2 transition-all duration-300 transform hover:scale-[1.02] active:scale-98 shadow-md cursor-pointer ${
                 billingCycle === 'yearly'
                   ? 'bg-white/20 hover:bg-white/30 text-white backdrop-blur-md border border-white/40 shadow-blue-900/25'
-                  : 'bg-gradient-to-r from-[#EAB308] to-[#CA8A04] hover:from-[#CA8A04] hover:to-[#A16207] text-[#0B192C] shadow-yellow-500/25'
+                  : 'bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] shadow-yellow-500/25'
               }`}
             >
               <span>Get Started</span>

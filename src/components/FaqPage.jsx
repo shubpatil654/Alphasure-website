@@ -111,7 +111,7 @@ export default function FaqPage({ onOpenModal }) {
                     onClick={() => setSelectedCategory(cat)}
                     className={`px-3.5 sm:px-4 py-2 sm:py-2.5 rounded-xl text-xs sm:text-sm font-bold tracking-wide whitespace-nowrap transition-all duration-200 cursor-pointer flex items-center gap-2 shrink-0 ${
                       isActive
-                        ? 'bg-[#EAB308] text-[#0B192C] shadow-lg shadow-yellow-500/25 scale-[1.02]'
+                        ? 'bg-[#FACC15] text-[#0B192C] shadow-lg shadow-yellow-500/25 scale-[1.02]'
                         : 'bg-white/10 text-white/80 hover:bg-white/20 hover:text-white border border-white/10'
                     }`}
                   >
@@ -209,7 +209,7 @@ export default function FaqPage({ onOpenModal }) {
                   setSearchQuery('');
                   setSelectedCategory('All');
                 }}
-                className="px-5 py-2.5 rounded-xl bg-[#0B192C] text-white text-xs font-bold hover:bg-[#EAB308] hover:text-[#0B192C] transition-colors cursor-pointer"
+                className="px-5 py-2.5 rounded-xl bg-[#0B192C] text-white text-xs font-bold hover:bg-[#FACC15] hover:text-[#0B192C] transition-colors cursor-pointer"
               >
                 Reset Filters
               </button>
@@ -267,7 +267,7 @@ export default function FaqPage({ onOpenModal }) {
                             aria-label={isOpen ? "Collapse answer" : "Expand answer"}
                             className={`w-7 h-7 sm:w-8 sm:h-8 rounded-full flex items-center justify-center shrink-0 transition-all duration-300 ${
                               isOpen 
-                                ? 'bg-[#EAB308] text-[#0B192C] shadow-md rotate-180' 
+                                ? 'bg-[#FACC15] text-[#0B192C] shadow-md rotate-180' 
                                 : 'bg-slate-100 text-slate-600 group-hover:bg-[#EAB308] group-hover:text-white border border-slate-200 rotate-0'
                             }`}
                           >
@@ -330,7 +330,7 @@ export default function FaqPage({ onOpenModal }) {
             <div className="z-10 shrink-0">
               <button
                 onClick={onOpenModal}
-                className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-8 py-3.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/25 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
+                className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-8 py-3.5 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/25 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
               >
                 Ask an Expert
               </button>

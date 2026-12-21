@@ -193,7 +193,7 @@ export default function AccountingCompliancePricingSection({ onOpenModal }) {
             <div className="pt-3 sm:pt-4 flex flex-col sm:flex-row items-center justify-center gap-4 border-t border-[#EFE6DA]/90">
               <button
                 type="submit"
-                className="w-full sm:w-auto px-10 py-4 sm:px-12 sm:py-4.5 rounded-2xl bg-gradient-to-r from-[#FACC15] via-[#EAB308] to-[#CA8A04] hover:from-[#FDE047] hover:to-[#EAB308] text-[#0B192C] font-black text-base sm:text-lg tracking-wide shadow-xl hover:shadow-[#FACC15]/40 transition-all duration-300 transform hover:scale-[1.02] active:scale-95 cursor-pointer flex items-center justify-center gap-2.5"
+                className="w-full sm:w-auto px-10 py-4 sm:px-12 sm:py-4.5 rounded-2xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] font-black text-base sm:text-lg tracking-wide shadow-xl hover:shadow-[#FACC15]/40 transition-all duration-300 transform hover:scale-[1.02] active:scale-95 cursor-pointer flex items-center justify-center gap-2.5"
               >
                 <span>Show Pricing</span>
                 <ArrowRight className="w-5 h-5" />
@@ -289,7 +289,7 @@ export default function AccountingCompliancePricingSection({ onOpenModal }) {
                     <div className="pt-2">
                       <button
                         onClick={onOpenModal}
-                        className="w-full py-4 sm:py-4.5 rounded-2xl bg-gradient-to-r from-[#FACC15] via-[#EAB308] to-[#CA8A04] hover:from-[#FDE047] hover:to-[#EAB308] text-[#0B192C] font-extrabold text-base sm:text-lg tracking-wide shadow-xl hover:shadow-[#FACC15]/40 transition-all duration-300 transform hover:scale-[1.02] active:scale-95 cursor-pointer flex items-center justify-center gap-2.5"
+                        className="w-full py-4 sm:py-4.5 rounded-2xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] font-extrabold text-base sm:text-lg tracking-wide shadow-xl hover:shadow-[#FACC15]/40 transition-all duration-300 transform hover:scale-[1.02] active:scale-95 cursor-pointer flex items-center justify-center gap-2.5"
                       >
                         <span>{isCustomPlan ? 'Request a Custom Quote' : 'Get Started with this Plan'}</span>
                         <ArrowRight className="w-5 h-5" />

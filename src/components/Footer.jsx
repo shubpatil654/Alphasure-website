@@ -66,7 +66,7 @@ export default function Footer({ onOpenModal, onNavigate }) {
           <div className="z-10 flex-shrink-0">
             <button
               onClick={onOpenModal}
-              className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-7 py-3.5 sm:px-9 rounded-xl bg-gradient-to-r from-[#EAB308] to-[#CA8A04] hover:from-[#CA8A04] hover:to-[#A16207] text-[#0B192C] tracking-wider uppercase shadow-xl hover:shadow-[#EAB308]/20 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer"
+              className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-7 py-3.5 sm:px-9 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] tracking-wider uppercase shadow-xl hover:shadow-[#EAB308]/20 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer"
             >
               Get Free Consultation
             </button>
@@ -122,7 +122,7 @@ export default function Footer({ onOpenModal, onNavigate }) {
                   href="https://www.google.com/maps/search/?api=1&query=Alphasure%2C+RGP6%2B6MF%2C+Hanuman+Nagar%2C+Hindwadi%2C+Belagavi%2C+Karnataka+590011"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="absolute bottom-2.5 right-2.5 px-3 py-1.5 rounded-lg bg-[#070D1B]/90 hover:bg-[#EAB308] hover:text-[#0B192C] text-[11px] font-bold text-white border border-slate-700/80 shadow-lg transition-all duration-200 flex items-center gap-1.5 backdrop-blur-sm cursor-pointer"
+                  className="absolute bottom-2.5 right-2.5 px-3 py-1.5 rounded-lg bg-[#070D1B]/90 hover:bg-[#FACC15] hover:text-[#0B192C] text-[11px] font-bold text-white border border-slate-700/80 shadow-lg transition-all duration-200 flex items-center gap-1.5 backdrop-blur-sm cursor-pointer"
                   title="Open exact location in Google Maps"
                 >
                   <MapPin size={12} className="text-[#EAB308] group-hover:text-white transition-colors" />
@@ -238,7 +238,7 @@ export default function Footer({ onOpenModal, onNavigate }) {
 
             <button
               onClick={scrollToTop}
-              className="p-2 rounded-xl bg-slate-800 hover:bg-[#EAB308] text-slate-300 hover:text-white border border-slate-700/60 transition-all duration-200 flex items-center justify-center cursor-pointer"
+              className="p-2 rounded-xl bg-slate-800 hover:bg-[#FACC15] text-slate-300 hover:text-[#0B192C] border border-slate-700/60 transition-all duration-200 flex items-center justify-center cursor-pointer"
               title="Back to top"
               aria-label="Back to top"
             >

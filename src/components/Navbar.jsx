@@ -270,7 +270,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
               type="button"
               onClick={(e) => handleNavClick(e, 'pricing')}
               style={{ minHeight: 'unset' }}
-              className="inline-flex items-center justify-center bg-[#0B192C] hover:bg-[#EAB308] hover:text-[#0B192C] text-white text-xs sm:text-sm font-bold px-4 sm:px-5 py-1.5 sm:py-2 rounded-md shadow-sm transition-colors duration-200 whitespace-nowrap cursor-pointer"
+              className="inline-flex items-center justify-center bg-[#0B192C] hover:bg-[#FACC15] hover:text-[#0B192C] text-white text-xs sm:text-sm font-bold px-4 sm:px-5 py-1.5 sm:py-2 rounded-md shadow-sm transition-colors duration-200 whitespace-nowrap cursor-pointer"
             >
               Know More
             </button>
@@ -740,7 +740,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
         <div className="hidden lg:block flex-shrink-0">
           <button
             onClick={onOpenModal}
-            className="bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-[11px] xl:text-xs uppercase font-extrabold tracking-wider px-3.5 py-2.5 xl:px-6 xl:py-3 rounded-xl shadow-lg shadow-yellow-500/25 hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 whitespace-nowrap cursor-pointer"
+            className="bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-[11px] xl:text-xs uppercase font-extrabold tracking-wider px-3.5 py-2.5 xl:px-6 xl:py-3 rounded-xl shadow-lg shadow-yellow-500/25 hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 whitespace-nowrap cursor-pointer"
           >
             TALK TO OUR TEAM
           </button>
@@ -750,7 +750,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
         <div className="flex lg:hidden items-center gap-1.5 sm:gap-2 flex-shrink-0">
           <button
             onClick={onOpenModal}
-            className="bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-[10px] sm:text-xs uppercase font-extrabold px-2.5 py-1.5 sm:px-4 sm:py-2 rounded-lg sm:rounded-xl shadow-md shadow-yellow-500/25 active:scale-95 transition-all whitespace-nowrap cursor-pointer flex-shrink-0"
+            className="bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-[10px] sm:text-xs uppercase font-extrabold px-2.5 py-1.5 sm:px-4 sm:py-2 rounded-lg sm:rounded-xl shadow-md shadow-yellow-500/25 active:scale-95 transition-all whitespace-nowrap cursor-pointer flex-shrink-0"
           >
             TALK TO TEAM
           </button>
@@ -976,7 +976,7 @@ export default function Navbar({ onOpenModal, activePage = 'home', onNavigate })
                   setMobileMenuOpen(false);
                   onOpenModal();
                 }}
-                className="w-full bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs uppercase font-bold tracking-wider py-3 rounded-xl shadow-md shadow-yellow-500/25 text-center flex items-center justify-center gap-2 transition-colors cursor-pointer"
+                className="w-full bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-xs uppercase font-bold tracking-wider py-3 rounded-xl shadow-md shadow-yellow-500/25 text-center flex items-center justify-center gap-2 transition-colors cursor-pointer"
               >
                 <PhoneCall size={14} />
                 TALK TO OUR TEAM

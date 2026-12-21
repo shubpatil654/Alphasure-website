@@ -496,7 +496,7 @@ export default function AnnualComplianceServicesSection({ onOpenModal }) {
         <div className="mt-12 sm:mt-14 text-center">
           <button
             onClick={onOpenModal}
-            className="inline-flex items-center gap-3 px-8 sm:px-9 py-3.5 sm:py-4 rounded-2xl bg-gradient-to-r from-[#004B99] via-[#003878] to-[#012551] hover:from-[#0055B3] hover:to-[#002B5C] text-white font-extrabold text-sm sm:text-base tracking-wide shadow-xl hover:shadow-blue-900/35 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer"
+            className="inline-flex items-center gap-3 px-8 sm:px-9 py-3.5 sm:py-4 rounded-2xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] font-extrabold text-sm sm:text-base tracking-wide shadow-xl hover:shadow-yellow-500/30 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer"
           >
             <span>Get Complete Secretarial Coverage</span>
             <ArrowRight className="w-5 h-5" />

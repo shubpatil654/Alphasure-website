@@ -215,7 +215,7 @@ export default function PricingTableSection({ onOpenModal }) {
         <div className="mt-8 sm:mt-10 text-center w-full sm:w-auto">
           <button
             onClick={onOpenModal}
-            className="w-full sm:w-auto px-7 py-3 sm:px-9 sm:py-3.5 rounded-xl bg-gradient-to-r from-[#FACC15] to-[#CA8A04] hover:from-[#FDE047] hover:to-[#EAB308] text-[#0B192C] font-bold text-sm sm:text-base tracking-wide shadow-lg shadow-yellow-500/25 hover:shadow-yellow-500/35 transition-all duration-200 transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer"
+            className="w-full sm:w-auto px-7 py-3 sm:px-9 sm:py-3.5 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] font-bold text-sm sm:text-base tracking-wide shadow-lg shadow-yellow-500/25 hover:shadow-yellow-500/35 transition-all duration-200 transform hover:-translate-y-0.5 active:translate-y-0 cursor-pointer"
           >
             Get Started with Your Package
           </button>

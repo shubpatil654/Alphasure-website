@@ -240,7 +240,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
             </p>
             <button
               onClick={(e) => handleOpenApply({ id: 'general-opening', title: 'Open Application (General)', department: 'General', location: 'India (Hybrid / Remote)' }, e)}
-              className="px-6 py-2.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs sm:text-sm font-bold shadow-md transition-all cursor-pointer"
+              className="px-6 py-2.5 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-xs sm:text-sm font-bold shadow-md transition-all cursor-pointer"
             >
               Send Open Application
             </button>
@@ -295,7 +295,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                     <div className="flex items-center gap-3 shrink-0 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100">
                       <button
                         onClick={(e) => handleOpenApply(job, e)}
-                        className="px-5 py-2.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs sm:text-sm font-extrabold uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all transform hover:scale-105 active:scale-95 cursor-pointer"
+                        className="px-5 py-2.5 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-xs sm:text-sm font-extrabold uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all transform hover:scale-105 active:scale-95 cursor-pointer"
                       >
                         Apply Now
                       </button>
@@ -361,7 +361,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                         </span>
                         <button
                           onClick={(e) => handleOpenApply(job, e)}
-                          className="px-6 py-2 rounded-xl bg-[#0B192C] hover:bg-[#EAB308] hover:text-[#0B192C] text-white text-xs font-bold transition-colors cursor-pointer"
+                          className="px-6 py-2 rounded-xl bg-[#0B192C] hover:bg-[#FACC15] hover:text-[#0B192C] text-white text-xs font-bold transition-colors cursor-pointer"
                         >
                           Submit Your Application
                         </button>
@@ -410,7 +410,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                 <button
                   type="button"
                   onClick={handleCloseApply}
-                  className="px-6 py-2.5 rounded-xl bg-[#0B192C] text-white text-xs font-bold hover:bg-[#EAB308] hover:text-[#0B192C] transition-colors cursor-pointer"
+                  className="px-6 py-2.5 rounded-xl bg-[#0B192C] text-white text-xs font-bold hover:bg-[#FACC15] hover:text-[#0B192C] transition-colors cursor-pointer"
                 >
                   Close Window
                 </button>
@@ -635,7 +635,7 @@ export default function JobOpeningsSection({ onOpenModal }) {
                     <button
                       type="submit"
                       disabled={isSubmitting}
-                      className="w-full py-3.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/25 transition-all cursor-pointer flex items-center justify-center gap-2 disabled:opacity-60"
+                      className="w-full py-3.5 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/25 transition-all cursor-pointer flex items-center justify-center gap-2 disabled:opacity-60"
                     >
                       <Send className="w-4 h-4" />
                       <span>{isSubmitting ? 'Submitting Application...' : 'Submit Application'}</span>

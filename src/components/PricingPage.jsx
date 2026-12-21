@@ -53,7 +53,7 @@ export default function PricingPage({ onOpenModal }) {
               <div className="pt-2 sm:pt-4">
                 <button
                   onClick={onOpenModal}
-                  className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-9 py-3.5 sm:px-10 rounded-2xl bg-gradient-to-r from-[#FACC15] via-[#EAB308] to-[#CA8A04] hover:from-[#FDE047] hover:to-[#EAB308] text-[#0B192C] tracking-wide shadow-xl hover:shadow-[#FACC15]/40 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-2.5"
+                  className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-9 py-3.5 sm:px-10 rounded-2xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] tracking-wide shadow-xl hover:shadow-[#FACC15]/40 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-2.5"
                 >
                   <span>See Pricing</span>
                 </button>

@@ -84,11 +84,11 @@
 }
 
 .fan360-service-box.is-active {
-  background: #EAB308;
-  border-color: #EAB308;
+  background: #FACC15;
+  border-color: #FACC15;
   color: #0B192C;
   transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(234, 179, 8, 0.3);
+  box-shadow: 0 10px 24px rgba(250, 204, 21, 0.35);
 }
 
 .fan360-service-box:focus-visible {

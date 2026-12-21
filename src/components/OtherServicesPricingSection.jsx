@@ -220,7 +220,7 @@ export default function OtherServicesPricingSection({ onOpenModal }) {
         <div className="mt-6 sm:mt-7 text-center">
           <button
             onClick={onOpenModal}
-            className="px-7 py-2.5 sm:px-8 sm:py-3 rounded-full bg-gradient-to-r from-[#EAB308] to-[#CA8A04] hover:from-[#CA8A04] hover:to-[#A16207] text-[#0B192C] font-bold text-sm sm:text-base tracking-wide shadow-lg hover:shadow-yellow-500/25 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-2 mx-auto"
+            className="px-7 py-2.5 sm:px-8 sm:py-3 rounded-full bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] font-bold text-sm sm:text-base tracking-wide shadow-lg hover:shadow-yellow-500/25 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer flex items-center gap-2 mx-auto"
           >
             <span>Ask for Quote</span>
             <ArrowRight className="w-4 h-4 stroke-[2.5]" />

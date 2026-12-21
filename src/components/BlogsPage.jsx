@@ -268,7 +268,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
 
               <button
                 onClick={onOpenModal}
-                className="shrink-0 bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs sm:text-sm font-extrabold tracking-wider uppercase px-6 py-3.5 rounded-xl shadow-lg hover:shadow-yellow-500/25 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
+                className="shrink-0 bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-xs sm:text-sm font-extrabold tracking-wider uppercase px-6 py-3.5 rounded-xl shadow-lg hover:shadow-yellow-500/25 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
               >
                 Book a Free Consultation
               </button>
@@ -345,7 +345,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
                         onClick={() => setSelectedCategory(cat)}
                         className={`px-4 sm:px-5 py-2 sm:py-2.5 rounded-xl text-xs sm:text-sm font-bold tracking-wide whitespace-nowrap transition-all duration-200 cursor-pointer flex items-center gap-2 ${
                           isActive
-                            ? 'bg-[#EAB308] text-[#0B192C] shadow-lg shadow-yellow-500/25 scale-[1.02]'
+                            ? 'bg-[#FACC15] text-[#0B192C] shadow-lg shadow-yellow-500/25 scale-[1.02]'
                             : 'bg-white/10 text-white/80 hover:bg-white/20 hover:text-white border border-white/10'
                         }`}
                       >
@@ -419,7 +419,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
                   </p>
                   <button
                     onClick={() => setSelectedCategory('All')}
-                    className="px-6 py-2.5 rounded-xl bg-[#0B192C] hover:bg-[#EAB308] hover:text-[#0B192C] text-white text-xs sm:text-sm font-bold transition-colors cursor-pointer"
+                    className="px-6 py-2.5 rounded-xl bg-[#0B192C] hover:bg-[#FACC15] hover:text-[#0B192C] text-white text-xs sm:text-sm font-bold transition-colors cursor-pointer"
                   >
                     View All Articles
                   </button>
@@ -439,7 +439,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
                       setSearchQuery('');
                       setSelectedCategory('All');
                     }}
-                    className="px-5 py-2.5 rounded-xl bg-[#0B192C] text-white text-xs font-bold hover:bg-[#EAB308] hover:text-[#0B192C] transition-colors cursor-pointer"
+                    className="px-5 py-2.5 rounded-xl bg-[#0B192C] text-white text-xs font-bold hover:bg-[#FACC15] hover:text-[#0B192C] transition-colors cursor-pointer"
                   >
                     Reset Filters
                   </button>
@@ -514,7 +514,7 @@ export default function BlogsPage({ onOpenModal, onNavigate }) {
                 <div className="z-10 shrink-0">
                   <button
                     onClick={onOpenModal}
-                    className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-8 py-3.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/25 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
+                    className="alpha-btn inline-flex items-center justify-center min-h-[48px] px-8 py-3.5 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/25 transition-all duration-200 transform hover:scale-105 active:scale-95 cursor-pointer whitespace-nowrap"
                   >
                     Schedule Free Consultation
                   </button>

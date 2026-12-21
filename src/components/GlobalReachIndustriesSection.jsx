@@ -297,9 +297,10 @@ export default function GlobalReachIndustriesSection() {
           {/* ================= RIGHT COLUMN: HEADING + 5x2 INDUSTRIES GRID + REFERENCE-STYLE STATS ================= */}
           <div className="lg:col-span-6 w-full flex flex-col">
             {/* Heading */}
-            <h2 className="font-sans font-extrabold text-white tracking-[-0.022em] leading-[1.15] text-2xl sm:text-3xl lg:text-[32px] xl:text-[38px] text-center lg:text-left">
-              <span className="block">Across Industries.</span>
-              <span className="block">Across Borders.</span>
+            <h2 className="font-sans font-extrabold text-white tracking-[-0.022em] leading-[1.15] text-xl sm:text-3xl lg:text-[29px] xl:text-[36px] text-center lg:text-left">
+              <span className="block lg:whitespace-nowrap">
+                Across Industries. Across Borders.
+              </span>
               <span className="block text-[#FACC15] mt-0.5">
                 One Trusted Partner.
               </span>

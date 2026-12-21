@@ -445,7 +445,7 @@ export default function AdminPage({ onNavigate }) {
               <button
                 type="submit"
                 disabled={isLoggingIn}
-                className="w-full py-3.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/30 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
+                className="w-full py-3.5 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/30 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
               >
                 {isLoggingIn ? (
                   <>
@@ -553,7 +553,7 @@ export default function AdminPage({ onNavigate }) {
             onClick={() => setActiveTab('dashboard')}
             className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold tracking-wide transition-all cursor-pointer flex items-center gap-2 ${
               activeTab === 'dashboard'
-                ? 'bg-[#EAB308] text-[#0B192C] shadow-md'
+                ? 'bg-[#FACC15] text-[#0B192C] shadow-md'
                 : 'text-slate-300 hover:bg-white/10'
             }`}
           >
@@ -565,7 +565,7 @@ export default function AdminPage({ onNavigate }) {
             onClick={() => setActiveTab('blogs')}
             className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold tracking-wide transition-all cursor-pointer flex items-center gap-2 ${
               activeTab === 'blogs'
-                ? 'bg-[#EAB308] text-[#0B192C] shadow-md'
+                ? 'bg-[#FACC15] text-[#0B192C] shadow-md'
                 : 'text-slate-300 hover:bg-white/10'
             }`}
           >
@@ -580,7 +580,7 @@ export default function AdminPage({ onNavigate }) {
             onClick={() => setActiveTab('jobs')}
             className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold tracking-wide transition-all cursor-pointer flex items-center gap-2 ${
               activeTab === 'jobs'
-                ? 'bg-[#EAB308] text-[#0B192C] shadow-md'
+                ? 'bg-[#FACC15] text-[#0B192C] shadow-md'
                 : 'text-slate-300 hover:bg-white/10'
             }`}
           >
@@ -595,7 +595,7 @@ export default function AdminPage({ onNavigate }) {
             onClick={() => setActiveTab('applications')}
             className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold tracking-wide transition-all cursor-pointer flex items-center gap-2 ${
               activeTab === 'applications'
-                ? 'bg-[#EAB308] text-[#0B192C] shadow-md'
+                ? 'bg-[#FACC15] text-[#0B192C] shadow-md'
                 : 'text-slate-300 hover:bg-white/10'
             }`}
           >
@@ -610,7 +610,7 @@ export default function AdminPage({ onNavigate }) {
             onClick={() => setActiveTab('database')}
             className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold tracking-wide transition-all cursor-pointer flex items-center gap-2 ${
               activeTab === 'database'
-                ? 'bg-[#EAB308] text-[#0B192C] shadow-md'
+                ? 'bg-[#FACC15] text-[#0B192C] shadow-md'
                 : 'text-slate-300 hover:bg-white/10'
             }`}
           >
@@ -624,7 +624,7 @@ export default function AdminPage({ onNavigate }) {
               setCandidateForCvUpload(null);
               setIsUploadCvOpen(true);
             }}
-            className="ml-auto px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold tracking-wide transition-all cursor-pointer flex items-center gap-2 bg-gradient-to-r from-[#EAB308] to-[#FACC15] hover:from-[#CA8A04] hover:to-[#EAB308] text-[#0B192C] shadow-md hover:shadow-yellow-500/25 shrink-0"
+            className="ml-auto px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold tracking-wide transition-all cursor-pointer flex items-center gap-2 bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] shadow-md hover:shadow-yellow-500/25 shrink-0"
           >
             <FileUp className="w-4 h-4" />
             <span>Upload CV</span>
@@ -696,7 +696,7 @@ export default function AdminPage({ onNavigate }) {
 
                 <button
                   onClick={() => setIsAddBlogOpen(true)}
-                  className="px-5 py-2.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs sm:text-sm font-extrabold uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer"
+                  className="px-5 py-2.5 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-xs sm:text-sm font-extrabold uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <Plus className="w-4 h-4" />
                   <span>Add New Blog</span>
@@ -812,7 +812,7 @@ export default function AdminPage({ onNavigate }) {
 
                 <button
                   onClick={() => setIsAddJobOpen(true)}
-                  className="px-5 py-2.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs sm:text-sm font-extrabold uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer"
+                  className="px-5 py-2.5 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-xs sm:text-sm font-extrabold uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <Plus className="w-4 h-4" />
                   <span>Post Job Opening</span>
@@ -938,7 +938,7 @@ export default function AdminPage({ onNavigate }) {
                       setCandidateForCvUpload(null);
                       setIsUploadCvOpen(true);
                     }}
-                    className="px-3.5 py-2 rounded-xl bg-gradient-to-r from-[#EAB308] to-[#FACC15] hover:from-[#CA8A04] hover:to-[#EAB308] text-[#0B192C] text-xs sm:text-sm font-bold flex items-center gap-1.5 shadow-md hover:shadow-yellow-500/25 transition-all cursor-pointer whitespace-nowrap"
+                    className="px-3.5 py-2 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-xs sm:text-sm font-bold flex items-center gap-1.5 shadow-md hover:shadow-yellow-500/25 transition-all cursor-pointer whitespace-nowrap"
                   >
                     <FileUp className="w-4 h-4" />
                     <span>Upload CV</span>
@@ -1213,7 +1213,7 @@ export default function AdminPage({ onNavigate }) {
 
                     <button
                       type="submit"
-                      className="px-6 py-2.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all cursor-pointer"
+                      className="px-6 py-2.5 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all cursor-pointer"
                     >
                       Save & Connect
                     </button>
@@ -1294,7 +1294,7 @@ export default function AdminPage({ onNavigate }) {
                 <button
                   onClick={handleSeedDatabase}
                   disabled={isSeeding || !isSupabaseConfigured()}
-                  className="shrink-0 px-6 py-3 rounded-xl bg-[#0B192C] hover:bg-[#EAB308] hover:text-[#0B192C] text-white font-bold text-xs uppercase tracking-wider transition-colors disabled:opacity-40 cursor-pointer"
+                  className="shrink-0 px-6 py-3 rounded-xl bg-[#0B192C] hover:bg-[#FACC15] hover:text-[#0B192C] text-white font-bold text-xs uppercase tracking-wider transition-colors disabled:opacity-40 cursor-pointer"
                 >
                   {isSeeding ? 'Seeding Tables...' : 'Seed Initial Data'}
                 </button>
@@ -1411,7 +1411,7 @@ export default function AdminPage({ onNavigate }) {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="px-6 py-2.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs font-extrabold uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all cursor-pointer disabled:opacity-50"
+                  className="px-6 py-2.5 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-xs font-extrabold uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all cursor-pointer disabled:opacity-50"
                 >
                   {isSubmitting ? 'Publishing...' : 'Publish Blog'}
                 </button>
@@ -1571,7 +1571,7 @@ export default function AdminPage({ onNavigate }) {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="px-6 py-2.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs font-extrabold uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all cursor-pointer disabled:opacity-50"
+                  className="px-6 py-2.5 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-xs font-extrabold uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all cursor-pointer disabled:opacity-50"
                 >
                   {isSubmitting ? 'Posting...' : 'Post Job Opening'}
                 </button>

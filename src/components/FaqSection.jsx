@@ -605,7 +605,7 @@ export default function FaqSection({
             </div>
             <button
               onClick={onOpenModal}
-              className="px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] font-bold text-xs sm:text-sm tracking-wider uppercase flex items-center gap-2 shadow-md hover:shadow-lg transition-all transform hover:scale-105 shrink-0 cursor-pointer"
+              className="px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] font-bold text-xs sm:text-sm tracking-wider uppercase flex items-center gap-2 shadow-md hover:shadow-lg transition-all transform hover:scale-105 shrink-0 cursor-pointer"
             >
               <span>TALK TO OUR EXPERTS</span>
               <ArrowRight size={16} />

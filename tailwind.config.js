@@ -8,8 +8,8 @@ export default {
     extend: {
       colors: {
         brand: {
-          orange: '#EAB308',
-          'orange-hover': '#CA8A04',
+          orange: '#FACC15',
+          'orange-hover': '#EAB308',
           blue: '#1E3A8A',
         }
       },

@@ -158,7 +158,7 @@ export default function AboutGalleryCarousel() {
               e.stopPropagation();
               setActivePhotoIndex((prev) => (prev - 1 + TOTAL_PHOTOS) % TOTAL_PHOTOS);
             }}
-            className="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/10 hover:bg-[#EAB308] hover:text-[#0B192C] text-white flex items-center justify-center transition-all cursor-pointer z-50 backdrop-blur-md"
+            className="absolute left-4 sm:left-8 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/10 hover:bg-[#FACC15] hover:text-[#0B192C] text-white flex items-center justify-center transition-all cursor-pointer z-50 backdrop-blur-md"
             aria-label="Previous photo"
           >
             <ChevronLeft size={24} />
@@ -170,7 +170,7 @@ export default function AboutGalleryCarousel() {
               e.stopPropagation();
               setActivePhotoIndex((prev) => (prev + 1) % TOTAL_PHOTOS);
             }}
-            className="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/10 hover:bg-[#EAB308] hover:text-[#0B192C] text-white flex items-center justify-center transition-all cursor-pointer z-50 backdrop-blur-md"
+            className="absolute right-4 sm:right-8 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/10 hover:bg-[#FACC15] hover:text-[#0B192C] text-white flex items-center justify-center transition-all cursor-pointer z-50 backdrop-blur-md"
             aria-label="Next photo"
           >
             <ChevronRight size={24} />

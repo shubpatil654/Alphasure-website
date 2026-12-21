@@ -298,7 +298,7 @@ export default function HiringDashboard({
 
           <button
             onClick={() => onOpenUploadCv ? onOpenUploadCv() : setIsAddCandidateOpen(true)}
-            className="px-4 py-2 rounded-xl bg-gradient-to-r from-[#EAB308] to-[#FACC15] hover:from-[#CA8A04] hover:to-[#EAB308] text-[#0B192C] text-xs sm:text-sm font-bold shadow-md hover:shadow-yellow-500/20 transition-all flex items-center gap-1.5 cursor-pointer"
+            className="px-4 py-2 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-xs sm:text-sm font-bold shadow-md hover:shadow-yellow-500/20 transition-all flex items-center gap-1.5 cursor-pointer"
           >
             <FileUp size={16} />
             <span>Upload CV / Add Candidate</span>
@@ -884,7 +884,7 @@ export default function HiringDashboard({
               <div className="pt-2">
                 <button
                   type="submit"
-                  className="w-full py-3.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/25 transition-all cursor-pointer"
+                  className="w-full py-3.5 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] font-extrabold text-xs sm:text-sm uppercase tracking-wider shadow-lg hover:shadow-yellow-500/25 transition-all cursor-pointer"
                 >
                   Save to Pipeline
                 </button>
@@ -1000,7 +1000,7 @@ export default function HiringDashboard({
                       window.open(candidateDetail.resume_url, '_blank');
                     }
                   }}
-                  className="w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-[#EAB308] to-[#FACC15] hover:from-[#CA8A04] hover:to-[#EAB308] text-[#0B192C] text-xs font-bold flex items-center justify-center gap-2 shadow-md transition-all cursor-pointer"
+                  className="w-full py-2.5 px-4 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-xs font-bold flex items-center justify-center gap-2 shadow-md transition-all cursor-pointer"
                 >
                   <FileText size={14} />
                   <span>View &amp; Download CV Document {candidateDetail.resume_file_size ? `(${candidateDetail.resume_file_size})` : ''}</span>
@@ -1022,7 +1022,7 @@ export default function HiringDashboard({
 
             <button
               onClick={() => setCandidateDetail(null)}
-              className="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-[#EAB308] hover:text-[#0B192C] text-white text-xs font-bold transition-colors cursor-pointer"
+              className="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-[#FACC15] hover:text-[#0B192C] text-white text-xs font-bold transition-colors cursor-pointer"
             >
               Close Window
             </button>

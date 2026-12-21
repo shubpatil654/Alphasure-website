@@ -121,7 +121,7 @@ export default function RequestCallModal({ isOpen, onClose }) {
 
               <button
                 type="submit"
-                className="alpha-btn w-full min-h-[48px] mt-2 bg-gradient-to-r from-[#EAB308] to-[#EAB308] hover:from-[#CA8A04] hover:to-[#EAB308] text-[#0B192C] font-semibold py-3 px-6 rounded-xl shadow-lg shadow-yellow-500/25 flex items-center justify-center gap-2 transition-all transform hover:-translate-y-0.5 cursor-pointer"
+                className="alpha-btn w-full min-h-[48px] mt-2 bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] font-semibold py-3 px-6 rounded-xl shadow-lg shadow-yellow-500/25 flex items-center justify-center gap-2 transition-all transform hover:-translate-y-0.5 cursor-pointer"
               >
                 <span>Confirm Call Request</span>
                 <ArrowRight size={18} />

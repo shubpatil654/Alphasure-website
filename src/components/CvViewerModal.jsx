@@ -114,7 +114,7 @@ export default function CvViewerModal({
                   onClose();
                   onOpenUploadForCandidate(candidate);
                 }}
-                className="px-3 py-1.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer"
+                className="px-3 py-1.5 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer"
                 title="Replace or upload a new CV document"
               >
                 <Upload className="w-3.5 h-3.5" />
@@ -185,7 +185,7 @@ export default function CvViewerModal({
                     onClose();
                     onOpenUploadForCandidate(candidate);
                   }}
-                  className="mt-4 px-5 py-2.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs font-bold uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all flex items-center gap-2 cursor-pointer"
+                  className="mt-4 px-5 py-2.5 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-xs font-bold uppercase tracking-wider shadow-md hover:shadow-yellow-500/25 transition-all flex items-center gap-2 cursor-pointer"
                 >
                   <Upload className="w-4 h-4" />
                   <span>Upload Candidate CV Now</span>
@@ -220,7 +220,7 @@ export default function CvViewerModal({
               <div className="flex items-center gap-3 mt-5">
                 <button
                   onClick={handleDownload}
-                  className="px-5 py-2.5 rounded-xl bg-[#EAB308] hover:bg-[#CA8A04] text-[#0B192C] text-xs font-bold shadow-md transition-all flex items-center gap-2 cursor-pointer"
+                  className="px-5 py-2.5 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] text-xs font-bold shadow-md transition-all flex items-center gap-2 cursor-pointer"
                 >
                   <Download className="w-4 h-4" />
                   <span>Download Document</span>

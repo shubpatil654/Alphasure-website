@@ -76,7 +76,7 @@ export default function RealTimeOutsourceServicesSection({ onOpenModal }) {
             <div className="pt-1">
               <button
                 onClick={onOpenModal}
-                className="inline-flex items-center gap-3 px-8 py-3.5 sm:px-9 sm:py-4 rounded-xl bg-gradient-to-r from-[#FACC15] via-[#EAB308] to-[#CA8A04] hover:from-[#FDE047] hover:to-[#EAB308] text-[#0B192C] font-extrabold text-base tracking-wide shadow-xl hover:shadow-[#FACC15]/50 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer"
+                className="inline-flex items-center gap-3 px-8 py-3.5 sm:px-9 sm:py-4 rounded-xl bg-[#FACC15] hover:bg-[#EAB308] text-[#0B192C] font-extrabold text-base tracking-wide shadow-xl hover:shadow-[#FACC15]/50 transition-all duration-300 transform hover:scale-105 active:scale-95 cursor-pointer"
               >
                 <span>Customize Your Scope</span>
                 <ArrowRight className="w-5 h-5" />
