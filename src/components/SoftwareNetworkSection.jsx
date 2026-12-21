@@ -116,47 +116,12 @@ export default function SoftwareNetworkSection() {
   const radius = 290;
 
   return (
-    <section className="relative w-full py-[25px] bg-white overflow-hidden select-none">
+    <section className="software-network-section relative w-full bg-white overflow-hidden select-none border-t border-slate-100">
 
-      {/* Background Decorative Light Ambient Radial Glow */}
-      <div className="absolute top-1/2 left-1/4 -translate-x-1/2 -translate-y-1/2 w-[550px] h-[550px] bg-blue-400/10 rounded-full blur-3xl pointer-events-none"></div>
+      {/* Subtle Light Ambient Radial Glow Behind Software Network */}
+      <div className="absolute top-1/2 left-1/4 -translate-x-1/2 -translate-y-1/2 w-[520px] h-[520px] bg-blue-400/[0.08] rounded-full blur-3xl pointer-events-none"></div>
 
-      {/* ================= Geometric Red Mesh Background Continuation (Flows seamlessly down into GettingStartedSection) ================= */}
-      {/* Left Low-Poly Geometric Red Wireframe Continuation */}
-      <svg className="absolute left-0 bottom-0 h-3/4 w-[240px] sm:w-[360px] pointer-events-none opacity-[0.12] z-0" viewBox="0 0 300 600" fill="none" preserveAspectRatio="none">
-        <polygon points="0,300 90,380 30,500 0,460" stroke="#FF1E43" strokeWidth="1.2" fill="url(#redGlowNetLeft1)" />
-        <polygon points="90,380 240,440 120,600 0,600" stroke="#FF1E43" strokeWidth="1.2" fill="url(#redGlowNetLeft2)" />
-        <polygon points="0,600 120,600 40,440 0,380" stroke="#FF1E43" strokeWidth="1.2" fill="none" />
-        <defs>
-          <radialGradient id="redGlowNetLeft1" cx="0%" cy="100%" r="100%">
-            <stop offset="0%" stopColor="#FF1E43" stopOpacity="0.12" />
-            <stop offset="100%" stopColor="#FFFFFF" stopOpacity="0" />
-          </radialGradient>
-          <radialGradient id="redGlowNetLeft2" cx="30%" cy="80%" r="80%">
-            <stop offset="0%" stopColor="#FF0033" stopOpacity="0.08" />
-            <stop offset="100%" stopColor="#FFFFFF" stopOpacity="0" />
-          </radialGradient>
-        </defs>
-      </svg>
-
-      {/* Right Low-Poly Geometric Red Wireframe Continuation */}
-      <svg className="absolute right-0 bottom-0 h-3/4 w-[240px] sm:w-[360px] pointer-events-none opacity-[0.12] z-0" viewBox="0 0 300 600" fill="none" preserveAspectRatio="none">
-        <polygon points="300,300 210,380 270,500 300,460" stroke="#FF1E43" strokeWidth="1.2" fill="url(#redGlowNetRight1)" />
-        <polygon points="210,380 60,440 180,600 300,600" stroke="#FF1E43" strokeWidth="1.2" fill="url(#redGlowNetRight2)" />
-        <polygon points="300,600 180,600 260,440 300,380" stroke="#FF1E43" strokeWidth="1.2" fill="none" />
-        <defs>
-          <radialGradient id="redGlowNetRight1" cx="100%" cy="100%" r="100%">
-            <stop offset="0%" stopColor="#FF1E43" stopOpacity="0.12" />
-            <stop offset="100%" stopColor="#FFFFFF" stopOpacity="0" />
-          </radialGradient>
-          <radialGradient id="redGlowNetRight2" cx="70%" cy="80%" r="80%">
-            <stop offset="0%" stopColor="#FF0033" stopOpacity="0.08" />
-            <stop offset="100%" stopColor="#FFFFFF" stopOpacity="0" />
-          </radialGradient>
-        </defs>
-      </svg>
-
-      <div className="max-w-[1380px] mx-auto px-3 sm:px-5 lg:px-6 relative z-10">
+      <div className="max-w-[1340px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
 
         {/* 2-Column Split: Left Side Logos Network Diagram | Right Side Heading & Content */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center w-full">

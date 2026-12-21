@@ -12,6 +12,8 @@
 @media (min-width: 1024px) {
   .services-scroll-section {
     height: 240vh;
+    padding-top: 40px;
+    padding-bottom: 48px;
     overflow: visible;
   }
 

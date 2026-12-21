@@ -1,11 +1,19 @@
 import React, { useState, useEffect, useRef } from 'react';
+import {
+  Building2,
+  Calculator,
+  ShieldCheck,
+  Layers,
+  ArrowRight,
+  CheckCircle2
+} from 'lucide-react';
 import './ServicesSection.css';
 
 const SERVICES_DATA = [
   {
     id: 'incorporation',
-    number: '01',
     heading: 'Register your Business',
+    icon: Building2,
     image: '/images/services/register-business-bg.jpg',
     subservices: [
       { name: 'Private limited company', id: 'pvt-ltd' },
@@ -16,8 +24,8 @@ const SERVICES_DATA = [
   },
   {
     id: 'accounting',
-    number: '02',
     heading: 'Accounting',
+    icon: Calculator,
     image: '/images/services/accounting-bg.jpg',
     subservices: [
       { name: 'Periodic accounting', id: 'periodic-accounting' },
@@ -27,8 +35,8 @@ const SERVICES_DATA = [
   },
   {
     id: 'tax-compliance',
-    number: '03',
     heading: 'Compliance',
+    icon: ShieldCheck,
     image: '/images/services/compliance-bg.jpg',
     subservices: [
       { name: 'GST registration', id: 'gst-tds-compliance' },
@@ -39,8 +47,8 @@ const SERVICES_DATA = [
   },
   {
     id: 'other-services',
-    number: '04',
     heading: 'Everything else',
+    icon: Layers,
     image: '/images/services/everything-else-bg.jpg',
     subservices: [
       { name: 'Payroll', id: 'everything-else' },
@@ -53,7 +61,7 @@ const SERVICES_DATA = [
   }
 ];
 
-const STICKY_TOP_OFFSET = 116; // Matches fixed announcement bar + navbar height
+const STICKY_TOP_OFFSET = 116;
 
 export default function ServicesSection({ onOpenModal, onNavigate }) {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -137,71 +145,94 @@ export default function ServicesSection({ onOpenModal, onNavigate }) {
     <section
       id="services"
       ref={sectionRef}
-      className="services-scroll-section relative w-full bg-white border-t border-slate-100 select-none"
+      className="services-scroll-section relative w-full bg-white select-none"
     >
-      {/* Sticky Pinned Container on Desktop — pauses cleanly while user scrolls through all 4 services */}
+      {/* Sticky Pinned Container on Desktop */}
       <div ref={stickyRef} className="services-sticky-viewport">
-        <div className="max-w-[1280px] mx-auto w-full px-4 sm:px-6 lg:px-8 py-10 sm:py-12 lg:py-0">
-          {/* ================= SECTION HEADING ================= */}
-          <div className="mb-8 sm:mb-10 lg:mb-10">
-            <h2 className="alpha-h2 font-extrabold text-[#0B192C] tracking-tight">
-              Our <span className="text-[#EAB308]">Services</span>
-            </h2>
-          </div>
-
-          {/* ================= 2-COLUMN SPLIT: LEFT 4 HEADINGS | RIGHT IMAGE + BULLET SUB-POINTS ================= */}
+        <div className="max-w-[1320px] mx-auto w-full px-4 sm:px-6 lg:px-8 py-14 sm:py-16 lg:py-0">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 xl:gap-16 items-center">
-            {/* LEFT COLUMN: 4 Numbered Service Headings with Active Vertical Bar */}
+            {/* ================= LEFT COLUMN: HEADING + SUBTITLE + 4 ICON TABS ================= */}
             <div className="lg:col-span-5 flex flex-col">
-              {SERVICES_DATA.map((service, idx) => {
-                const isActive = idx === activeIndex;
-                return (
-                  <button
-                    key={service.id}
-                    type="button"
-                    onClick={() => handleHeadingClick(idx)}
-                    aria-current={isActive ? 'step' : undefined}
-                    className={`services-nav-row group relative w-full text-left py-4 sm:py-5 lg:py-6 pl-5 sm:pl-6 pr-3 border-b border-slate-200/80 first:border-t first:border-slate-200/80 transition-all duration-300 cursor-pointer focus:outline-none ${
-                      isActive ? 'is-active' : ''
-                    }`}
-                  >
-                    {/* Left Vertical Accent Bar (Active Highlight + Scroll Fill) */}
-                    <span
-                      className={`absolute left-0 top-0 bottom-0 w-[3px] rounded-full transition-opacity duration-300 ${
-                        isActive
-                          ? 'bg-slate-200 opacity-100'
-                          : 'bg-slate-200 opacity-0 group-hover:opacity-60'
-                      }`}
-                      aria-hidden="true"
-                    >
-                      {isActive && (
-                        <span
-                          className="block w-full bg-[#EAB308] rounded-full transition-all duration-150"
-                          style={{
-                            height: `${Math.max(22, Math.round(segmentProgress * 100))}%`
-                          }}
-                        />
-                      )}
-                    </span>
+              <div className="mb-6 sm:mb-8">
+                <h2 className="alpha-h2 font-extrabold text-[#0B192C] tracking-tight">
+                  Our <span className="text-[#EAB308]">Services</span>
+                </h2>
+                <p className="mt-3 text-sm sm:text-base text-slate-600 font-normal leading-relaxed max-w-md">
+                  A complete suite of business, accounting and compliance services for growing companies.
+                </p>
+              </div>
 
-                    <span
-                      className={`block text-xl sm:text-2xl lg:text-[26px] xl:text-[30px] font-extrabold tracking-tight leading-[1.18] transition-all duration-300 ${
+              <div className="flex flex-col space-y-1.5">
+                {SERVICES_DATA.map((service, idx) => {
+                  const isActive = idx === activeIndex;
+                  const IconComp = service.icon;
+
+                  return (
+                    <button
+                      key={service.id}
+                      type="button"
+                      onClick={() => handleHeadingClick(idx)}
+                      aria-current={isActive ? 'step' : undefined}
+                      className={`services-nav-row group relative w-full flex items-center justify-between text-left px-4 sm:px-5 py-3.5 sm:py-4 rounded-xl transition-all duration-300 cursor-pointer focus:outline-none overflow-hidden ${
                         isActive
-                          ? 'text-[#0B192C] translate-x-1'
-                          : 'text-slate-400/90 group-hover:text-slate-600'
+                          ? 'bg-[#FEF9C3]/85 shadow-sm'
+                          : 'bg-transparent hover:bg-slate-50 border-b border-slate-100 last:border-b-0'
                       }`}
                     >
-                      {service.heading}
-                    </span>
-                  </button>
-                );
-              })}
+                      {/* Left Active Golden Bar with Scroll Progress */}
+                      <span
+                        className={`absolute left-0 top-0 bottom-0 w-1.5 rounded-l-xl transition-opacity duration-300 ${
+                          isActive ? 'bg-[#FDE047] opacity-100' : 'opacity-0'
+                        }`}
+                        aria-hidden="true"
+                      >
+                        {isActive && (
+                          <span
+                            className="block w-full bg-[#EAB308] rounded-full transition-all duration-150"
+                            style={{
+                              height: `${Math.max(28, Math.round(segmentProgress * 100))}%`
+                            }}
+                          />
+                        )}
+                      </span>
+
+                      <span className="flex items-center gap-3.5 pl-1">
+                        <IconComp
+                          className={`w-5 h-5 shrink-0 transition-colors duration-200 ${
+                            isActive
+                              ? 'text-[#0B192C]'
+                              : 'text-slate-400 group-hover:text-[#0B192C]'
+                          }`}
+                          strokeWidth={1.9}
+                        />
+                        <span
+                          className={`text-base sm:text-lg lg:text-[19px] tracking-tight transition-colors duration-200 ${
+                            isActive
+                              ? 'font-extrabold text-[#0B192C]'
+                              : 'font-semibold text-slate-600 group-hover:text-[#0B192C]'
+                          }`}
+                        >
+                          {service.heading}
+                        </span>
+                      </span>
+
+                      <ArrowRight
+                        className={`w-4 h-4 shrink-0 transition-all duration-200 ${
+                          isActive
+                            ? 'text-[#0B192C] opacity-100 translate-x-0'
+                            : 'text-slate-300 opacity-0 -translate-x-1 group-hover:opacity-70 group-hover:translate-x-0'
+                        }`}
+                      />
+                    </button>
+                  );
+                })}
+              </div>
             </div>
 
-            {/* RIGHT COLUMN: Pre-mounted Full-Bleed Images + Smooth Crossfading Bullet Lists (Zero Flicker) */}
+            {/* ================= RIGHT COLUMN: DARK NAVY EDITORIAL CARD + CHECKLIST ================= */}
             <div className="lg:col-span-7 w-full">
-              <div className="relative rounded-[24px] overflow-hidden bg-[#0B192C] border border-slate-200/80 shadow-[0_20px_50px_-20px_rgba(11,25,44,0.16)] min-h-[360px] sm:min-h-[400px] lg:min-h-[420px] flex items-center p-7 sm:p-10 lg:p-12">
-                {/* All 4 Full-Bleed Background Images Pre-mounted for Zero-Flicker GPU Crossfade */}
+              <div className="relative rounded-2xl sm:rounded-[22px] overflow-hidden bg-[#0B192C] shadow-[0_24px_56px_-18px_rgba(11,25,44,0.28)] min-h-[340px] sm:min-h-[380px] lg:min-h-[410px] flex items-center p-7 sm:p-10 lg:p-12">
+                {/* Pre-mounted Full-Bleed Background Images for Zero-Flicker Crossfade */}
                 {SERVICES_DATA.map((service, idx) => {
                   const isActive = idx === activeIndex;
                   return (
@@ -219,21 +250,22 @@ export default function ServicesSection({ onOpenModal, onNavigate }) {
                   );
                 })}
 
-                {/* Soft Left-to-Right Dark Gradient Scrim for Crisp White Bullet Legibility */}
+                {/* Deep Navy Left-to-Right Editorial Scrim Matching Mockup */}
                 <div
                   className="absolute inset-0 pointer-events-none z-[1]"
                   style={{
                     background:
-                      'linear-gradient(90deg, rgba(11, 25, 44, 0.78) 0%, rgba(11, 25, 44, 0.44) 52%, rgba(11, 25, 44, 0.12) 100%)'
+                      'linear-gradient(90deg, rgba(11, 25, 44, 0.96) 0%, rgba(11, 25, 44, 0.88) 46%, rgba(11, 25, 44, 0.28) 78%, rgba(11, 25, 44, 0.08) 100%)'
                   }}
                   aria-hidden="true"
                 />
 
-                {/* All 4 Bullet Lists Layered in One Grid Cell for Seamless Directional Glide */}
-                <div className="relative z-10 grid w-full max-w-lg">
+                {/* All 4 Checkmark Lists Layered in One Grid Cell */}
+                <div className="relative z-10 grid w-full max-w-md">
                   {SERVICES_DATA.map((service, idx) => {
                     const isActive = idx === activeIndex;
                     const isAbove = idx < activeIndex;
+
                     return (
                       <ul
                         key={service.id}
@@ -247,9 +279,10 @@ export default function ServicesSection({ onOpenModal, onNavigate }) {
                         }`}
                       >
                         {service.subservices.map((sub, subIdx) => (
-                          <li key={subIdx} className="flex items-start gap-3.5 sm:gap-4">
-                            <span
-                              className="w-2.5 h-2.5 rounded-full bg-[#EAB308] mt-2.5 sm:mt-3 shrink-0"
+                          <li key={subIdx} className="flex items-center gap-3.5">
+                            <CheckCircle2
+                              className="w-5 h-5 sm:w-[22px] sm:h-[22px] text-[#FACC15] shrink-0"
+                              strokeWidth={2.2}
                               aria-hidden="true"
                             />
                             <button
@@ -257,7 +290,7 @@ export default function ServicesSection({ onOpenModal, onNavigate }) {
                               tabIndex={isActive ? 0 : -1}
                               onClick={() => handleNavigateTarget(sub.id)}
                               style={{ minHeight: 'unset' }}
-                              className="text-left text-xl sm:text-2xl lg:text-[25px] font-bold text-white hover:text-[#EAB308] drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)] tracking-tight leading-snug transition-colors duration-200 cursor-pointer"
+                              className="text-left text-lg sm:text-xl lg:text-[21px] font-semibold text-white hover:text-[#FACC15] tracking-tight leading-snug transition-colors duration-200 cursor-pointer"
                             >
                               {sub.name}
                             </button>

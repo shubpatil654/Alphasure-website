@@ -169,15 +169,19 @@ export default function GlobalReachIndustriesSection() {
   return (
     <section
       id="industries"
-      className="relative w-full min-h-[60vh] min-h-[60dvh] flex items-center bg-[#0C1424] text-white border-t border-b border-white/[0.08] py-8 sm:py-9 lg:py-10 overflow-hidden select-none"
+      className="relative w-full min-h-[60vh] min-h-[60dvh] flex items-center bg-[#081426] text-white border-t border-b border-white/[0.08] py-14 sm:py-16 lg:py-20 overflow-hidden select-none"
     >
-      {/* Subtle deep ambient glow */}
+      {/* Subtle deep ambient glow & bottom-left luminous Earth horizon arc */}
       <div
-        className="pointer-events-none absolute -top-28 left-1/4 w-[420px] h-[420px] rounded-full bg-[#EAB308]/[0.06] blur-[120px]"
+        className="pointer-events-none absolute -top-28 left-1/4 w-[420px] h-[420px] rounded-full bg-[#FACC15]/[0.05] blur-[120px]"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute -bottom-28 right-1/4 w-[420px] h-[420px] rounded-full bg-blue-500/[0.06] blur-[120px]"
+        className="pointer-events-none absolute -bottom-28 right-1/4 w-[420px] h-[420px] rounded-full bg-blue-500/[0.08] blur-[120px]"
+        aria-hidden="true"
+      />
+      <div
+        className="pointer-events-none absolute -bottom-44 -left-24 w-[540px] h-[220px] rounded-[100%] border-t-2 border-sky-400/50 bg-gradient-to-b from-sky-400/20 via-blue-600/10 to-transparent blur-[1px]"
         aria-hidden="true"
       />
 
@@ -293,17 +297,16 @@ export default function GlobalReachIndustriesSection() {
           {/* ================= RIGHT COLUMN: HEADING + 5x2 INDUSTRIES GRID + REFERENCE-STYLE STATS ================= */}
           <div className="lg:col-span-6 w-full flex flex-col">
             {/* Heading */}
-            <h2 className="font-sans font-extrabold text-white tracking-[-0.022em] leading-[1.15] text-xl sm:text-3xl lg:text-[29px] xl:text-[36px] text-center lg:text-left">
-              <span className="block lg:whitespace-nowrap">
-                Across Industries. Across Borders.
-              </span>
-              <span className="block text-[#EAB308] mt-0.5">
+            <h2 className="font-sans font-extrabold text-white tracking-[-0.022em] leading-[1.15] text-2xl sm:text-3xl lg:text-[32px] xl:text-[38px] text-center lg:text-left">
+              <span className="block">Across Industries.</span>
+              <span className="block">Across Borders.</span>
+              <span className="block text-[#FACC15] mt-0.5">
                 One Trusted Partner.
               </span>
             </h2>
 
             {/* 5 Columns x 2 Rows Industries Grid (Clean Icon + Label, No Containers) */}
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-x-5 gap-y-5 sm:gap-x-7 sm:gap-y-6 mt-5 sm:mt-6">
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-x-5 gap-y-5 sm:gap-x-7 sm:gap-y-6 mt-6 sm:mt-7">
               {INDUSTRIES_GRID.map((industry) => {
                 const IconComp = industry.icon;
                 return (
@@ -312,10 +315,10 @@ export default function GlobalReachIndustriesSection() {
                     className="group flex flex-col items-center justify-start text-center gap-2 hover:-translate-y-1 transition-transform duration-200"
                   >
                     <IconComp
-                      className="w-6 h-6 sm:w-7 sm:h-7 text-slate-400 group-hover:text-slate-200 group-hover:scale-110 transition-all duration-200 shrink-0"
-                      strokeWidth={1.9}
+                      className="w-6 h-6 sm:w-7 sm:h-7 text-slate-300 group-hover:text-[#FACC15] group-hover:scale-110 transition-all duration-200 shrink-0"
+                      strokeWidth={1.75}
                     />
-                    <span className="text-[11.5px] sm:text-xs font-bold text-slate-100 group-hover:text-white leading-snug">
+                    <span className="text-[11.5px] sm:text-xs font-semibold text-slate-200 group-hover:text-white leading-snug">
                       {industry.name}
                     </span>
                   </div>
@@ -323,32 +326,24 @@ export default function GlobalReachIndustriesSection() {
               })}
             </div>
 
-            {/* Bottom Key Metrics Styled Directly After Reference Theme (Orange Top Bar + Bold White Stat) */}
-            <div className="flex flex-wrap items-start justify-center lg:justify-start gap-12 sm:gap-16 lg:gap-20 mt-6 sm:mt-7 pt-5 sm:pt-6 border-t border-white/[0.08]">
+            {/* Bottom Key Metrics Styled with Clean Vertical Divider Matching Mockup */}
+            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-8 sm:gap-12 mt-7 sm:mt-8 pt-6 border-t border-white/[0.1]">
               {/* Stat 1: 100+ People */}
-              <div className="flex flex-col items-center lg:items-start">
-                <span
-                  className="w-12 h-[3.5px] rounded-full bg-[#EAB308] mb-2.5"
-                  aria-hidden="true"
-                />
+              <div className="flex flex-col items-center lg:items-start pr-8 sm:pr-12 border-r border-white/15">
                 <div className="text-4xl sm:text-5xl xl:text-[52px] font-extrabold text-white tracking-tight leading-none">
                   100+
                 </div>
-                <div className="text-sm sm:text-base lg:text-[17px] font-bold text-slate-200 mt-2">
+                <div className="text-sm sm:text-base font-medium text-slate-300 mt-1.5">
                   People
                 </div>
               </div>
 
               {/* Stat 2: 11+ Years in Business */}
               <div className="flex flex-col items-center lg:items-start">
-                <span
-                  className="w-12 h-[3.5px] rounded-full bg-[#EAB308] mb-2.5"
-                  aria-hidden="true"
-                />
                 <div className="text-4xl sm:text-5xl xl:text-[52px] font-extrabold text-white tracking-tight leading-none">
                   11+
                 </div>
-                <div className="text-sm sm:text-base lg:text-[17px] font-bold text-slate-200 mt-2">
+                <div className="text-sm sm:text-base font-medium text-slate-300 mt-1.5">
                   Years in Business
                 </div>
               </div>

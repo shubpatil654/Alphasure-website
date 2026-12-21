@@ -1,15 +1,20 @@
 import React, { useEffect, useRef, useState } from 'react';
+import {
+  Coins,
+  ShieldCheck,
+  Laptop,
+  Users,
+  MessageSquareText,
+  Scale
+} from 'lucide-react';
 
-const leftItems = [
-  'No Hidden Cost',
-  'Clear Accountability',
-  'Technology with\nHuman Oversight'
-];
-
-const rightItems = [
-  'Dedicated Experts',
-  'Proactive Communication',
-  'Ethical Advice'
+const DIFFERENTIATORS = [
+  { label: 'No Hidden Cost', icon: Coins },
+  { label: 'Clear Accountability', icon: ShieldCheck },
+  { label: 'Technology with Human Oversight', icon: Laptop },
+  { label: 'Dedicated Experts', icon: Users },
+  { label: 'Proactive Communication', icon: MessageSquareText },
+  { label: 'Ethical Advice', icon: Scale }
 ];
 
 export default function WhatSetsUsApartSection() {
@@ -23,7 +28,7 @@ export default function WhatSetsUsApartSection() {
           setIsVisible(true);
         }
       },
-      { threshold: 0.2 }
+      { threshold: 0.15 }
     );
 
     if (sectionRef.current) {
@@ -38,104 +43,77 @@ export default function WhatSetsUsApartSection() {
   }, []);
 
   return (
-    <section 
-      ref={sectionRef} 
-      className="what-sets-us-apart-section relative w-full bg-white overflow-hidden select-none"
+    <section
+      ref={sectionRef}
+      className="what-sets-us-apart-section relative w-full bg-white border-t border-slate-100 overflow-hidden select-none"
     >
-      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 pb-10 sm:pb-12 lg:pb-14">
-        
-        {/* Section Header */}
-        <div className="text-center mb-8 sm:mb-10 lg:mb-12 flex flex-col items-center">
-          <h2 className="alpha-h2 font-bold text-[#1B2A4A] tracking-tight">
-            What Sets{' '}
-            <span className="whitespace-nowrap">
-              <span className="text-[#1B2A4A]">Us</span>{' '}
-              <span className="relative inline-block text-[#EAB308]">
-                Apart
-              </span>
-            </span>
-          </h2>
-        </div>
-
-        {/* 3-Column Symmetrical Layout: Left 3 Pointers | Center Enlarged Red Apple Image | Right 3 Pointers */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-6 xl:gap-10 items-center w-full">
-          
-          {/* ================= LEFT COLUMN: 3 Pointers (No Container, Just Text) ================= */}
-          <div className="lg:col-span-3 w-full flex flex-col justify-around min-h-[220px] lg:h-[380px] space-y-5 sm:space-y-6 lg:space-y-0 order-2 lg:order-1">
-            {leftItems.map((text, idx) => (
-              <div 
-                key={idx}
-                style={{ transitionDelay: isVisible ? `${(idx + 1) * 120}ms` : '0ms' }}
-                className={`flex items-center justify-center text-center px-2 sm:px-4 py-2 transition-all duration-500 transform ${
-                  isVisible 
-                    ? 'opacity-100 translate-x-0' 
-                    : 'opacity-0 -translate-x-6'
-                }`}
-              >
-                <span className="font-sans font-bold text-lg sm:text-xl lg:text-[21px] xl:text-[24px] text-[#0B192C] hover:text-[#EAB308] leading-snug tracking-tight transition-colors duration-300">
-                  {text.includes('\n') ? (
-                    text.split('\n').map((line, i) => (
-                      <React.Fragment key={i}>
-                        {line}
-                        {i === 0 && <br />}
-                      </React.Fragment>
-                    ))
-                  ) : (
-                    text
-                  )}
+      <div className="max-w-[1320px] mx-auto px-4 sm:px-6 lg:px-8">
+        {/* 3-Column Editorial Split: Left Heading | Center Slanted Apple Visual | Right 6 Icon Checklist */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 xl:gap-12 items-center w-full">
+          {/* ================= LEFT COLUMN: VERTICAL GOLD BAR + HEADING + SUBTITLE ================= */}
+          <div className="lg:col-span-3 flex flex-col items-start text-left">
+            <div className="border-l-4 border-[#FACC15] pl-5">
+              <h2 className="text-3xl sm:text-4xl lg:text-[40px] xl:text-[44px] font-extrabold text-[#0B192C] tracking-tight leading-[1.12]">
+                <span className="block">What Sets</span>
+                <span className="block">
+                  Us <span className="text-[#EAB308]">Apart</span>
                 </span>
-              </div>
-            ))}
+              </h2>
+            </div>
+
+            <p className="mt-5 text-sm sm:text-base text-slate-600 font-normal leading-relaxed max-w-xs pl-6">
+              The right mix of technology, expertise and a truly client-first approach.
+            </p>
           </div>
 
-          {/* ================= CENTER COLUMN: Standout Red Apple Image (Enlarged) ================= */}
-          <div 
-            className={`lg:col-span-6 flex justify-center w-full order-1 lg:order-2 transition-all duration-700 ease-out delay-150 ${
-              isVisible 
-                ? 'opacity-100 scale-100' 
-                : 'opacity-0 scale-95'
+          {/* ================= CENTER COLUMN: SLANTED RED APPLE PHOTO WITH GOLDEN CORNER ACCENT ================= */}
+          <div
+            className={`lg:col-span-4 flex justify-center px-3 sm:px-4 transition-all duration-700 ease-out ${
+              isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'
             }`}
           >
-            <div className="w-full max-w-[540px] sm:max-w-[600px] md:max-w-[640px] lg:max-w-none rounded-2xl overflow-hidden border border-slate-200/80 shadow-lg hover:shadow-2xl transition-all duration-500 group">
-              <img
-                src="/images/red-apple-standout.jpg"
-                alt="Standout Red Apple among black and white apples"
-                className="w-full h-auto aspect-[1.5] object-cover block transition-transform duration-700 group-hover:scale-105"
-                loading="eager"
+            <div className="relative w-full max-w-[340px] sm:max-w-[360px] lg:max-w-none group">
+              {/* Golden Yellow Bottom-Right Slanted Accent Backdrop */}
+              <div
+                className="absolute -bottom-3 -right-3 top-6 left-6 rounded-2xl bg-[#FACC15] transform -skew-x-6 transition-transform duration-500 group-hover:translate-x-1 group-hover:translate-y-1"
+                aria-hidden="true"
               />
+
+              {/* Slanted Photo Frame (Inner image counter-skewed so apple geometry stays true) */}
+              <div className="relative rounded-2xl overflow-hidden shadow-[0_22px_50px_-15px_rgba(11,25,44,0.28)] transform -skew-x-6 bg-[#0B192C]">
+                <img
+                  src="/images/red-apple-standout.jpg"
+                  alt="Standout Red Apple among black and white apples"
+                  className="w-full h-[320px] sm:h-[360px] lg:h-[390px] object-cover object-center transform skew-x-6 scale-[1.16] transition-transform duration-700 group-hover:scale-[1.22] block"
+                  loading="eager"
+                />
+              </div>
             </div>
           </div>
 
-          {/* ================= RIGHT COLUMN: 3 Pointers (No Container, Just Text) ================= */}
-          <div className="lg:col-span-3 w-full flex flex-col justify-around min-h-[220px] lg:h-[380px] space-y-5 sm:space-y-6 lg:space-y-0 order-3 lg:order-3">
-            {rightItems.map((text, idx) => (
-              <div 
-                key={idx}
-                style={{ transitionDelay: isVisible ? `${(idx + 4) * 120}ms` : '0ms' }}
-                className={`flex items-center justify-center text-center px-4 py-2 transition-all duration-500 transform ${
-                  isVisible 
-                    ? 'opacity-100 translate-x-0' 
-                    : 'opacity-0 translate-x-6'
-                }`}
-              >
-                <span className="font-sans font-bold text-lg sm:text-xl lg:text-[21px] xl:text-[24px] text-[#0B192C] hover:text-[#EAB308] leading-snug tracking-tight transition-colors duration-300">
-                  {text.includes('\n') ? (
-                    text.split('\n').map((line, i) => (
-                      <React.Fragment key={i}>
-                        {line}
-                        {i === 0 && <br />}
-                      </React.Fragment>
-                    ))
-                  ) : (
-                    text
-                  )}
-                </span>
-              </div>
-            ))}
+          {/* ================= RIGHT COLUMN: 6 ICON-BADGE DIFFERENTIATORS ================= */}
+          <div className="lg:col-span-5 flex flex-col divide-y divide-slate-100">
+            {DIFFERENTIATORS.map((item, idx) => {
+              const IconComp = item.icon;
+              return (
+                <div
+                  key={item.label}
+                  style={{ transitionDelay: isVisible ? `${(idx + 1) * 70}ms` : '0ms' }}
+                  className={`group flex items-center gap-4 py-3.5 sm:py-4 transition-all duration-500 ${
+                    isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-4'
+                  }`}
+                >
+                  <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-[#FEF9C3] border border-[#FDE047]/80 text-[#0B192C] flex items-center justify-center shrink-0 transition-all duration-200 group-hover:bg-[#FACC15] group-hover:scale-105 shadow-sm">
+                    <IconComp className="w-5 h-5 stroke-[1.9]" aria-hidden="true" />
+                  </div>
+                  <span className="font-sans font-bold text-base sm:text-lg text-[#0B192C] group-hover:text-[#CA8A04] tracking-tight leading-snug transition-colors duration-200">
+                    {item.label}
+                  </span>
+                </div>
+              );
+            })}
           </div>
-
         </div>
-
       </div>
     </section>
   );
