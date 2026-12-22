@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import RealTimeBenefitsSection from './RealTimeBenefitsSection';
 import RealTimeOutsourceServicesSection from './RealTimeOutsourceServicesSection';
 import RealTimeGettingStartedSection from './RealTimeGettingStartedSection';
@@ -6,31 +6,45 @@ import ReviewsSection from './ReviewsSection';
 import FaqSection, { realTimeAccountingFaqList } from './FaqSection';
 
 export default function RealTimeAccountingPage({ onOpenModal }) {
+  const heroVideoRef = useRef(null);
+
+  useEffect(() => {
+    const video = heroVideoRef.current;
+    if (!video) return;
+    video.muted = true;
+    const playPromise = video.play();
+    if (playPromise && typeof playPromise.catch === 'function') {
+      playPromise.catch(() => {});
+    }
+  }, []);
+
   return (
     <div className="w-full min-h-screen">
       {/* ================= HERO SECTION (Exact Reference Mockup Match) ================= */}
       <section className="relative w-full min-h-screen min-h-[100dvh] bg-[#0B192C] flex items-center pt-[calc(var(--header-height,124px)+1.5rem)] pb-10 sm:pb-14 overflow-hidden select-none">
         
-        {/* Background Video (Pinterest Source) */}
+        {/* Background Video (Hands Using Calculator in Bright Office Setting) */}
         <div className="absolute inset-x-0 bottom-0 top-[var(--header-height,124px)] z-0 overflow-hidden pointer-events-none">
           <video
+            ref={heroVideoRef}
             autoPlay
             loop
             muted
             playsInline
-            poster="/images/realtime-accounting-hero.jpg"
-            className="w-full h-full object-cover object-top filter brightness-[1.10] contrast-[1.02]"
+            preload="auto"
+            poster="/images/realtime-accounting-hero-v2.jpg"
+            className="w-full h-full object-cover object-center filter brightness-[0.88] contrast-[1.04]"
           >
-            <source src="/videos/realtime-accounting-hero.mp4" type="video/mp4" />
+            <source src="/videos/realtime-accounting-hero-v2.mp4" type="video/mp4" />
             <img
-              src="/images/realtime-accounting-hero.jpg"
+              src="/images/realtime-accounting-hero-v2.jpg"
               alt="Real-time Accounting - Know where your business stands -Every day."
-              className="w-full h-full object-cover object-top filter brightness-[1.10] contrast-[1.02]"
+              className="w-full h-full object-cover object-center filter brightness-[0.88] contrast-[1.04]"
             />
           </video>
 
-          {/* Soft directional gradient to keep text crisp while keeping the video bright and vivid */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black/40 via-black/15 to-transparent pointer-events-none" />
+          {/* Directional navy gradient so left-aligned headline pops cleanly while the calculator stays vivid on the right */}
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0B192C]/75 via-[#0B192C]/45 to-black/15 pointer-events-none" />
         </div>
 
         <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">

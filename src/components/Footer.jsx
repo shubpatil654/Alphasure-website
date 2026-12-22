@@ -97,7 +97,9 @@ export default function Footer({ onOpenModal, onNavigate }) {
               </div>
               <div className="flex items-center gap-3 text-slate-300">
                 <Phone size={16} className="text-[#00C853] shrink-0" />
-                <span>+1 (800) 555-ALPH</span>
+                <a href="tel:+917899664001" className="hover:text-white transition-colors">
+                  +91 78996 64001
+                </a>
               </div>
               <div className="flex items-start gap-3 text-slate-300">
                 <MapPin size={16} className="text-[#3B82F6] shrink-0 mt-0.5" />
