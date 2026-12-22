@@ -155,8 +155,18 @@ export const SOLUTIONS_360_ITEMS = [
     logoClass: 'fan360-logo-boldsight',
     icon: Megaphone,
     isGrouped: false,
-    isBlank: true,
-    pointers: []
+    intro:
+      'Boldsight is an outcome-focussed digital marketing and business growth firm, built for founders who understand that brand is leverage. Our work often sits at the intersection of strategy, design, marketing, AI & automations and data-driven growth.',
+    pointers: [
+      'Growth Strategy & Structured Planning',
+      'Identity Design & Branding',
+      'Website Design & Development + SEO',
+      'Social Media Content & Management',
+      'Performance Marketing (Meta Ads & Google Ads)',
+      'E-Commerce Setup (Amazon/Shopify/BlinkIt)',
+      'AI Automations & CRM Setup',
+      'Whatsapp & Email Marketing'
+    ]
   }
 ];
 

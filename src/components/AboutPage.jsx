@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import OurJourneySection from './OurJourneySection';
 import OurValues from './OurValues';
 import DataSecuritySection from './DataSecuritySection';
@@ -6,27 +6,41 @@ import CoFoundersPillarsSection from './CoFoundersPillarsSection';
 import AboutGalleryCarousel from './AboutGalleryCarousel';
 
 export default function AboutPage({ onOpenModal }) {
+  const heroVideoRef = useRef(null);
+
+  useEffect(() => {
+    const video = heroVideoRef.current;
+    if (!video) return;
+    video.muted = true;
+    const playPromise = video.play();
+    if (playPromise && typeof playPromise.catch === 'function') {
+      playPromise.catch(() => {});
+    }
+  }, []);
+
   return (
     <div className="w-full min-h-screen bg-[#FAF7F2]">
       {/* ================= HERO SECTION (With Video Background) ================= */}
       <section className="relative w-full min-h-screen min-h-[100dvh] flex flex-col justify-between items-center pt-[calc(var(--header-height,124px)+1rem)] pb-8 sm:pb-10 lg:pb-12 overflow-hidden select-none bg-[#0B192C]">
         
-        {/* Background Video Covering Hero Viewport Below Header (No Top Crop) */}
+        {/* Background Video Covering Hero Viewport Below Header */}
         <div className="absolute inset-x-0 bottom-0 top-[var(--header-height,124px)] z-0 overflow-hidden pointer-events-none">
           <video
+            ref={heroVideoRef}
             autoPlay
             loop
             muted
             playsInline
-            poster="/images/alphasure-logo-reveal-poster.png?v=2"
-            className="w-full h-full object-cover object-top filter brightness-[0.95] contrast-[1.02]"
+            preload="auto"
+            poster="/images/alphasure-about-poster.jpg"
+            className="w-full h-full object-cover object-center filter brightness-[0.95] contrast-[1.02]"
           >
-            <source src="/videos/alphasure-logo-reveal.mp4?v=2" type="video/mp4" />
+            <source src="/videos/alphasure-about.mp4" type="video/mp4" />
             {/* Fallback image */}
             <img
-              src="/images/alphasure-logo-reveal-poster.png?v=2"
+              src="/images/alphasure-about-poster.jpg"
               alt="We are accountants, who understand business - Alphasure Team"
-              className="w-full h-full object-cover object-top filter brightness-[0.95] contrast-[1.02]"
+              className="w-full h-full object-cover object-center filter brightness-[0.95] contrast-[1.02]"
             />
           </video>
 

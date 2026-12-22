@@ -56,7 +56,8 @@ const SERVICES_DATA = [
       { name: 'M & A', id: 'everything-else' },
       { name: 'International taxation', id: 'everything-else' },
       { name: 'IFRS and Ind AS', id: 'everything-else' },
-      { name: 'Corporate legal', id: 'everything-else' }
+      { name: 'Corporate legal', id: 'everything-else' },
+      { name: 'Digital marketing', id: 'everything-else' }
     ]
   }
 ];

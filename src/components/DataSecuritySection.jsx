@@ -104,7 +104,7 @@ export default function DataSecuritySection() {
           <div className="data-security-right">
             <div className="shield-graphic-wrapper">
               <img
-                src="/images/iso-27001-badge.png"
+                src="/images/iso-27001-badge.png?v=2"
                 alt="Alphasure ISO/IEC 27001:2022 Certified Data Security Shield"
                 className="shield-graphic-img"
               />
