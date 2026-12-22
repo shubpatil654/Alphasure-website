@@ -8,7 +8,8 @@ export default function ThreeIPhilosophySection() {
       number: '01',
       title: 'Integrity',
       desc: 'You do the right thing, even when no one is watching.',
-      badgeBg: 'from-[#FACC15] via-[#EAB308] to-[#A16207]',
+      badgeBg: 'from-[#FDE047] via-[#FACC15] to-[#EAB308]',
+      iconClass: 'text-[#0B192C]',
       icon: ShieldCheck,
     },
     {
@@ -16,7 +17,8 @@ export default function ThreeIPhilosophySection() {
       number: '02',
       title: 'Intelligence',
       desc: 'You are curious, willing to learn and able to think beyond the obvious.',
-      badgeBg: 'from-[#475569] via-[#334155] to-[#1E293B]',
+      badgeBg: 'from-[#737373] via-[#666564] to-[#525252]',
+      iconClass: 'text-white',
       icon: Brain,
     },
     {
@@ -24,7 +26,8 @@ export default function ThreeIPhilosophySection() {
       number: '03',
       title: 'Initiative',
       desc: "You don't wait to be told what to do.",
-      badgeBg: 'from-[#3B82F6] via-[#1D4ED8] to-[#0A3D91]',
+      badgeBg: 'from-[#38A9FF] via-[#018EFC] to-[#0270D1]',
+      iconClass: 'text-white',
       icon: Mountain,
     },
   ];
@@ -44,17 +47,17 @@ export default function ThreeIPhilosophySection() {
             
             {/* Eyebrow: —— OUR PHILOSOPHY —— */}
             <div className="flex items-center gap-3 sm:gap-4 mb-3 sm:mb-4">
-              <span className="w-9 sm:w-12 h-[1.5px] bg-[#9E6732]" />
-              <span className="text-xs sm:text-[13px] font-bold text-[#9E6732] tracking-[0.16em] uppercase">
+              <span className="w-9 sm:w-12 h-[1.5px] bg-[#EAB308]" />
+              <span className="text-xs sm:text-[13px] font-bold text-[#CA8A04] tracking-[0.16em] uppercase">
                 OUR PHILOSOPHY
               </span>
-              <span className="w-9 sm:w-12 h-[1.5px] bg-[#9E6732]" />
+              <span className="w-9 sm:w-12 h-[1.5px] bg-[#EAB308]" />
             </div>
 
             {/* Main Title: The 3 I Philosophy */}
-            <h2 className="alpha-h2 font-bold tracking-tight mb-6">
-              <span className="text-[#0E1B38] block">The 3 I</span>
-              <span className="text-[#9E6732] block mt-1">Philosophy</span>
+            <h2 className="alpha-h2 font-extrabold tracking-tight mb-6">
+              <span className="text-[#0B192C] block">The 3 I</span>
+              <span className="text-[#EAB308] block mt-1">Philosophy</span>
             </h2>
 
             {/* Intro Copy */}
@@ -66,7 +69,7 @@ export default function ThreeIPhilosophySection() {
                 <p className="text-slate-500">
                   Before you apply, ask yourself:
                 </p>
-                <p className="font-bold text-[#0E1B38] text-base sm:text-lg mt-0.5">
+                <p className="font-extrabold text-[#0B192C] text-base sm:text-lg mt-0.5">
                   Do you have the 3 I's?
                 </p>
               </div>
@@ -78,8 +81,8 @@ export default function ThreeIPhilosophySection() {
           <div className="lg:col-span-7 xl:col-span-7 flex justify-center items-center">
             <div className="relative w-full max-w-[580px] sm:max-w-[640px] lg:max-w-[720px] xl:max-w-[780px] transition-transform duration-500 hover:scale-[1.015]">
               <img
-                src="/images/philosophy/three-i-figure.png?v=new"
-                srcSet="/images/philosophy/three-i-figure.png?v=new 1x, /images/philosophy/three-i-figure-2x.png?v=new 2x"
+                src="/images/philosophy/three-i-figure.png?v=gold"
+                srcSet="/images/philosophy/three-i-figure.png?v=gold 1x, /images/philosophy/three-i-figure-2x.png?v=gold 2x"
                 alt="The 3 I Philosophy: 01 Integrity, 02 Intelligence, 03 Initiative - Alphasure"
                 className="w-full h-auto object-contain select-none filter drop-shadow-[0_20px_45px_rgba(0,0,0,0.08)]"
                 loading="eager"
@@ -96,18 +99,18 @@ export default function ThreeIPhilosophySection() {
             return (
               <div 
                 key={pillar.id}
-                className="bg-[#FAF7F2] rounded-2xl p-4 border border-[#EBD6B8] shadow-sm flex flex-col items-start text-left"
+                className="bg-[#FFFDF5] rounded-2xl p-4 border border-[#FDE047]/70 shadow-sm flex flex-col items-start text-left"
               >
                 <div className="flex items-center justify-between w-full mb-2">
-                  <span className="text-lg font-bold text-[#182238]">
+                  <span className="text-lg font-extrabold text-[#0B192C]">
                     {pillar.number}
                   </span>
                   <div className={`w-7 h-7 rounded-full bg-gradient-to-br ${pillar.badgeBg} flex items-center justify-center shadow-sm`}>
-                    <IconComp className="w-3.5 h-3.5 text-white" strokeWidth={2.2} />
+                    <IconComp className={`w-3.5 h-3.5 ${pillar.iconClass}`} strokeWidth={2.2} />
                   </div>
                 </div>
 
-                <h4 className="alpha-h4 text-base font-bold text-[#182238] mb-0.5">
+                <h4 className="alpha-h4 text-base font-bold text-[#0B192C] mb-0.5">
                   {pillar.title}
                 </h4>
                 <p className="text-slate-600 text-xs leading-relaxed">
@@ -119,32 +122,32 @@ export default function ThreeIPhilosophySection() {
         </div>
 
         {/* ================= BOTTOM HIGHLIGHT BANNER: One Important Rule ================= */}
-        <div className="w-full bg-[#FAF7F2] rounded-2xl sm:rounded-3xl lg:rounded-full border border-[#EBD6B8] shadow-[0_12px_36px_-8px_rgba(180,120,50,0.12),0_4px_16px_rgba(0,0,0,0.03)] px-5 py-4 sm:px-8 sm:py-5 lg:px-10 lg:py-4 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 sm:gap-6 transition-all duration-300 hover:shadow-[0_16px_40px_-6px_rgba(180,120,50,0.18)]">
+        <div className="w-full bg-[#FFFDF5] rounded-2xl sm:rounded-3xl lg:rounded-full border border-[#FDE047]/75 shadow-[0_12px_36px_-8px_rgba(234,179,8,0.14),0_4px_16px_rgba(0,0,0,0.03)] px-5 py-4 sm:px-8 sm:py-5 lg:px-10 lg:py-4 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 sm:gap-6 transition-all duration-300 hover:shadow-[0_16px_40px_-6px_rgba(234,179,8,0.22)]">
           
-          {/* Left Block: Glowing Amber/Bronze Lightbulb Emblem & Heading */}
+          {/* Left Block: Golden Yellow Lightbulb Emblem & Heading */}
           <div className="flex items-center gap-3.5 sm:gap-5 shrink-0">
-            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-[#C7782A] via-[#B2641C] to-[#8C480F] p-[1.5px] shadow-md shadow-amber-600/25 flex items-center justify-center shrink-0">
-              <div className="w-full h-full rounded-full bg-gradient-to-br from-[#D9822C] via-[#B86B1E] to-[#995111] flex items-center justify-center">
-                <Lightbulb className="w-5 h-5 sm:w-6 sm:h-6 text-white stroke-[2.2]" />
+            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-[#FDE047] via-[#FACC15] to-[#EAB308] p-[1.5px] shadow-md shadow-yellow-500/25 flex items-center justify-center shrink-0">
+              <div className="w-full h-full rounded-full bg-gradient-to-br from-[#FDE047] via-[#FACC15] to-[#EAB308] flex items-center justify-center">
+                <Lightbulb className="w-5 h-5 sm:w-6 sm:h-6 text-[#0B192C] stroke-[2.2]" />
               </div>
             </div>
 
-            <div className="w-[1.5px] h-8 bg-[#E5DAC9]" />
+            <div className="w-[1.5px] h-8 bg-[#FDE047]/65" />
 
-            <h3 className="alpha-h3 text-xl sm:text-2xl font-bold text-[#0E1B38] tracking-tight whitespace-nowrap">
+            <h3 className="alpha-h3 text-xl sm:text-2xl font-extrabold text-[#0B192C] tracking-tight whitespace-nowrap">
               One Important Rule
             </h3>
           </div>
 
           {/* Vertical Divider (Desktop) */}
-          <div className="hidden lg:block w-[1.5px] h-9 bg-[#E5DAC9] shrink-0" />
+          <div className="hidden lg:block w-[1.5px] h-9 bg-[#FDE047]/65 shrink-0" />
 
           {/* Right Block: Core Rule Principle */}
           <div className="flex flex-col text-left justify-center flex-1 lg:pl-3">
-            <p className="font-bold text-[#0E1B38] text-sm sm:text-[15px] leading-snug">
+            <p className="font-bold text-[#0B192C] text-sm sm:text-[15px] leading-snug">
               If you don't have the first I, the other two don't count.
             </p>
-            <p className="text-slate-500 text-xs sm:text-[13px] font-normal leading-relaxed mt-0.5 sm:mt-1">
+            <p className="text-slate-600 text-xs sm:text-[13px] font-normal leading-relaxed mt-0.5 sm:mt-1">
               Because intelligence without integrity can be dangerous, and initiative without integrity can be worse.
             </p>
           </div>

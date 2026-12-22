@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { BookOpen, ClipboardCheck, Scale, CalendarCheck, ShieldCheck } from 'lucide-react';
 
 export default function GstTdsProcessSection({ onOpenModal }) {
-  const [activeStep, setActiveStep] = useState(1); // Default active on step 2 like the reference
+  const [activeStep, setActiveStep] = useState(null); // Only light up when hovered
 
   const steps = [
     {
@@ -12,7 +12,6 @@ export default function GstTdsProcessSection({ onOpenModal }) {
       lampColor: '#7A8F9E', // Steel slate blue-grey
       lampGlowColor: '#A3B8C8',
       glowCone: 'rgba(163, 184, 200, 0.40)',
-      cordHeight: 'h-24 sm:h-28 md:h-30',
     },
     {
       stepNumber: '02',
@@ -21,7 +20,6 @@ export default function GstTdsProcessSection({ onOpenModal }) {
       lampColor: '#FF6B55', // Vibrant Coral / Salmon Red-Orange
       lampGlowColor: '#FF8A75',
       glowCone: 'rgba(255, 107, 85, 0.45)',
-      cordHeight: 'h-14 sm:h-16 md:h-18',
     },
     {
       stepNumber: '03',
@@ -30,7 +28,6 @@ export default function GstTdsProcessSection({ onOpenModal }) {
       lampColor: '#FACC15', // Warm Golden Amber / Orange
       lampGlowColor: '#FDE047',
       glowCone: 'rgba(250, 204, 21, 0.45)',
-      cordHeight: 'h-22 sm:h-24 md:h-26',
     },
     {
       stepNumber: '04',
@@ -39,7 +36,6 @@ export default function GstTdsProcessSection({ onOpenModal }) {
       lampColor: '#00D2B4', // Vibrant Cyan / Turquoise Teal
       lampGlowColor: '#34E8CD',
       glowCone: 'rgba(0, 210, 180, 0.48)',
-      cordHeight: 'h-12 sm:h-14 md:h-16',
     },
     {
       stepNumber: '05',
@@ -48,7 +44,6 @@ export default function GstTdsProcessSection({ onOpenModal }) {
       lampColor: '#A855F7', // Vibrant Purple / Violet
       lampGlowColor: '#C084FC',
       glowCone: 'rgba(168, 85, 247, 0.45)',
-      cordHeight: 'h-20 sm:h-22 md:h-24',
     },
   ];
 
@@ -82,8 +77,8 @@ export default function GstTdsProcessSection({ onOpenModal }) {
           </h2>
         </div>
 
-        {/* ================= 5 Columns with Pendant Lamp & Generous Horizontal Spacing ================= */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-y-12 sm:gap-y-12 lg:gap-y-0 gap-x-8 sm:gap-x-10 lg:gap-x-8 xl:gap-x-12 2xl:gap-x-16 items-start relative">
+        {/* ================= 5 Columns with Uniformly Aligned Pendant Lamps ================= */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-y-12 sm:gap-y-12 lg:gap-y-0 gap-x-8 sm:gap-x-10 lg:gap-x-6 xl:gap-x-10 2xl:gap-x-14 items-stretch relative">
           {steps.map((step, idx) => {
             const Icon = step.icon;
             const isHovered = activeStep === idx;
@@ -92,14 +87,15 @@ export default function GstTdsProcessSection({ onOpenModal }) {
               <div
                 key={step.stepNumber}
                 onMouseEnter={() => setActiveStep(idx)}
+                onMouseLeave={() => setActiveStep(null)}
                 onClick={onOpenModal}
-                className="relative flex flex-col items-center text-center group cursor-pointer select-none transition-all duration-500 ease-out px-2 sm:px-3 lg:px-4 xl:px-6"
+                className="relative flex flex-col items-center justify-between text-center h-full group cursor-pointer select-none transition-all duration-500 ease-out px-2 sm:px-3 lg:px-2 xl:px-4"
               >
                 {/* ----------------- TOP: Hanging Wire & Pendant Lamp ----------------- */}
                 <div className="relative w-full flex flex-col items-center pointer-events-none">
-                  {/* Ceiling Cord Wire */}
+                  {/* Uniform Ceiling Cord Wire */}
                   <div
-                    className={`w-[1.5px] bg-gradient-to-b from-slate-500/30 via-slate-400/50 to-slate-400 transition-all duration-500 ${step.cordHeight} ${
+                    className={`w-[1.5px] h-16 sm:h-20 md:h-24 bg-gradient-to-b from-slate-500/30 via-slate-400/50 to-slate-400 transition-all duration-500 ${
                       isHovered ? 'opacity-100 scale-y-100' : 'opacity-40'
                     }`}
                   />
@@ -176,10 +172,10 @@ export default function GstTdsProcessSection({ onOpenModal }) {
                 </div>
 
                 {/* ----------------- MIDDLE: Icon & Title Pointer Only ----------------- */}
-                <div className="relative z-10 flex flex-col items-center justify-start px-1 sm:px-2 pt-3 sm:pt-4 pb-2 transition-all duration-500 min-h-[140px] sm:min-h-[150px]">
+                <div className="relative z-10 flex flex-col items-center justify-start px-1 sm:px-2 pt-4 sm:pt-5 pb-3 transition-all duration-500 min-h-[156px] sm:min-h-[168px]">
                   {/* Feature Icon (Directly under the lamp bulb with minimal gap) */}
                   <div
-                    className={`w-12 h-12 sm:w-13 sm:h-13 rounded-2xl flex items-center justify-center mb-3 transition-all duration-500 transform ${
+                    className={`w-12 h-12 sm:w-14 sm:h-14 rounded-2xl flex items-center justify-center mb-3 transition-all duration-500 transform ${
                       isHovered
                         ? 'text-white scale-110 drop-shadow-[0_0_16px_rgba(255,255,255,0.8)]'
                         : 'text-slate-500 opacity-40 scale-95'
@@ -190,7 +186,7 @@ export default function GstTdsProcessSection({ onOpenModal }) {
 
                   {/* Step Title (Transitions from Dark to Bright) */}
                   <h3
-                    className={`text-base sm:text-lg md:text-[19px] font-bold tracking-tight leading-snug transition-all duration-500 max-w-[200px] sm:max-w-[220px] ${
+                    className={`text-base sm:text-lg md:text-[19px] font-bold tracking-tight leading-snug transition-all duration-500 max-w-[210px] sm:max-w-[230px] ${
                       isHovered
                         ? 'text-white drop-shadow-[0_2px_14px_rgba(255,255,255,0.5)] scale-105'
                         : 'text-slate-400/50'
@@ -201,7 +197,7 @@ export default function GstTdsProcessSection({ onOpenModal }) {
                 </div>
 
                 {/* ----------------- BOTTOM: 3D Pedestal Stage & Big Step Number ----------------- */}
-                <div className="relative z-10 w-full flex flex-col items-center pt-1 pb-2 transition-all duration-500">
+                <div className="relative z-10 w-full flex flex-col items-center mt-auto pt-1 pb-2 transition-all duration-500">
                   {/* Floating Number (01, 02, 03, 04, 05) */}
                   <span
                     className={`text-4xl sm:text-5xl md:text-6xl font-black tracking-tighter leading-none -mb-4 sm:-mb-5 md:-mb-6 z-20 transition-all duration-500 ${
@@ -218,7 +214,7 @@ export default function GstTdsProcessSection({ onOpenModal }) {
                     {/* Top Surface of Stage (Trapezoid with metallic gradient) */}
                     <div
                       className={`absolute top-0 w-full h-7 rounded-t-md shadow-md transition-all duration-500 ${
-                        isHovered ? 'brightness-125 filter drop-shadow-[0_0_12px_rgba(255,255,255,0.3)]' : 'brightness-70 opacity-60'
+                        isHovered ? 'brightness-125 filter drop-shadow-[0_0_12px_rgba(255,255,255,0.3)]' : 'brightness-75 opacity-60'
                       }`}
                       style={{
                         background: 'linear-gradient(180deg, #D4DCDE 0%, #A4B2BA 100%)',
