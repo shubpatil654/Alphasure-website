@@ -34,10 +34,10 @@ export default function PuzzleSection() {
               We Just Fit
             </h2>
 
-            {/* 3D Navy & Golden Yellow Interlocking Puzzle Image */}
+            {/* 3D Gold & Ivory Interlocking Puzzle Image */}
             <div className="w-full max-w-[540px] lg:max-w-[580px] transition-transform duration-500 hover:scale-[1.02]">
               <img
-                src="/images/puzzle-alphasure-gold.png"
+                src="/images/puzzle-alphasure-gold-ivory.png"
                 alt="Small Businesses and Growing Businesses interlocking with Alphasure"
                 className="w-full h-auto object-contain block filter drop-shadow-[0_18px_32px_rgba(11,25,44,0.14)]"
                 loading="eager"

@@ -102,7 +102,8 @@ export default function Footer({ onOpenModal, onNavigate }) {
               <div className="flex items-start gap-3 text-slate-300">
                 <MapPin size={16} className="text-[#3B82F6] shrink-0 mt-0.5" />
                 <span className="leading-relaxed">
-                  202/1A, Ranade Road, Hindwadi, Belagavi, Karnataka, India - 590011
+                  <span className="block">202/1A, Ranade Road, Hindwadi,</span>
+                  <span className="block">Belagavi, Karnataka, India - 590011</span>
                 </span>
               </div>
             </div>

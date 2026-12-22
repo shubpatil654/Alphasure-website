@@ -171,21 +171,26 @@ export default function BenefitsSection({
         <div className="w-full bg-[#0B0F17] rounded-[32px] sm:rounded-[36px] border border-white/10 shadow-[0_30px_70px_-15px_rgba(0,0,0,0.85)] overflow-hidden flex flex-col lg:flex-row items-stretch">
           
           {/* ================= LEFT COLUMN: Light Headline Panel (Neat & Clean Left Alignment) ================= */}
-          <div className="w-full lg:w-[31%] xl:w-[30%] bg-gradient-to-br from-white via-[#F8FAFC] to-[#EFF6FF] px-8 sm:px-10 lg:px-10 xl:px-12 py-10 sm:py-12 lg:py-14 flex flex-col justify-center items-start text-left relative overflow-hidden shrink-0 border-b lg:border-b-0 lg:border-r border-slate-200/80">
-            <h2 className="alpha-h2 w-full font-black text-[#0F172A] tracking-tight text-left flex flex-col gap-2 sm:gap-3">
-              <span className="text-slate-900 leading-tight">{titlePrefix}</span>
+          <div className="w-full lg:w-[32%] xl:w-[31%] bg-gradient-to-br from-white via-[#F8FAFC] to-[#EFF6FF] px-6 sm:px-8 lg:px-7 xl:px-9 py-10 sm:py-12 lg:py-14 flex flex-col justify-center items-start text-left relative overflow-hidden shrink-0 border-b lg:border-b-0 lg:border-r border-slate-200/80">
+            <h2 className="w-full text-3xl sm:text-4xl lg:text-[32px] xl:text-[40px] font-black text-[#0F172A] tracking-tight leading-[1.15] text-left flex flex-col gap-1.5 sm:gap-2">
+              <span className="text-slate-900 leading-[1.15]">{titlePrefix}</span>
               {Array.isArray(titleHighlight) ? (
                 titleHighlight.map((line, i) => (
-                  <span key={i} className={`${highlightColor} text-left leading-tight`}>{line}</span>
+                  <span
+                    key={i}
+                    className={`${highlightColor} text-left leading-[1.15] ${!line.includes(' ') ? 'whitespace-nowrap' : ''}`}
+                  >
+                    {line}
+                  </span>
                 ))
               ) : (
-                <span className={`${highlightColor} text-left leading-tight`}>{titleHighlight}</span>
+                <span className={`${highlightColor} text-left leading-[1.15]`}>{titleHighlight}</span>
               )}
             </h2>
           </div>
 
           {/* ================= RIGHT COLUMNS: Dark Pillars with Scaled Arch Containers ================= */}
-          <div className={`w-full lg:w-[69%] xl:w-[70%] grid grid-cols-1 sm:grid-cols-2 ${benefits.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'} bg-[#0B0F17] divide-y sm:divide-y-0 sm:divide-x divide-white/[0.08]`}>
+          <div className={`w-full lg:w-[68%] xl:w-[69%] grid grid-cols-1 sm:grid-cols-2 ${benefits.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'} bg-[#0B0F17] divide-y sm:divide-y-0 sm:divide-x divide-white/[0.08]`}>
             {benefits.map((item, idx) => {
               const IconComponent = item.icon;
 
